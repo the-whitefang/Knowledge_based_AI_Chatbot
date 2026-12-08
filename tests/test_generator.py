@@ -33,6 +33,49 @@ class TestCitationSanitization(unittest.TestCase):
         )
         self.assertEqual(rendered, "Suma Soft provides testing. [2]")
 
+    def test_structured_response_uses_citations_array_as_sole_marker_source(self):
+        rendered = AnswerGenerator._render_structured_response(
+            '{"answer":"Pramod Naralkar","supporting_fact":'
+            '"According to evidence [2], Pramod Naralkar is the Chairman of Suma Soft.",'
+            '"citations":[2]}'
+        )
+        self.assertEqual(rendered, "Pramod Naralkar is the Chairman of Suma Soft. [2]")
+
+    def test_embedded_marker_cannot_override_structured_citations(self):
+        rendered = AnswerGenerator._render_structured_response(
+            '{"answer":"Suma Soft provides testing [2].","citations":[1]}'
+        )
+        self.assertEqual(rendered, "Suma Soft provides testing. [1]")
+
+    def test_open_role_identity_accepts_heading_and_content_with_one_marker(self):
+        generator = AnswerGenerator.__new__(AnswerGenerator)
+        evidence = [
+            _evidence(1, "President, Suma Soft Inc."),
+            RetrievalResult(
+                final_rank=2,
+                rrf_score=0.0,
+                page_title="Suma Soft Leadership",
+                preferred_url="https://www.sumasoft.com/leadership",
+                page_id="leadership",
+                chunk_id="chairman",
+                heading_path=["Leadership", "Pramod Naralkar"],
+                content="Chairman",
+            ),
+        ]
+        rendered = generator._render_structured_response(
+            '{"answer":"Pramod Naralkar","supporting_fact":'
+            '"According to evidence [2], Pramod Naralkar is the Chairman of Suma Soft.",'
+            '"citations":[2]}'
+        )
+
+        answer, sources, invalid = generator.validate_and_sanitize_citations(
+            rendered, evidence, question="Who is the Chairman of Suma Soft?"
+        )
+
+        self.assertEqual(answer, "Pramod Naralkar is the Chairman of Suma Soft. [2]")
+        self.assertEqual([source["citation_number"] for source in sources], [2])
+        self.assertEqual(invalid, [])
+
     def test_structured_false_premise_combines_verdict_with_supporting_fact(self):
         rendered = AnswerGenerator._render_structured_response(
             '{"answer":"No","supporting_fact":"The USA HQ is in Palm Harbor, Florida.",'

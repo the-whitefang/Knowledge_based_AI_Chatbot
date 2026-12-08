@@ -1,5 +1,9 @@
 # Virtual environments
+.venv
 .venv/
+.venv.corrupt-*/
+**/.venv/
+**/.venv.corrupt-*/
 venv/
 
 # Python cache
@@ -15,3 +19,21 @@ __pycache__/
 logs/
 *.log
 *.jsonl
+
+# Generated corpus, crawl, promotion, and evaluation artifacts
+data/
+reports/*.json
+*.xlsx
+
+# Local editor and one-off diagnostic artifacts
+.vscode/
+homepage.html
+debug_cleaner.py
+inspect_html.py
+inspect_schema.py
+=
+
+# Legacy/local projects kept outside this repository
+sn_automate_tests.py
+sn_tests/
+wikipedia_graphrag/

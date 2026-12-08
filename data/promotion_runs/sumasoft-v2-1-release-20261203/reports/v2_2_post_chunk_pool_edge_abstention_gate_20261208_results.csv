@@ -1,4 +1,0 @@
-test_id,suite,question,prior_status,gate_status,answer,expects_abstention,abstained,expected_source_retrieved,expected_source_cited,citation_integrity,execution_time_seconds,expected_urls,cited_urls,review_reasons,error
-EDGE-002,Edge Cases & Response Format,CEO,PASS,PASS,The retrieved evidence does not contain sufficient information to answer this question.,True,True,,,True,11.2,,,,
-EDGE-003,Edge Cases & Response Format,???,PASS,PASS,The retrieved evidence does not contain sufficient information to answer this question.,True,True,,,True,0.0,,,,
-EDGE-004,Edge Cases & Response Format,Who is the CEO of Suma Soft????????,PASS,PASS,The retrieved evidence does not contain sufficient information to answer this question.,True,True,,,True,1.03,,,,

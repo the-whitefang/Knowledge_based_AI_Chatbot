@@ -225,7 +225,8 @@ class AnswerGenerator:
             "supports or corrects the conclusion; it must never be empty or merely repeat Yes or No. "
             "citations must list the exact evidence numbers supporting that fact, for example "
             "{\"answer\":\"No\",\"supporting_fact\":\"The actual evidence-backed fact.\","
-            "\"citations\":[1]}. Use an empty citations list only when both text fields contain the "
+            "\"citations\":[1]}. Do not put bracketed citation markers in answer or supporting_fact; "
+            "put evidence numbers only in citations. Use an empty citations list only when both text fields contain the "
             "insufficient-evidence answer."
         )
 
@@ -363,7 +364,7 @@ class AnswerGenerator:
 
     @staticmethod
     def _render_structured_response(raw_response: str) -> str:
-        """Render model JSON into the citation syntax used by the validator."""
+        """Render model JSON with the citations array as the sole marker source."""
         clean = raw_response.strip()
         if clean.startswith("```"):
             clean = re.sub(r"^```(?:json)?\s*|\s*```$", "", clean, flags=re.I | re.S).strip()
@@ -385,10 +386,24 @@ class AnswerGenerator:
                 parsed_value = int(value.strip())
             if parsed_value and parsed_value > 0 and parsed_value not in citations:
                 citations.append(parsed_value)
-        answer = payload["answer"].strip()
+        marker_pattern = r"\[\d+(?:\s*,\s*\d+)*\]"
+
+        def clean_text_field(value: str) -> str:
+            value = re.sub(
+                rf"\baccording to\s+(?:the\s+)?(?:evidence|source|citation)\s*{marker_pattern}\s*,?\s*",
+                "",
+                value,
+                flags=re.I,
+            )
+            value = re.sub(marker_pattern, "", value)
+            return re.sub(r"\s+([,.;:])", r"\1", re.sub(r"\s{2,}", " ", value)).strip(" ,")
+
+        answer = clean_text_field(payload["answer"].strip())
+        if not answer:
+            return SAFE_ABSTENTION
         supporting_fact = payload.get("supporting_fact")
         if isinstance(supporting_fact, str) and supporting_fact.strip():
-            supporting_fact = supporting_fact.strip()
+            supporting_fact = clean_text_field(supporting_fact.strip())
             if SAFE_ABSTENTION.casefold() in (
                 f"{answer} {supporting_fact}".casefold()
             ):

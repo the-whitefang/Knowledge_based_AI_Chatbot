@@ -1,9 +1,0 @@
-.env
-.venv/
-.nltk_data/
-__pycache__/
-*.py[cod]
-output/
-cache/
-artifacts/
-logs/
