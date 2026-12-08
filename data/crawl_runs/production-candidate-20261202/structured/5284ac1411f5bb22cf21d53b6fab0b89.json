@@ -1,0 +1,228 @@
+{
+  "url": "https://www.sumasoft.com/case-studies/suma-soft-provided-a-leading-voice-enabled-workflow-solution-with-smart-warehouse-management-applications-to-gain-deep-insights-into-all-business-levels",
+  "title": "Suma Soft Case Study: Smart Warehouse Management Applications for Enhanced Operational Efficiency",
+  "canonical_url": "https://www.sumasoft.com/case-studies/suma-soft-provided-a-leading-voice-enabled-workflow-solution-with-smart-warehouse-management-applications-to-gain-deep-insights-into-all-business-levels",
+  "canonical_url_source": "html",
+  "meta_description": "Case study on Application Enhancement Services by Suma Soft helped a voice-enabled workflow solution provider with a smart warehouse management solution.",
+  "category": "Case Studies",
+  "subcategory": "Suma Soft Provided A Leading Voice Enabled Workflow Solution With Smart Warehouse Management Applications To Gain Deep Insights Into All Business Levels",
+  "sections": [
+    {
+      "heading": "Smart Warehouse Management Applications",
+      "level": 1,
+      "content": "Suma Soft Provided A Leading Voice-enabled Workflow Solution With Smart Warehouse Management Applications To Gain Deep Insights Into All Business Levels",
+      "subsections": [
+        {
+          "heading": "Client’s Background",
+          "level": 4,
+          "content": "Our client is the industry leader in offering voice-enabled workflow solutions. They are laser-focused on helping their partners achieve excellent performance in distribution centers of any size. With a team that is unparalleled for excellence, innovation, creativity, and 24/7 support, they offer a trusted solution in voice-picking technology and systems for the world's most powerful warehouses.",
+          "subsections": []
+        },
+        {
+          "heading": "Project Requirements",
+          "level": 4,
+          "content": "The client is solely focused on helping end customers achieve real outcomes and peak performance for smart technology in distribution centers of any size. With the right synchronization of people, processes, and technology, the client was looking to build four innovative mobile applications as mentioned below for optimized fulfillment operations:\n\nVoice-enabled Application\n\nItem Tracker Application\n\nAsset Tracking Application\n\nFood Pantry Application",
+          "subsections": []
+        },
+        {
+          "heading": "Solution",
+          "level": 4,
+          "content": "As a leading mobile application development company, we assign a team of mobile app developers to understand the client’s requirements thoroughly. Our team of mobile developers worked with the client’s team to achieve their goal of providing warehouse managers and employees a more flexible workspace where they can fulfill orders faster, improve productivity and customer satisfaction.\n\nWe developed some remarkable smartphone voice-directed solutions that are smaller and lighter than traditional warehouse products. The voice logistic and warehouse solution development includes\n\nVoice-enabled App\n\nAI-based text to voice and voice to text application to expedite workflows. This mobile application was built on React Native platform. It accurately identifies goods at any level, be it item, pallet, or container. Barcode scanner, audio recording, and customized command features were added along with voice recognition to generate unparalleled results.\n\nItem Tracker App\n\nThis application was developed to track inventory items across multiple locations. Customized notification, real-time tracking, automatically generated SKUs, and categories were included with voice recognition to help client track their inventory with just a few clicks.\n\nAsset Tracking App\n\nThis application was developed on a React Native platform to help the client manage their assets smoothly and efficiently. Integration of Barcode, RFID, GPS, and Mobile Technology was used to improve Control over Assets. This app can also provide real-time insights on critical parameters like run hours, speed, asset location, etc.\n\nThis is an Android application for collecting details about end customers of a “food bank” where people collect food from a charity. The app takes “client Id” as input and searches the database to find a match and fetch food charity details.",
+          "subsections": []
+        },
+        {
+          "heading": "Outcome",
+          "level": 4,
+          "content": "Improved warehouse operations\n\nReduce training time\n\nIncrease productivity and reduce cost\n\nImproved control and visibility\n\nFaster worker training\n\nEnhanced worker satisfaction",
+          "subsections": []
+        },
+        {
+          "heading": "Our Other Case Studies",
+          "level": 4,
+          "content": "",
+          "subsections": []
+        },
+        {
+          "heading": "Let's Create Prosperity For Us And Brighter Future Together",
+          "level": 4,
+          "content": "We focus on the IT solutions, so you can focus on your business. See what we can do for you today!\n\nLet's Connect !",
+          "subsections": []
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "text": "Let's Connect !",
+      "url": "https://www.sumasoft.com/contact-us"
+    }
+  ],
+  "images": [
+    {
+      "url": "https://www.sumasoft.com/wp-content/uploads/2021/04/2021-02-25-2.webp",
+      "alt": "2021-02-25-2",
+      "title": null
+    },
+    {
+      "url": "https://www.sumasoft.com/wp-content/uploads/2021/04/2021-02-25-3.webp",
+      "alt": "2021-02-25-3",
+      "title": null
+    },
+    {
+      "url": "https://www.sumasoft.com/wp-content/uploads/2021/04/2021-02-25-4.webp",
+      "alt": "2021-02-25-4",
+      "title": null
+    },
+    {
+      "url": "https://www.sumasoft.com/wp-content/uploads/2021/04/2021-02-25-5.webp",
+      "alt": "2021-02-25-5",
+      "title": null
+    },
+    {
+      "url": "https://www.sumasoft.com/wp-content/uploads/2021/04/2021-02-25-6.webp",
+      "alt": "2021-02-25-6",
+      "title": null
+    },
+    {
+      "url": "https://www.sumasoft.com/wp-content/uploads/2021/10/2021-02-25-7.webp",
+      "alt": "2021-02-25-7",
+      "title": null
+    }
+  ],
+  "tables": [],
+  "relationships": {
+    "related_content": []
+  },
+  "structured_metadata": {
+    "json_ld": [
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebPage",
+            "@id": "https://www.sumasoft.com/case-studies/suma-soft-provided-a-leading-voice-enabled-workflow-solution-with-smart-warehouse-management-applications-to-gain-deep-insights-into-all-business-levels/",
+            "url": "https://www.sumasoft.com/case-studies/suma-soft-provided-a-leading-voice-enabled-workflow-solution-with-smart-warehouse-management-applications-to-gain-deep-insights-into-all-business-levels/",
+            "name": "Suma Soft Case Study: Smart Warehouse Management Applications for Enhanced Operational Efficiency",
+            "isPartOf": {
+              "@id": "https://www.sumasoft.com/#website"
+            },
+            "primaryImageOfPage": {
+              "@id": "https://www.sumasoft.com/case-studies/suma-soft-provided-a-leading-voice-enabled-workflow-solution-with-smart-warehouse-management-applications-to-gain-deep-insights-into-all-business-levels/#primaryimage"
+            },
+            "image": {
+              "@id": "https://www.sumasoft.com/case-studies/suma-soft-provided-a-leading-voice-enabled-workflow-solution-with-smart-warehouse-management-applications-to-gain-deep-insights-into-all-business-levels/#primaryimage"
+            },
+            "thumbnailUrl": "https://www.sumasoft.com/wp-content/uploads/2021/10/Suma-Soft-Provided-A-Leading-Voice-enabled-Workflow-Solution-With-Smart-Warehouse-Management-Applications-To-Gain-Deep-Insights-Into-All-Business-Levels-min-300x217-1.webp",
+            "datePublished": "2021-10-01T15:33:24+00:00",
+            "dateModified": "2024-06-21T11:28:20+00:00",
+            "description": "Case study on Application Enhancement Services by Suma Soft helped a voice-enabled workflow solution provider with a smart warehouse management solution.",
+            "breadcrumb": {
+              "@id": "https://www.sumasoft.com/case-studies/suma-soft-provided-a-leading-voice-enabled-workflow-solution-with-smart-warehouse-management-applications-to-gain-deep-insights-into-all-business-levels/#breadcrumb"
+            },
+            "inLanguage": "en-US",
+            "potentialAction": [
+              {
+                "@type": "ReadAction",
+                "target": [
+                  "https://www.sumasoft.com/case-studies/suma-soft-provided-a-leading-voice-enabled-workflow-solution-with-smart-warehouse-management-applications-to-gain-deep-insights-into-all-business-levels/"
+                ]
+              }
+            ]
+          },
+          {
+            "@type": "ImageObject",
+            "inLanguage": "en-US",
+            "@id": "https://www.sumasoft.com/case-studies/suma-soft-provided-a-leading-voice-enabled-workflow-solution-with-smart-warehouse-management-applications-to-gain-deep-insights-into-all-business-levels/#primaryimage",
+            "url": "https://www.sumasoft.com/wp-content/uploads/2021/10/Suma-Soft-Provided-A-Leading-Voice-enabled-Workflow-Solution-With-Smart-Warehouse-Management-Applications-To-Gain-Deep-Insights-Into-All-Business-Levels-min-300x217-1.webp",
+            "contentUrl": "https://www.sumasoft.com/wp-content/uploads/2021/10/Suma-Soft-Provided-A-Leading-Voice-enabled-Workflow-Solution-With-Smart-Warehouse-Management-Applications-To-Gain-Deep-Insights-Into-All-Business-Levels-min-300x217-1.webp",
+            "width": 300,
+            "height": 217
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://www.sumasoft.com/case-studies/suma-soft-provided-a-leading-voice-enabled-workflow-solution-with-smart-warehouse-management-applications-to-gain-deep-insights-into-all-business-levels/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Portfolios",
+                "item": "https://www.sumasoft.com/portfolios/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Case Studies",
+                "item": "https://www.sumasoft.com/case-studies/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "Suma Soft Provided A Leading Voice-enabled Workflow Solution With Smart Warehouse Management Applications To Gain Deep Insights Into All Business Levels"
+              }
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://www.sumasoft.com/#website",
+            "url": "https://www.sumasoft.com/",
+            "name": "Suma Soft",
+            "description": "Reimagining Digital Prosperity",
+            "publisher": {
+              "@id": "https://www.sumasoft.com/#organization"
+            },
+            "potentialAction": [
+              {
+                "@type": "SearchAction",
+                "target": {
+                  "@type": "EntryPoint",
+                  "urlTemplate": "https://www.sumasoft.com/?s={search_term_string}"
+                },
+                "query-input": {
+                  "@type": "PropertyValueSpecification",
+                  "valueRequired": true,
+                  "valueName": "search_term_string"
+                }
+              }
+            ],
+            "inLanguage": "en-US"
+          },
+          {
+            "@type": "Organization",
+            "@id": "https://www.sumasoft.com/#organization",
+            "name": "Suma Soft",
+            "url": "https://www.sumasoft.com/",
+            "logo": {
+              "@type": "ImageObject",
+              "inLanguage": "en-US",
+              "@id": "https://www.sumasoft.com/#/schema/logo/image/",
+              "url": "https://www.sumasoft.com/wp-content/uploads/2021/02/suma-soft-logo-1.png",
+              "contentUrl": "https://www.sumasoft.com/wp-content/uploads/2021/02/suma-soft-logo-1.png",
+              "width": 842,
+              "height": 446,
+              "caption": "Suma Soft"
+            },
+            "image": {
+              "@id": "https://www.sumasoft.com/#/schema/logo/image/"
+            },
+            "sameAs": [
+              "https://www.facebook.com/SumaSoftPvtLtd/",
+              "https://x.com/SumaSoftPvtLtd",
+              "https://www.instagram.com/sumasoftpvtlimited/",
+              "https://www.linkedin.com/company/suma-soft-pvt-ltd/",
+              "https://www.youtube.com/c/SumaSoft1"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "metadata": {
+    "fetch_method": "requests",
+    "http_status": 200,
+    "scraped_at": "2026-12-02T06:30:57.858628",
+    "fallback_reason": null,
+    "response_length": 414381,
+    "extracted_text_length": 3139,
+    "content_selection_strategy": "page_elementor"
+  }
+}

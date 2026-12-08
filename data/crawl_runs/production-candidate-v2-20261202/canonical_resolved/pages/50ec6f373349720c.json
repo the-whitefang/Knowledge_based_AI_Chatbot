@@ -1,0 +1,242 @@
+{
+  "aliases": [],
+  "site": {
+    "name": "Suma Soft",
+    "homepage_url": "https://www.sumasoft.com/"
+  },
+  "navigation_path": [],
+  "navigation_paths": [],
+  "navigation_status": "not_derived",
+  "page": {
+    "url": "https://www.sumasoft.com/blogs/bpm-services/pre-admission-patient-access-documentation",
+    "canonical_url": "https://www.sumasoft.com/blogs/bpm-services/pre-admission-patient-access-documentation",
+    "canonical_url_source": "html",
+    "title": "Ensuring Patient Well-being through Efficient Pre-Admission Document Management",
+    "description": "Understand the crucial role of Pre-Admission Document Indexing in ensuring Patient health and safety. Learn how efficiently managing pre-admission documents can improve Patient outcomes, reduce errors, and enhance overall patient care. Stay informed on the significance of Pre-Admission Document Indexing in the healthcare industry.",
+    "category": "Blogs",
+    "subcategory": "Bpm Services",
+    "content": {
+      "sections": [
+        {
+          "heading": "Pre- Admission Patient Access Documentation",
+          "level": 1,
+          "content": "When it comes to pre-admission patient access, easy and efficient document indexing is key to streamlining the patient experience. Healthcare organizations must be able to quickly and easily access medical information that is necessary to ensure the patient’s health and safety.\n\nPre-admission patient access is a process of bookmarking and indexing documents such as appointment information, pathology reports, radiology records and lab reports. This information must be easily accessible to healthcare providers in order to provide the best possible patient care. To do this, healthcare organizations must have efficient document indexing capabilities that allow for quick retrieval and availability of patient data.\n\nAn easy and efficient document indexing process can help healthcare organizations by allowing staff to quickly locate and access the necessary patient’s medical information. This can help physicians make decisions effectively and quickly, allowing them to provide better and more timely care. Additionally, efficient document indexing can reduce the amount of time it takes to triage patients, which can help reduce wait times and improve patient satisfaction.\n\nHow effectively Suma Soft is handling the Pre-admission Patient Access Document Indexing?\n\nWe at Suma Soft understand the importance of quick and easy availability of Patient’s pre-admissions healthcare information. Our team of Patient Access Analysts are proficient in indexing of various documents such as Pathology Reports, Radiology records, Lab Reports, Clinical Notes from PCP, Cardiology report, Diagnosis details, etc.\n\nOur professionals also have great knowledge and proficiency in working on the leading CRM systems, such as Oncore, Cerner, Soarian, Change Healthcare and Trace.",
+          "subsections": []
+        }
+      ]
+    },
+    "links": [],
+    "images": [
+      {
+        "url": "https://www.sumasoft.com/wp-content/uploads/2023/02/Patient-Pre-admission-Documentation-5.png.webp",
+        "alt": "Patient Pre-admission Documentation 5)",
+        "title": null
+      }
+    ],
+    "tables": [],
+    "relationships": {
+      "related_content": []
+    },
+    "structured_metadata": {
+      "json_ld": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": [
+                "Article",
+                "BlogPosting"
+              ],
+              "@id": "https://www.sumasoft.com/blogs/bpm-services/pre-admission-patient-access-documentation/#article",
+              "isPartOf": {
+                "@id": "https://www.sumasoft.com/blogs/bpm-services/pre-admission-patient-access-documentation/"
+              },
+              "author": {
+                "name": "Abhishek Shinde",
+                "@id": "https://www.sumasoft.com/#/schema/person/11f4aeb8944c0bb779862a0d71996cb7"
+              },
+              "headline": "Pre- Admission Patient Access Documentation",
+              "datePublished": "2023-02-10T07:18:37+00:00",
+              "dateModified": "2026-05-22T12:33:55+00:00",
+              "mainEntityOfPage": {
+                "@id": "https://www.sumasoft.com/blogs/bpm-services/pre-admission-patient-access-documentation/"
+              },
+              "wordCount": 260,
+              "publisher": {
+                "@id": "https://www.sumasoft.com/#organization"
+              },
+              "image": {
+                "@id": "https://www.sumasoft.com/blogs/bpm-services/pre-admission-patient-access-documentation/#primaryimage"
+              },
+              "thumbnailUrl": "https://www.sumasoft.com/wp-content/uploads/2023/02/access-documentation-1.webp",
+              "articleSection": [
+                "BPM Services"
+              ],
+              "inLanguage": "en-US"
+            },
+            {
+              "@type": "WebPage",
+              "@id": "https://www.sumasoft.com/blogs/bpm-services/pre-admission-patient-access-documentation/",
+              "url": "https://www.sumasoft.com/blogs/bpm-services/pre-admission-patient-access-documentation/",
+              "name": "Ensuring Patient Well-being through Efficient Pre-Admission Document Management",
+              "isPartOf": {
+                "@id": "https://www.sumasoft.com/#website"
+              },
+              "primaryImageOfPage": {
+                "@id": "https://www.sumasoft.com/blogs/bpm-services/pre-admission-patient-access-documentation/#primaryimage"
+              },
+              "image": {
+                "@id": "https://www.sumasoft.com/blogs/bpm-services/pre-admission-patient-access-documentation/#primaryimage"
+              },
+              "thumbnailUrl": "https://www.sumasoft.com/wp-content/uploads/2023/02/access-documentation-1.webp",
+              "datePublished": "2023-02-10T07:18:37+00:00",
+              "dateModified": "2026-05-22T12:33:55+00:00",
+              "description": "Understand the crucial role of Pre-Admission Document Indexing in ensuring Patient health and safety. Learn how efficiently managing pre-admission documents can improve Patient outcomes, reduce errors, and enhance overall patient care. Stay informed on the significance of Pre-Admission Document Indexing in the healthcare industry.",
+              "breadcrumb": {
+                "@id": "https://www.sumasoft.com/blogs/bpm-services/pre-admission-patient-access-documentation/#breadcrumb"
+              },
+              "inLanguage": "en-US",
+              "potentialAction": [
+                {
+                  "@type": "ReadAction",
+                  "target": [
+                    "https://www.sumasoft.com/blogs/bpm-services/pre-admission-patient-access-documentation/"
+                  ]
+                }
+              ]
+            },
+            {
+              "@type": "ImageObject",
+              "inLanguage": "en-US",
+              "@id": "https://www.sumasoft.com/blogs/bpm-services/pre-admission-patient-access-documentation/#primaryimage",
+              "url": "https://www.sumasoft.com/wp-content/uploads/2023/02/access-documentation-1.webp",
+              "contentUrl": "https://www.sumasoft.com/wp-content/uploads/2023/02/access-documentation-1.webp",
+              "width": 854,
+              "height": 569,
+              "caption": "Pre- Admission Patient Access Documentation"
+            },
+            {
+              "@type": "BreadcrumbList",
+              "@id": "https://www.sumasoft.com/blogs/bpm-services/pre-admission-patient-access-documentation/#breadcrumb",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Pre- Admission Patient Access Documentation",
+                  "item": "https://www.sumasoft.com/blogs/bpm-services/pre-admission-patient-access-documentation/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "Blogs",
+                  "item": "https://www.sumasoft.com/blogs/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 3,
+                  "name": "BPM Services",
+                  "item": "https://www.sumasoft.com/category/blogs/bpm-services/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 4,
+                  "name": "Pre- Admission Patient Access Documentation"
+                }
+              ]
+            },
+            {
+              "@type": "WebSite",
+              "@id": "https://www.sumasoft.com/#website",
+              "url": "https://www.sumasoft.com/",
+              "name": "Suma Soft",
+              "description": "Reimagining Digital Prosperity",
+              "publisher": {
+                "@id": "https://www.sumasoft.com/#organization"
+              },
+              "potentialAction": [
+                {
+                  "@type": "SearchAction",
+                  "target": {
+                    "@type": "EntryPoint",
+                    "urlTemplate": "https://www.sumasoft.com/?s={search_term_string}"
+                  },
+                  "query-input": {
+                    "@type": "PropertyValueSpecification",
+                    "valueRequired": true,
+                    "valueName": "search_term_string"
+                  }
+                }
+              ],
+              "inLanguage": "en-US"
+            },
+            {
+              "@type": "Organization",
+              "@id": "https://www.sumasoft.com/#organization",
+              "name": "Suma Soft",
+              "url": "https://www.sumasoft.com/",
+              "logo": {
+                "@type": "ImageObject",
+                "inLanguage": "en-US",
+                "@id": "https://www.sumasoft.com/#/schema/logo/image/",
+                "url": "https://www.sumasoft.com/wp-content/uploads/2021/02/suma-soft-logo-1.png",
+                "contentUrl": "https://www.sumasoft.com/wp-content/uploads/2021/02/suma-soft-logo-1.png",
+                "width": 842,
+                "height": 446,
+                "caption": "Suma Soft"
+              },
+              "image": {
+                "@id": "https://www.sumasoft.com/#/schema/logo/image/"
+              },
+              "sameAs": [
+                "https://www.facebook.com/SumaSoftPvtLtd/",
+                "https://x.com/SumaSoftPvtLtd",
+                "https://www.instagram.com/sumasoftpvtlimited/",
+                "https://www.linkedin.com/company/suma-soft-pvt-ltd/",
+                "https://www.youtube.com/c/SumaSoft1"
+              ]
+            },
+            {
+              "@type": "Person",
+              "@id": "https://www.sumasoft.com/#/schema/person/11f4aeb8944c0bb779862a0d71996cb7",
+              "name": "Abhishek Shinde",
+              "image": {
+                "@type": "ImageObject",
+                "inLanguage": "en-US",
+                "@id": "https://secure.gravatar.com/avatar/e519cf01d090e96bb1c98f0a5de912f2545391c110e9aeecfa00ce1f3feed355?s=96&d=mm&r=g",
+                "url": "https://secure.gravatar.com/avatar/e519cf01d090e96bb1c98f0a5de912f2545391c110e9aeecfa00ce1f3feed355?s=96&d=mm&r=g",
+                "contentUrl": "https://secure.gravatar.com/avatar/e519cf01d090e96bb1c98f0a5de912f2545391c110e9aeecfa00ce1f3feed355?s=96&d=mm&r=g",
+                "caption": "Abhishek Shinde"
+              },
+              "sameAs": [
+                "https://staging.sumasoft.com"
+              ],
+              "url": "https://www.sumasoft.com/author/controller/"
+            }
+          ]
+        }
+      ]
+    },
+    "extraction_metadata": {
+      "fetch_method": "requests",
+      "http_status": 200,
+      "scraped_at": "2026-12-02T07:16:50.086920",
+      "fallback_reason": null,
+      "response_length": 388114,
+      "extracted_text_length": 1770,
+      "content_selection_strategy": "page_elementor",
+      "heading_source": "dom",
+      "description_source": "meta_description"
+    }
+  },
+  "preferred_url": "https://www.sumasoft.com/blogs/bpm-services/pre-admission-patient-access-documentation",
+  "schema_version": "2.0",
+  "page_id": "50ec6f373349720c",
+  "resolution_status": "unique",
+  "provenance": {
+    "source_files": [
+      "de0399fdb9fb42207860fa3d6c43c71a.json"
+    ],
+    "record_count": 1,
+    "minimum_content_similarity": 1.0
+  }
+}

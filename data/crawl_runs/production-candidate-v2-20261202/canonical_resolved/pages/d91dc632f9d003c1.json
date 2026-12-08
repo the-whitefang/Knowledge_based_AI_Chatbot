@@ -1,0 +1,297 @@
+{
+  "aliases": [],
+  "site": {
+    "name": "Suma Soft",
+    "homepage_url": "https://www.sumasoft.com/"
+  },
+  "navigation_path": [],
+  "navigation_paths": [],
+  "navigation_status": "not_derived",
+  "page": {
+    "url": "https://www.sumasoft.com/case-studies/suma-softs-subscription-management-bpo-services-for-a-leading-publishing-house-in-the-usa",
+    "canonical_url": "https://www.sumasoft.com/case-studies/suma-softs-subscription-management-bpo-services-for-a-leading-publishing-house-in-the-usa",
+    "canonical_url_source": "html",
+    "title": "Suma Soft| Case Study| Data Entry Services",
+    "description": "Suma Soft's subscription management BPO services & Data Entry Services helped a Leading Publishing House in the USA. Read more in this case study.",
+    "category": "Case Studies",
+    "subcategory": "Suma Softs Subscription Management Bpo Services For A Leading Publishing House In The Usa",
+    "content": {
+      "sections": [
+        {
+          "heading": "Subscription Management BPO Services",
+          "level": 1,
+          "content": "Suma Soft's Subscription Management BPO Services for a Leading Publishing House in the USA",
+          "subsections": [
+            {
+              "heading": "Client’s Background",
+              "level": 4,
+              "content": "The client is a leading American publishing house with some of the most popular Magazine Titles and largest subscriptions.",
+              "subsections": []
+            },
+            {
+              "heading": "Project Requirements",
+              "level": 4,
+              "content": "",
+              "subsections": [
+                {
+                  "heading": "Reducing TAT & Coverage",
+                  "level": 5,
+                  "content": "Subscription management was taking three weeks to get renewals. With changing customer demands, this was required to be lowered significantly. Special requests such as cancellations, refunds, etc., needed faster turnaround times. To reduce TAT and provide faster transaction processing a 24x6 coverage was also required.",
+                  "subsections": []
+                },
+                {
+                  "heading": "Cost-effective Subscription Management",
+                  "level": 5,
+                  "content": "The client was looking for a significant saving in their subscription management and fulfillment. The majority of the work was being done on-shore on client premises.",
+                  "subsections": []
+                },
+                {
+                  "heading": "Scalability & Flexibility and 24x7 operations",
+                  "level": 5,
+                  "content": "The client's business volume experienced periodic seasonal peaks and needed the scalability and flexibility in having additional or fewer resources to map the business requirements. This wasn't proving easy internally.",
+                  "subsections": []
+                }
+              ]
+            },
+            {
+              "heading": "Solution",
+              "level": 4,
+              "content": "Suma Soft put in place a scalable Subscription Management team consisting of experienced associates with extensive training on order management. The flexible staffing plan was tailored to meet the seasonal peaks with buffer cross-trained staff who were always available to meet any peak-load or seasonal load. The process-focused and quality systems implemented at Suma Soft resulted in meeting client SLAs for quick turnaround time and quality. Additionally, we provided a flexible staffing model to meet business goals.",
+              "subsections": [
+                {
+                  "heading": "The following critical business processes implemented for the client",
+                  "level": 5,
+                  "content": "",
+                  "subsections": []
+                },
+                {
+                  "heading": "Subscription Order Management",
+                  "level": 5,
+                  "content": "This included new orders and renewals of subscriptions. Furthermore, we handled cancellations and modifications to the existing subscriptions and updated the subscription period and the premiums associated with the orders. Subscriptions were managed for various titles of clients and of other Publishers.",
+                  "subsections": []
+                },
+                {
+                  "heading": "Exception Handling",
+                  "level": 5,
+                  "content": "It is critical as it deals with subscribers' money. The payments received in the form of checks from the US and Canadian subscribers were processed with accuracy. These values reflected against the orders and enabled the agents to take necessary action for the paid subscriptions.",
+                  "subsections": []
+                },
+                {
+                  "heading": "Check Processing",
+                  "level": 5,
+                  "content": "Certain orders or requests that do not follow the standard norm needed special handling. These requests were routed to the Exception queue. The request was understood and analyzed by the team in detail. Based on the analysis, appropriate actions were taken to process the request.",
+                  "subsections": []
+                }
+              ]
+            },
+            {
+              "heading": "Solution",
+              "level": 4,
+              "content": "Over the past five years of services, the team has grown by 100% to take on additional order workload.\n\nStandard productivity benchmarks for each type of order transaction ensured efficient performance.\n\nReduced cost by over 40%, which has helped maintain positive brand loyalty within existing customers.",
+              "subsections": []
+            },
+            {
+              "heading": "Our Other Case Studies",
+              "level": 3,
+              "content": "",
+              "subsections": []
+            },
+            {
+              "heading": "Let's Create Prosperity For Us And Brighter Future Together",
+              "level": 2,
+              "content": "We focus on the IT solutions, so you can focus on your business. See what we can do for you today!\n\nLet's Connect !",
+              "subsections": []
+            }
+          ]
+        }
+      ]
+    },
+    "links": [
+      {
+        "text": "Let's Connect !",
+        "url": "https://www.sumasoft.com/contact-us"
+      }
+    ],
+    "images": [
+      {
+        "url": "https://www.sumasoft.com/wp-content/uploads/2021/10/colleagues-discussing-magazine-article.webp",
+        "alt": "Client’s Background",
+        "title": null
+      },
+      {
+        "url": "https://www.sumasoft.com/wp-content/uploads/2021/10/Featured10-scaled-1.webp",
+        "alt": "Project-requirment",
+        "title": null
+      },
+      {
+        "url": "https://www.sumasoft.com/wp-content/uploads/2021/10/performance-metric-1.webp",
+        "alt": "Project-requirment",
+        "title": null
+      },
+      {
+        "url": "https://www.sumasoft.com/wp-content/uploads/2021/10/1682404496916.webp",
+        "alt": "Solution",
+        "title": null
+      },
+      {
+        "url": "https://www.sumasoft.com/wp-content/uploads/2021/10/manfaat-transaksi-online.webp",
+        "alt": "Solution",
+        "title": null
+      },
+      {
+        "url": "https://www.sumasoft.com/wp-content/uploads/2021/10/IT-team.webp",
+        "alt": "Solution",
+        "title": null
+      }
+    ],
+    "tables": [],
+    "relationships": {
+      "related_content": []
+    },
+    "structured_metadata": {
+      "json_ld": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "WebPage",
+              "@id": "https://www.sumasoft.com/case-studies/suma-softs-subscription-management-bpo-services-for-a-leading-publishing-house-in-the-usa/",
+              "url": "https://www.sumasoft.com/case-studies/suma-softs-subscription-management-bpo-services-for-a-leading-publishing-house-in-the-usa/",
+              "name": "Suma Soft| Case Study| Data Entry Services",
+              "isPartOf": {
+                "@id": "https://www.sumasoft.com/#website"
+              },
+              "primaryImageOfPage": {
+                "@id": "https://www.sumasoft.com/case-studies/suma-softs-subscription-management-bpo-services-for-a-leading-publishing-house-in-the-usa/#primaryimage"
+              },
+              "image": {
+                "@id": "https://www.sumasoft.com/case-studies/suma-softs-subscription-management-bpo-services-for-a-leading-publishing-house-in-the-usa/#primaryimage"
+              },
+              "thumbnailUrl": "https://www.sumasoft.com/wp-content/uploads/2021/10/Suma-Softs-Subscription-Management-Bpo-Services-for-a-Leading-Publishing-House-in-the-USA-min-300x217-1.webp",
+              "datePublished": "2021-10-01T12:11:11+00:00",
+              "dateModified": "2025-04-07T11:39:52+00:00",
+              "description": "Suma Soft's subscription management BPO services & Data Entry Services helped a Leading Publishing House in the USA. Read more in this case study.",
+              "breadcrumb": {
+                "@id": "https://www.sumasoft.com/case-studies/suma-softs-subscription-management-bpo-services-for-a-leading-publishing-house-in-the-usa/#breadcrumb"
+              },
+              "inLanguage": "en-US",
+              "potentialAction": [
+                {
+                  "@type": "ReadAction",
+                  "target": [
+                    "https://www.sumasoft.com/case-studies/suma-softs-subscription-management-bpo-services-for-a-leading-publishing-house-in-the-usa/"
+                  ]
+                }
+              ]
+            },
+            {
+              "@type": "ImageObject",
+              "inLanguage": "en-US",
+              "@id": "https://www.sumasoft.com/case-studies/suma-softs-subscription-management-bpo-services-for-a-leading-publishing-house-in-the-usa/#primaryimage",
+              "url": "https://www.sumasoft.com/wp-content/uploads/2021/10/Suma-Softs-Subscription-Management-Bpo-Services-for-a-Leading-Publishing-House-in-the-USA-min-300x217-1.webp",
+              "contentUrl": "https://www.sumasoft.com/wp-content/uploads/2021/10/Suma-Softs-Subscription-Management-Bpo-Services-for-a-Leading-Publishing-House-in-the-USA-min-300x217-1.webp",
+              "width": 300,
+              "height": 217
+            },
+            {
+              "@type": "BreadcrumbList",
+              "@id": "https://www.sumasoft.com/case-studies/suma-softs-subscription-management-bpo-services-for-a-leading-publishing-house-in-the-usa/#breadcrumb",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Portfolios",
+                  "item": "https://www.sumasoft.com/portfolios/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "Case Studies",
+                  "item": "https://www.sumasoft.com/case-studies/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 3,
+                  "name": "Suma Soft’s Subscription Management Bpo Services for a Leading Publishing House in the USA"
+                }
+              ]
+            },
+            {
+              "@type": "WebSite",
+              "@id": "https://www.sumasoft.com/#website",
+              "url": "https://www.sumasoft.com/",
+              "name": "Suma Soft",
+              "description": "Reimagining Digital Prosperity",
+              "publisher": {
+                "@id": "https://www.sumasoft.com/#organization"
+              },
+              "potentialAction": [
+                {
+                  "@type": "SearchAction",
+                  "target": {
+                    "@type": "EntryPoint",
+                    "urlTemplate": "https://www.sumasoft.com/?s={search_term_string}"
+                  },
+                  "query-input": {
+                    "@type": "PropertyValueSpecification",
+                    "valueRequired": true,
+                    "valueName": "search_term_string"
+                  }
+                }
+              ],
+              "inLanguage": "en-US"
+            },
+            {
+              "@type": "Organization",
+              "@id": "https://www.sumasoft.com/#organization",
+              "name": "Suma Soft",
+              "url": "https://www.sumasoft.com/",
+              "logo": {
+                "@type": "ImageObject",
+                "inLanguage": "en-US",
+                "@id": "https://www.sumasoft.com/#/schema/logo/image/",
+                "url": "https://www.sumasoft.com/wp-content/uploads/2021/02/suma-soft-logo-1.png",
+                "contentUrl": "https://www.sumasoft.com/wp-content/uploads/2021/02/suma-soft-logo-1.png",
+                "width": 842,
+                "height": 446,
+                "caption": "Suma Soft"
+              },
+              "image": {
+                "@id": "https://www.sumasoft.com/#/schema/logo/image/"
+              },
+              "sameAs": [
+                "https://www.facebook.com/SumaSoftPvtLtd/",
+                "https://x.com/SumaSoftPvtLtd",
+                "https://www.instagram.com/sumasoftpvtlimited/",
+                "https://www.linkedin.com/company/suma-soft-pvt-ltd/",
+                "https://www.youtube.com/c/SumaSoft1"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "extraction_metadata": {
+      "fetch_method": "requests",
+      "http_status": 200,
+      "scraped_at": "2026-12-02T07:18:51.408380",
+      "fallback_reason": null,
+      "response_length": 409999,
+      "extracted_text_length": 2721,
+      "content_selection_strategy": "page_elementor",
+      "heading_source": "dom",
+      "description_source": "meta_description"
+    }
+  },
+  "preferred_url": "https://www.sumasoft.com/case-studies/suma-softs-subscription-management-bpo-services-for-a-leading-publishing-house-in-the-usa",
+  "schema_version": "2.0",
+  "page_id": "d91dc632f9d003c1",
+  "resolution_status": "unique",
+  "provenance": {
+    "source_files": [
+      "b8ca6098e6445757b3811984e76af52c.json"
+    ],
+    "record_count": 1,
+    "minimum_content_similarity": 1.0
+  }
+}

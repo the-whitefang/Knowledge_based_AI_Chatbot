@@ -1,0 +1,551 @@
+{
+  "aliases": [],
+  "site": {
+    "name": "Suma Soft",
+    "homepage_url": "https://www.sumasoft.com/"
+  },
+  "navigation_path": [],
+  "navigation_paths": [],
+  "navigation_status": "not_derived",
+  "page": {
+    "url": "https://www.sumasoft.com/application-services/data-engineering-services",
+    "canonical_url": "https://www.sumasoft.com/application-services/data-engineering-services",
+    "canonical_url_source": "html",
+    "title": "Data Engineering Services | Transform Data into Business Value",
+    "description": "Utilize the power of your data with our end-to-end data engineering services. Build reliable pipelines, optimize storage, and drive smarter decisions.",
+    "category": "Application Services",
+    "subcategory": "Data Engineering Services",
+    "content": {
+      "sections": [
+        {
+          "heading": "Data Engineering Services",
+          "level": 1,
+          "content": "Inefficient data management, disparate sources, and overwhelming volumes can challenge extracting meaningful insights. Data engineering services address these bottlenecks, ensuring analysts and data scientists focus on analysis and innovation. This enhances efficiency, minimizes missed opportunities, and reduces costly missteps. Data Engineering is the key to unlocking your data’s potential. Data Engineering consulting is the art of transforming vast, unruly data into a well-structured, high-performance asset. Our Data Engineering services and expertise empower you to make informed, timely decisions that drive your business forward. At Suma Soft, we specialize in accelerating your journey from data chaos to actionable insights. We offer end-to-end Data Engineering solutions that address your pain points directly. We ensure data quality and trust so you can rely on your insights. Our special AI and ML-powered digital tools speed up your data projects, keeping up with the modern need for size, speed, and value. In a world where data is king, we are your trusted ally. Let Suma Soft guide you toward a future where data engineering services steer decisions and your organization flourishes. Introducing the future of Data Engineering, where your data becomes your greatest asset, and every insight leads to action.\n\nInefficient data management, disparate sources, and overwhelming volumes can challenge extracting meaningful insights. Data engineering services address these bottlenecks, ensuring analysts and data scientists focus on analysis and innovation. This enhances efficiency, minimizes missed opportunities, and reduces costly missteps.\n\nData Engineering is the key to unlocking your data’s potential. Data Engineering consulting is the art of transforming vast, unruly data into a well-structured, high-performance asset. Our Data Engineering services and expertise empower you to make informed, timely decisions that drive your business forward.\n\nAt Suma Soft, we specialize in accelerating your journey from data chaos to actionable insights. We offer end-to-end Data Engineering solutions that address your pain points directly. We ensure data quality and trust so you can rely on your insights. Our special AI and ML-powered digital tools speed up your data projects, keeping up with the modern need for size, speed, and value.\n\nIn a world where data is king, we are your trusted ally. Let Suma Soft guide you toward a future where data engineering services steer decisions and your organization flourishes. Introducing the future of Data Engineering, where your data becomes your greatest asset, and every insight leads to action.",
+          "subsections": [
+            {
+              "heading": "Service Provided",
+              "level": 2,
+              "content": "Data Pipeline Development Data Quality Assurance Cloud-Based Scalability Processing data in real-time and batches Data Architecture Design Data Lake Implementation Data Pipeline Development We specialize in creating efficient data pipelines that seamlessly move and transform data between systems. These pipelines are the backbone of your data infrastructure, ensuring reliable data flow. Data Quality Assurance Our experts meticulously check and standardize data to ensure its accuracy, completeness, and consistency. This ensures that your analytics have a solid foundation of reliable information. Cloud-Based Scalability We design scalable Data Engineering solutions that can handle vast volumes of data in cloud environments. This flexibility ensures your data infrastructure can adapt to your growing needs. Processing data in real-time and batches We’ve covered all your data processing needs, whether you require real-time insights or batch processing. Our customized data engineering solutions are here to meet your requirements. Data Architecture Design Our experts craft tailored Data Engineering Solutions to meet your requirements. They emphasize preparing and automating ETL processes for multi-structured data, ensuring efficient data management. Data Lake Implementation Data Lakes are cost-effective options for storing and processing data. We leverage Data Lakes to address various business challenges, from product traceability to IoT data reporting.\n\nData Pipeline Development Data Quality Assurance Cloud-Based Scalability Processing data in real-time and batches Data Architecture Design Data Lake Implementation",
+              "subsections": [
+                {
+                  "heading": "Data Pipeline Development",
+                  "level": 3,
+                  "content": "",
+                  "subsections": [
+                    {
+                      "heading": "Data Quality Assurance",
+                      "level": 4,
+                      "content": "",
+                      "subsections": [
+                        {
+                          "heading": "Cloud-Based Scalability",
+                          "level": 5,
+                          "content": "",
+                          "subsections": [
+                            {
+                              "heading": "Processing data in real-time and batches",
+                              "level": 6,
+                              "content": "",
+                              "subsections": []
+                            },
+                            {
+                              "heading": "Data Architecture Design",
+                              "level": 6,
+                              "content": "",
+                              "subsections": []
+                            },
+                            {
+                              "heading": "Data Lake Implementation",
+                              "level": 6,
+                              "content": "Data Pipeline Development We specialize in creating efficient data pipelines that seamlessly move and transform data between systems. These pipelines are the backbone of your data infrastructure, ensuring reliable data flow. Data Quality Assurance Our experts meticulously check and standardize data to ensure its accuracy, completeness, and consistency. This ensures that your analytics have a solid foundation of reliable information. Cloud-Based Scalability We design scalable Data Engineering solutions that can handle vast volumes of data in cloud environments. This flexibility ensures your data infrastructure can adapt to your growing needs. Processing data in real-time and batches We’ve covered all your data processing needs, whether you require real-time insights or batch processing. Our customized data engineering solutions are here to meet your requirements. Data Architecture Design Our experts craft tailored Data Engineering Solutions to meet your requirements. They emphasize preparing and automating ETL processes for multi-structured data, ensuring efficient data management. Data Lake Implementation Data Lakes are cost-effective options for storing and processing data. We leverage Data Lakes to address various business challenges, from product traceability to IoT data reporting.",
+                              "subsections": []
+                            },
+                            {
+                              "heading": "Data Pipeline Development",
+                              "level": 6,
+                              "content": "We specialize in creating efficient data pipelines that seamlessly move and transform data between systems. These pipelines are the backbone of your data infrastructure, ensuring reliable data flow.",
+                              "subsections": []
+                            },
+                            {
+                              "heading": "Data Quality Assurance",
+                              "level": 6,
+                              "content": "Our experts meticulously check and standardize data to ensure its accuracy, completeness, and consistency. This ensures that your analytics have a solid foundation of reliable information.",
+                              "subsections": []
+                            },
+                            {
+                              "heading": "Cloud-Based Scalability",
+                              "level": 6,
+                              "content": "We design scalable Data Engineering solutions that can handle vast volumes of data in cloud environments. This flexibility ensures your data infrastructure can adapt to your growing needs.",
+                              "subsections": []
+                            },
+                            {
+                              "heading": "Processing data in real-time and batches",
+                              "level": 6,
+                              "content": "We’ve covered all your data processing needs, whether you require real-time insights or batch processing. Our customized data engineering solutions are here to meet your requirements.",
+                              "subsections": []
+                            },
+                            {
+                              "heading": "Data Architecture Design",
+                              "level": 6,
+                              "content": "Our experts craft tailored Data Engineering Solutions to meet your requirements. They emphasize preparing and automating ETL processes for multi-structured data, ensuring efficient data management.",
+                              "subsections": []
+                            },
+                            {
+                              "heading": "Data Lake Implementation",
+                              "level": 6,
+                              "content": "Data Lakes are cost-effective options for storing and processing data. We leverage Data Lakes to address various business challenges, from product traceability to IoT data reporting.\n\nOur Data Engineering services aim to streamline data operations, enhance data quality, and facilitate data-driven decision-making.",
+                              "subsections": []
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "Here to Help with Your Every Business Need",
+              "level": 2,
+              "content": "Let's Connect!",
+              "subsections": []
+            },
+            {
+              "heading": "Development Process",
+              "level": 2,
+              "content": "Understanding Business Needs and Technical Requirements Analysis of Existing and Future Data Sources Building and Implementing a Data Lake Designing and Implementing Data Pipelines Automation and Deployment Testing and Optimization Understanding Business Needs and Technical Requirements Our experienced Data Engineering consulting team collaborates closely with you. We initiate workshops and discovery calls with potential end-users, gathering essential insights from technical departments. Analysis of Existing and Future Data Sources Analysing current data sources maximizes data value. We identify and prioritize structured and unstructured data sources to optimize your information. Building and Implementing a Data Lake Data Lakes offers cost-effective data storage solutions. These repositories store raw and processed structured and unstructured data files, providing flexibility in data management. We establish Data Lakes using tools like Hadoop, S3, GCS, or Azure Data Lake, whether on-premises or in the cloud. Designing and Implementing Data Pipelines Data engineering services work magic in data pipelines. We design and implement data processing jobs, converting raw data into meaningful insights and creating unified data models. Automation and Deployment DevOps takes the stage, streamlining the data pipeline deployment process. Our team develops a robust DevOps strategy, ensuring efficient pipeline management and deployment automation. This strategy saves valuable time and ensures a hassle-free process. Testing and Optimization In the final stage, we focus on testing, measuring, and learning. Rigorous testing and optimization are pivotal to ensure the seamless functioning of our Data Engineering services. Automation through DevOps continues to play a vital role, ensuring a reliable and efficient process.\n\nUnderstanding Business Needs and Technical Requirements Analysis of Existing and Future Data Sources Building and Implementing a Data Lake Designing and Implementing Data Pipelines Automation and Deployment Testing and Optimization",
+              "subsections": [
+                {
+                  "heading": "Understanding Business Needs and Technical Requirements",
+                  "level": 3,
+                  "content": "",
+                  "subsections": [
+                    {
+                      "heading": "Analysis of Existing and Future Data Sources",
+                      "level": 4,
+                      "content": "",
+                      "subsections": [
+                        {
+                          "heading": "Building and Implementing a Data Lake",
+                          "level": 5,
+                          "content": "",
+                          "subsections": [
+                            {
+                              "heading": "Designing and Implementing Data Pipelines",
+                              "level": 6,
+                              "content": "",
+                              "subsections": []
+                            },
+                            {
+                              "heading": "Automation and Deployment",
+                              "level": 6,
+                              "content": "",
+                              "subsections": []
+                            },
+                            {
+                              "heading": "Testing and Optimization",
+                              "level": 6,
+                              "content": "Understanding Business Needs and Technical Requirements Our experienced Data Engineering consulting team collaborates closely with you. We initiate workshops and discovery calls with potential end-users, gathering essential insights from technical departments. Analysis of Existing and Future Data Sources Analysing current data sources maximizes data value. We identify and prioritize structured and unstructured data sources to optimize your information. Building and Implementing a Data Lake Data Lakes offers cost-effective data storage solutions. These repositories store raw and processed structured and unstructured data files, providing flexibility in data management. We establish Data Lakes using tools like Hadoop, S3, GCS, or Azure Data Lake, whether on-premises or in the cloud. Designing and Implementing Data Pipelines Data engineering services work magic in data pipelines. We design and implement data processing jobs, converting raw data into meaningful insights and creating unified data models. Automation and Deployment DevOps takes the stage, streamlining the data pipeline deployment process. Our team develops a robust DevOps strategy, ensuring efficient pipeline management and deployment automation. This strategy saves valuable time and ensures a hassle-free process. Testing and Optimization In the final stage, we focus on testing, measuring, and learning. Rigorous testing and optimization are pivotal to ensure the seamless functioning of our Data Engineering services. Automation through DevOps continues to play a vital role, ensuring a reliable and efficient process.",
+                              "subsections": []
+                            },
+                            {
+                              "heading": "Understanding Business Needs and Technical Requirements",
+                              "level": 6,
+                              "content": "Our experienced Data Engineering consulting team collaborates closely with you. We initiate workshops and discovery calls with potential end-users, gathering essential insights from technical departments.",
+                              "subsections": []
+                            },
+                            {
+                              "heading": "Analysis of Existing and Future Data Sources",
+                              "level": 6,
+                              "content": "Analysing current data sources maximizes data value. We identify and prioritize structured and unstructured data sources to optimize your information.",
+                              "subsections": []
+                            },
+                            {
+                              "heading": "Building and Implementing a Data Lake",
+                              "level": 6,
+                              "content": "Data Lakes offers cost-effective data storage solutions. These repositories store raw and processed structured and unstructured data files, providing flexibility in data management. We establish Data Lakes using tools like Hadoop, S3, GCS, or Azure Data Lake, whether on-premises or in the cloud.",
+                              "subsections": []
+                            },
+                            {
+                              "heading": "Designing and Implementing Data Pipelines",
+                              "level": 6,
+                              "content": "Data engineering services work magic in data pipelines. We design and implement data processing jobs, converting raw data into meaningful insights and creating unified data models.",
+                              "subsections": []
+                            },
+                            {
+                              "heading": "Automation and Deployment",
+                              "level": 6,
+                              "content": "DevOps takes the stage, streamlining the data pipeline deployment process. Our team develops a robust DevOps strategy, ensuring efficient pipeline management and deployment automation. This strategy saves valuable time and ensures a hassle-free process.",
+                              "subsections": []
+                            },
+                            {
+                              "heading": "Testing and Optimization",
+                              "level": 6,
+                              "content": "In the final stage, we focus on testing, measuring, and learning. Rigorous testing and optimization are pivotal to ensure the seamless functioning of our Data Engineering services. Automation through DevOps continues to play a vital role, ensuring a reliable and efficient process.\n\nAt Suma Soft, we’re dedicated to making your data a valuable asset, and we’re excited to start this journey together with you.",
+                              "subsections": []
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "Why To Choose Us",
+              "level": 2,
+              "content": "Make data work for you with our Data Engineering Services. Data plays a critical role in today’s fast-paced business environment. Harnessing its full potential requires robust Data Engineering solutions. Here’s why you should choose our services:\n\nInformed Decision-Making Enhanced Product Quality and User Experiences Discover New Opportunities Cost Efficiency End-to-end Solutions Modernization Accelerators Robust and High-Performing Models Embedded Generative AI Services Generative AI Where You Need It Informed Decision-Making Gain a competitive edge by making data-backed decisions. Our Data engineering Consulting services empower you with powerful insights, turning raw data into a strategic asset. Enhanced Product Quality and User Experiences Analyse gathered data to understand your customers better. Improve your products and services, enhancing user satisfaction and loyalty with our Data Engineering Solutions. Discover New Opportunities By mining historical data, predict future trends and behaviors. Uncover hidden opportunities for growth and innovation. Cost Efficiency Simplify your data architecture to reduce operational costs and increase profitability. We optimize data processes, making every resource count. End-to-end Solutions Wherever you are in your data journey, we offer complete end-to-end data engineering solutions. We are committed to realizing your vision of an insights-driven enterprise. Modernization Accelerators We ensure your data system grows with your business using our data platform upgrades and business solutions. Robust and High-Performing Models Our AI models use advanced technology and our industry knowledge to help you improve them with your data. Embedded Generative AI Services We seamlessly integrate generative AI into your existing business processes, making it easier for you to leverage the latest innovations. Generative AI Where You Need It You can use generative AI in the public cloud or your data centers, combining it with your data and applications. Opt for our AI/ML services, tailored to prioritize your distinct needs and elevate your business with ingenious solutions.\n\nInformed Decision-Making Enhanced Product Quality and User Experiences Discover New Opportunities Cost Efficiency End-to-end Solutions Modernization Accelerators Robust and High-Performing Models Embedded Generative AI Services Generative AI Where You Need It",
+              "subsections": [
+                {
+                  "heading": "Informed Decision-Making",
+                  "level": 3,
+                  "content": "",
+                  "subsections": [
+                    {
+                      "heading": "Enhanced Product Quality and User Experiences",
+                      "level": 4,
+                      "content": "",
+                      "subsections": [
+                        {
+                          "heading": "Discover New Opportunities",
+                          "level": 5,
+                          "content": "",
+                          "subsections": [
+                            {
+                              "heading": "Cost Efficiency",
+                              "level": 6,
+                              "content": "",
+                              "subsections": []
+                            },
+                            {
+                              "heading": "End-to-end Solutions",
+                              "level": 6,
+                              "content": "",
+                              "subsections": []
+                            },
+                            {
+                              "heading": "Modernization Accelerators",
+                              "level": 6,
+                              "content": "",
+                              "subsections": []
+                            },
+                            {
+                              "heading": "Robust and High-Performing Models",
+                              "level": 6,
+                              "content": "",
+                              "subsections": []
+                            },
+                            {
+                              "heading": "Embedded Generative AI Services",
+                              "level": 6,
+                              "content": "",
+                              "subsections": []
+                            },
+                            {
+                              "heading": "Generative AI Where You Need It",
+                              "level": 6,
+                              "content": "Informed Decision-Making Gain a competitive edge by making data-backed decisions. Our Data engineering Consulting services empower you with powerful insights, turning raw data into a strategic asset. Enhanced Product Quality and User Experiences Analyse gathered data to understand your customers better. Improve your products and services, enhancing user satisfaction and loyalty with our Data Engineering Solutions. Discover New Opportunities By mining historical data, predict future trends and behaviors. Uncover hidden opportunities for growth and innovation. Cost Efficiency Simplify your data architecture to reduce operational costs and increase profitability. We optimize data processes, making every resource count. End-to-end Solutions Wherever you are in your data journey, we offer complete end-to-end data engineering solutions. We are committed to realizing your vision of an insights-driven enterprise. Modernization Accelerators We ensure your data system grows with your business using our data platform upgrades and business solutions. Robust and High-Performing Models Our AI models use advanced technology and our industry knowledge to help you improve them with your data. Embedded Generative AI Services We seamlessly integrate generative AI into your existing business processes, making it easier for you to leverage the latest innovations. Generative AI Where You Need It You can use generative AI in the public cloud or your data centers, combining it with your data and applications. Opt for our AI/ML services, tailored to prioritize your distinct needs and elevate your business with ingenious solutions.",
+                              "subsections": []
+                            },
+                            {
+                              "heading": "Informed Decision-Making",
+                              "level": 6,
+                              "content": "Gain a competitive edge by making data-backed decisions. Our Data engineering Consulting services empower you with powerful insights, turning raw data into a strategic asset.",
+                              "subsections": []
+                            },
+                            {
+                              "heading": "Enhanced Product Quality and User Experiences",
+                              "level": 6,
+                              "content": "Analyse gathered data to understand your customers better. Improve your products and services, enhancing user satisfaction and loyalty with our Data Engineering Solutions.",
+                              "subsections": []
+                            },
+                            {
+                              "heading": "Discover New Opportunities",
+                              "level": 6,
+                              "content": "By mining historical data, predict future trends and behaviors. Uncover hidden opportunities for growth and innovation.",
+                              "subsections": []
+                            },
+                            {
+                              "heading": "Cost Efficiency",
+                              "level": 6,
+                              "content": "Simplify your data architecture to reduce operational costs and increase profitability. We optimize data processes, making every resource count.",
+                              "subsections": []
+                            },
+                            {
+                              "heading": "End-to-end Solutions",
+                              "level": 6,
+                              "content": "Wherever you are in your data journey, we offer complete end-to-end data engineering solutions. We are committed to realizing your vision of an insights-driven enterprise.",
+                              "subsections": []
+                            },
+                            {
+                              "heading": "Modernization Accelerators",
+                              "level": 6,
+                              "content": "We ensure your data system grows with your business using our data platform upgrades and business solutions.",
+                              "subsections": []
+                            },
+                            {
+                              "heading": "Robust and High-Performing Models",
+                              "level": 6,
+                              "content": "Our AI models use advanced technology and our industry knowledge to help you improve them with your data.",
+                              "subsections": []
+                            },
+                            {
+                              "heading": "Embedded Generative AI Services",
+                              "level": 6,
+                              "content": "We seamlessly integrate generative AI into your existing business processes, making it easier for you to leverage the latest innovations.",
+                              "subsections": []
+                            },
+                            {
+                              "heading": "Generative AI Where You Need It",
+                              "level": 6,
+                              "content": "You can use generative AI in the public cloud or your data centers, combining it with your data and applications. Opt for our AI/ML services, tailored to prioritize your distinct needs and elevate your business with ingenious solutions.\n\nSelecting our Data Engineering Services means embarking on a journey where we assist you in harnessing the full potential of your data, fuelling your organization’s growth, and embracing a future driven by data.",
+                              "subsections": []
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "Data Engineering FAQs",
+              "level": 2,
+              "content": "",
+              "subsections": [
+                {
+                  "heading": "How can data engineering help my business?",
+                  "level": 5,
+                  "content": "Data engineering solutions simplify data processes, enabling easier extraction of valuable insights. This, in turn, supports informed decision-making.",
+                  "subsections": []
+                },
+                {
+                  "heading": "What are the elements of a data engineering project?",
+                  "level": 5,
+                  "content": "A data engineering project involves meeting client needs, creating efficient solutions, processing data, ensuring quality, and providing data-driven solutions.",
+                  "subsections": []
+                },
+                {
+                  "heading": "When does a company need data engineering services?",
+                  "level": 5,
+                  "content": "If your company has problems with data or storage or needs insights for decision-making, data engineering services can help.",
+                  "subsections": []
+                },
+                {
+                  "heading": "Do I need Data Engineering?",
+                  "level": 5,
+                  "content": "Data is valuable for various purposes, including customer service, market research, and sales optimization. Data engineering consulting can help organize your data and enhance business performance.",
+                  "subsections": []
+                },
+                {
+                  "heading": "What does a Data Pipeline mean?",
+                  "level": 5,
+                  "content": "A data pipeline is a series of processes that extract, process, and load data from one system to another. It ensures efficient data flow between systems.",
+                  "subsections": []
+                },
+                {
+                  "heading": "What cloud platforms do you support?",
+                  "level": 5,
+                  "content": "We have experience working with popular cloud platforms like Amazon AWS, Microsoft Azure, and Google Cloud, giving you flexible data engineering solutions.",
+                  "subsections": []
+                }
+              ]
+            },
+            {
+              "heading": "AI/ML Services",
+              "level": 2,
+              "content": "AI/ML Services\n\nSoftware Product Engineering Services",
+              "subsections": []
+            },
+            {
+              "heading": "Here to Help with Your Every Business Need",
+              "level": 2,
+              "content": "Revolutionize User Experiences! Unlock Innovation with Suma Soft's cutting-edge Android App Development Prowess.",
+              "subsections": []
+            }
+          ]
+        }
+      ]
+    },
+    "links": [
+      {
+        "text": "Let's Connect!",
+        "url": "https://www.sumasoft.com/contact-us"
+      },
+      {
+        "text": "AI/ML Services",
+        "url": "https://www.sumasoft.com/application-services/ai-ml-services"
+      },
+      {
+        "text": "Software Product Engineering Services",
+        "url": "https://www.sumasoft.com/application-services/software-product-engineering-services"
+      }
+    ],
+    "images": [
+      {
+        "url": "https://www.sumasoft.com/wp-content/uploads/2024/02/data-engineering-service-provided-768x941.webp",
+        "alt": "data engineering service provided",
+        "title": null
+      },
+      {
+        "url": "https://www.sumasoft.com/wp-content/uploads/2024/02/data-engineering-development-process-768x466.webp",
+        "alt": "data engineering development process",
+        "title": null
+      },
+      {
+        "url": "https://www.sumasoft.com/wp-content/uploads/2024/02/data-engineering-why-to-choose-us-768x538.webp",
+        "alt": "data engineering why to choose us",
+        "title": null
+      }
+    ],
+    "tables": [],
+    "relationships": {
+      "related_content": []
+    },
+    "structured_metadata": {
+      "json_ld": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "WebPage",
+              "@id": "https://www.sumasoft.com/application-services/data-engineering-services/",
+              "url": "https://www.sumasoft.com/application-services/data-engineering-services/",
+              "name": "Data Engineering Services | Transform Data into Business Value",
+              "isPartOf": {
+                "@id": "https://www.sumasoft.com/#website"
+              },
+              "primaryImageOfPage": {
+                "@id": "https://www.sumasoft.com/application-services/data-engineering-services/#primaryimage"
+              },
+              "image": {
+                "@id": "https://www.sumasoft.com/application-services/data-engineering-services/#primaryimage"
+              },
+              "thumbnailUrl": "https://www.sumasoft.com/wp-content/uploads/2024/02/data-engineering-service-provided-768x941.webp",
+              "datePublished": "2024-02-15T12:01:37+00:00",
+              "dateModified": "2025-07-10T12:42:53+00:00",
+              "description": "Utilize the power of your data with our end-to-end data engineering services. Build reliable pipelines, optimize storage, and drive smarter decisions.",
+              "breadcrumb": {
+                "@id": "https://www.sumasoft.com/application-services/data-engineering-services/#breadcrumb"
+              },
+              "inLanguage": "en-US",
+              "potentialAction": [
+                {
+                  "@type": "ReadAction",
+                  "target": [
+                    "https://www.sumasoft.com/application-services/data-engineering-services/"
+                  ]
+                }
+              ]
+            },
+            {
+              "@type": "ImageObject",
+              "inLanguage": "en-US",
+              "@id": "https://www.sumasoft.com/application-services/data-engineering-services/#primaryimage",
+              "url": "https://www.sumasoft.com/wp-content/uploads/2024/02/data-engineering-service-provided-768x941.webp",
+              "contentUrl": "https://www.sumasoft.com/wp-content/uploads/2024/02/data-engineering-service-provided-768x941.webp"
+            },
+            {
+              "@type": "BreadcrumbList",
+              "@id": "https://www.sumasoft.com/application-services/data-engineering-services/#breadcrumb",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Application Services",
+                  "item": "https://www.sumasoft.com/application-services/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "Application Services",
+                  "item": "https://www.sumasoft.com/application-services/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 3,
+                  "name": "Data Engineering Services"
+                }
+              ]
+            },
+            {
+              "@type": "WebSite",
+              "@id": "https://www.sumasoft.com/#website",
+              "url": "https://www.sumasoft.com/",
+              "name": "Suma Soft",
+              "description": "Reimagining Digital Prosperity",
+              "publisher": {
+                "@id": "https://www.sumasoft.com/#organization"
+              },
+              "potentialAction": [
+                {
+                  "@type": "SearchAction",
+                  "target": {
+                    "@type": "EntryPoint",
+                    "urlTemplate": "https://www.sumasoft.com/?s={search_term_string}"
+                  },
+                  "query-input": {
+                    "@type": "PropertyValueSpecification",
+                    "valueRequired": true,
+                    "valueName": "search_term_string"
+                  }
+                }
+              ],
+              "inLanguage": "en-US"
+            },
+            {
+              "@type": "Organization",
+              "@id": "https://www.sumasoft.com/#organization",
+              "name": "Suma Soft",
+              "url": "https://www.sumasoft.com/",
+              "logo": {
+                "@type": "ImageObject",
+                "inLanguage": "en-US",
+                "@id": "https://www.sumasoft.com/#/schema/logo/image/",
+                "url": "https://www.sumasoft.com/wp-content/uploads/2021/02/suma-soft-logo-1.png",
+                "contentUrl": "https://www.sumasoft.com/wp-content/uploads/2021/02/suma-soft-logo-1.png",
+                "width": 842,
+                "height": 446,
+                "caption": "Suma Soft"
+              },
+              "image": {
+                "@id": "https://www.sumasoft.com/#/schema/logo/image/"
+              },
+              "sameAs": [
+                "https://www.facebook.com/SumaSoftPvtLtd/",
+                "https://x.com/SumaSoftPvtLtd",
+                "https://www.instagram.com/sumasoftpvtlimited/",
+                "https://www.linkedin.com/company/suma-soft-pvt-ltd/",
+                "https://www.youtube.com/c/SumaSoft1"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "extraction_metadata": {
+      "fetch_method": "requests",
+      "http_status": 200,
+      "scraped_at": "2026-12-02T07:12:29.302942",
+      "fallback_reason": null,
+      "response_length": 419246,
+      "extracted_text_length": 18755,
+      "content_selection_strategy": "page_elementor",
+      "heading_source": "dom",
+      "description_source": "meta_description"
+    }
+  },
+  "preferred_url": "https://www.sumasoft.com/application-services/data-engineering-services",
+  "schema_version": "2.0",
+  "page_id": "05cb2f3b490f3cc6",
+  "resolution_status": "unique",
+  "provenance": {
+    "source_files": [
+      "f26470c18fbb7803c96ebf9284d67cd4.json"
+    ],
+    "record_count": 1,
+    "minimum_content_similarity": 1.0
+  }
+}

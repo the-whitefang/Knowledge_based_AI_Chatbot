@@ -1,0 +1,45 @@
+{
+  "assessment_date": "2026-12-03",
+  "status": "completed",
+  "scope": "Triage the 22 present-source semantic top-20 misses from the finalized v2.1 evaluation.",
+  "retrieval_policy_changes": {
+    "semantic_only": true,
+    "fts_used": false,
+    "page_diversification": "one best chunk per page from a five-times-deeper semantic candidate pool",
+    "case_study_query_focus": "remove generic request scaffolding while preserving the case-study subject"
+  },
+  "measured_result_before_reference_review": {
+    "baseline_recall_at_20": 0.8406,
+    "hardened_recall_at_20": 0.9203,
+    "baseline_recall_at_5": 0.7101,
+    "hardened_recall_at_5": 0.7681,
+    "baseline_mrr_at_20": 0.58,
+    "hardened_mrr_at_20": 0.5958,
+    "improved_cases": 31,
+    "worsened_cases": 1,
+    "top_20_regressions": 0,
+    "recovered_original_misses": ["COM-007", "HIST-008", "HIST-011", "IND-007", "IND-009", "LEAD-006", "PROOF-005", "PROOF-007", "SEM-003", "SEM-009", "SERV-004"]
+  },
+  "qa_reference_corrections": [
+    {"test_id": "IND-005", "reason": "The Finance and Accounting page directly lists Government and Non-profit as served domains."},
+    {"test_id": "IND-008", "reason": "The Healthcare BPO page directly establishes a healthcare service offering."},
+    {"test_id": "SERV-012", "reason": "The question asks what is listed in the sitemap; the sitemap ranks first and is the authoritative source."},
+    {"test_id": "SERV-029", "reason": "The dedicated NLP Services page ranks first; the prior ServiceNow Agentic AI reference was narrower and indirect."},
+    {"test_id": "SERV-037", "reason": "Dedicated Custom CRM and Salesforce service pages rank first and second; the prior RPA reference was indirect."},
+    {"test_id": "SERV-038", "reason": "The dedicated E-Learning App Development page ranks first; the prior generic application-development reference was indirect."},
+    {"test_id": "SEM-004", "reason": "Finance, accounting and mortgage-processing pages directly describe solutions for financial institutions and banks."},
+    {"test_id": "CIT-004", "reason": "The sitemap is the governed list source for the main software-testing offerings; Functional Testing is only one offering."}
+  ],
+  "remaining_genuine_semantic_gaps": [
+    {"test_id": "IND-012", "question": "Does Suma Soft have experience in pharmaceuticals?", "finding": "The Industries page contains pharmaceutical in its overview, but the short generic query still does not rank that source in the top 20."},
+    {"test_id": "IND-020", "question": "Does Suma Soft work only in banking?", "finding": "The negated comparative intent requires a broad multi-industry source; banking-specific pages dominate the vector ranking."},
+    {"test_id": "SEM-010", "question": "Can you give a short introduction of the company?", "finding": "The homepage has a valid company-description chunk, but generic data-entry pages outrank it for this underspecified request."}
+  ],
+  "safety": {
+    "workbook_modified": false,
+    "corpus_modified": false,
+    "database_collection_modified": false,
+    "active_collection_changed": false
+  },
+  "next_gate": "Evaluate the versioned QA-v2 manifest, then address the three genuine semantic gaps using general intent handling rather than question-specific rules."
+}

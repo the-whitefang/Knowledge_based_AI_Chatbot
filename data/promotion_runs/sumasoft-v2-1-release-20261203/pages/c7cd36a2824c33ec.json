@@ -1,0 +1,259 @@
+{
+  "aliases": [],
+  "site": {
+    "name": "Suma Soft",
+    "homepage_url": "https://www.sumasoft.com/"
+  },
+  "navigation_path": [],
+  "navigation_paths": [],
+  "navigation_status": "not_derived",
+  "page": {
+    "url": "https://www.sumasoft.com/case-studies/suma-soft-helps-detect-prevent-data-breach-at-a-leading-industrial-automation-company",
+    "canonical_url": "https://www.sumasoft.com/case-studies/suma-soft-helps-detect-prevent-data-breach-at-a-leading-industrial-automation-company",
+    "canonical_url_source": "html",
+    "title": "How Suma Soft Secured a Leading Industrial Automation Company from Data Breaches",
+    "description": "Know how Suma Soft helped a leading industrial automation company outmaneuver data breach uncertainty through Enterprise IT Security Solutions in this case study",
+    "category": "Case Studies",
+    "subcategory": "Suma Soft Helps Detect Prevent Data Breach At A Leading Industrial Automation Company",
+    "content": {
+      "sections": [
+        {
+          "heading": "Automotive Industrial Solution",
+          "level": 1,
+          "content": "Helped a leading Industrial Automation company outmanoeuvre data breach uncertainty.",
+          "subsections": [
+            {
+              "heading": "Client’s Background",
+              "level": 4,
+              "content": "The client is one of the leading Industrial Automation companies with a presence in various cities across the country. They have expertise in multiple fields, including factory automation, integration of special machines & production lines. The firm provides necessary engineering & value-added services to implement automation solutions and has installations in various sectors, including Automotive, Engineering, Heavy Engineering, Aerospace & others.",
+              "subsections": []
+            },
+            {
+              "heading": "Project Requirements",
+              "level": 4,
+              "content": "The client’s IT security had loopholes owing to which they faced the threat of sensitive and critical company data leakage. Many employees exit in recent years and a few of which belonged to the senior management. The management suspected that some of the ex-employees who had access to confidential information continued to use or exchange it with outside resources.\n\nThe client was losing their business, and their reputation was at stake since they were business partners of various global companies. This leads to critical issues such as the possibility of unauthorized access to data by ex-employees, the threat of losing confidential information with outside agents, loss of business relationships due to inefficient data security, and adverse effect on global reputation amongst partners, peers, and competition.\n\nThe client wanted to identify the root cause of this perceived data leakage/theft and spot the culprits, if any, responsible for this. This required a thorough assessment of internal IT controls and practices to be carried out and a digital forensics investigation on suspected systems and, thereafter, submission of appropriate digital evidence for taking further action.",
+              "subsections": []
+            },
+            {
+              "heading": "Solution",
+              "level": 4,
+              "content": "To tackle the cyber security and forensics imprint, we conducted a thorough assessment of internal IT controls as well as an advanced digital forensic investigation of suspected systems. To ascertain improved IT security, we initiated\n\nA thorough Information Security review\n\nDetecting data exfiltration traces via the internet & USB, checking system activity for unauthorized logins/sessions​\n\nExamination of email server & configured policies, active directory & proxy server​\n\nReview rule sets and policies for Remote Access, Access to Portable Devices including Laptops, USB Drive/Disks, Internet Access Policy​\n\nImplementation of IT Policy/Information Security Policy​\n\nAnalysis and improvement of firewall & VPN set up​\n\nCapturing RAM and Hard Disk images of suspected systems for analysis​\n\nAnalysis of email, chat, and web histories of suspected devices for detailed insights on user activity & communications​\n\ninformation stored/hidden on the system​\n\nCollection and analysis of logs from various devices​\n\nKeyword search for checking traces of confidential or restricted​",
+              "subsections": [
+                {
+                  "heading": "Business Outcome",
+                  "level": 5,
+                  "content": "Upon completing the analysis, the client was presented with a comprehensive report and action plan for the future. This helped the leading Industrial Automation client :\n\nAlign clients current IT practices with leading industry practices to overcome any gaps\n\nImprove the entire enterprise’s security posture from future threats\n\nDisable any remote access to sensitive data and information\n\nEnhanced monitoring of IT Infrastructure usage to check abnormalities",
+                  "subsections": []
+                }
+              ]
+            },
+            {
+              "heading": "Our Other Case Studies",
+              "level": 3,
+              "content": "",
+              "subsections": []
+            },
+            {
+              "heading": "Let's Create Prosperity For Us And Brighter Future Together",
+              "level": 2,
+              "content": "We focus on the IT solutions, so you can focus on your business. See what we can do for you today!\n\nLet's Connect !",
+              "subsections": []
+            }
+          ]
+        }
+      ]
+    },
+    "links": [
+      {
+        "text": "Let's Connect !",
+        "url": "https://www.sumasoft.com/contact-us"
+      }
+    ],
+    "images": [
+      {
+        "url": "https://www.sumasoft.com/wp-content/uploads/2020/12/Clients-Background-Large-image1-2.jpg",
+        "alt": "Clients Background Large image1",
+        "title": null
+      },
+      {
+        "url": "https://www.sumasoft.com/wp-content/uploads/2020/12/Project-Requirements1-4.jpg",
+        "alt": "Project Requirements1",
+        "title": null
+      },
+      {
+        "url": "https://www.sumasoft.com/wp-content/uploads/2020/12/Project-Requirements2-4.jpg",
+        "alt": "Project Requirements2",
+        "title": null
+      },
+      {
+        "url": "https://www.sumasoft.com/wp-content/uploads/2020/12/Solution-large-image-5.jpg",
+        "alt": "Solution large image",
+        "title": null
+      },
+      {
+        "url": "https://www.sumasoft.com/wp-content/uploads/2020/12/Solution-small-image2-4.jpg",
+        "alt": "Solution small image2",
+        "title": null
+      },
+      {
+        "url": "https://www.sumasoft.com/wp-content/uploads/2021/04/Suma-Soft-Developed-Mobile-Applications-with-a-Live-Recording-Facility-for-a-Canadian-Client-min.jpg.webp",
+        "alt": "Suma-Soft-Developed-Mobile-Applications-with-a-Live-Recording-Facility-for-a-Canadian-Client-min",
+        "title": null
+      }
+    ],
+    "tables": [],
+    "relationships": {
+      "related_content": []
+    },
+    "structured_metadata": {
+      "json_ld": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "WebPage",
+              "@id": "https://www.sumasoft.com/case-studies/suma-soft-helps-detect-prevent-data-breach-at-a-leading-industrial-automation-company/",
+              "url": "https://www.sumasoft.com/case-studies/suma-soft-helps-detect-prevent-data-breach-at-a-leading-industrial-automation-company/",
+              "name": "How Suma Soft Secured a Leading Industrial Automation Company from Data Breaches",
+              "isPartOf": {
+                "@id": "https://www.sumasoft.com/#website"
+              },
+              "primaryImageOfPage": {
+                "@id": "https://www.sumasoft.com/case-studies/suma-soft-helps-detect-prevent-data-breach-at-a-leading-industrial-automation-company/#primaryimage"
+              },
+              "image": {
+                "@id": "https://www.sumasoft.com/case-studies/suma-soft-helps-detect-prevent-data-breach-at-a-leading-industrial-automation-company/#primaryimage"
+              },
+              "thumbnailUrl": "https://www.sumasoft.com/wp-content/uploads/2020/12/Clients-Background-Large-image1-2.jpg",
+              "datePublished": "2020-12-17T06:59:28+00:00",
+              "dateModified": "2026-11-19T13:10:57+00:00",
+              "description": "Know how Suma Soft helped a leading industrial automation company outmaneuver data breach uncertainty through Enterprise IT Security Solutions in this case study",
+              "breadcrumb": {
+                "@id": "https://www.sumasoft.com/case-studies/suma-soft-helps-detect-prevent-data-breach-at-a-leading-industrial-automation-company/#breadcrumb"
+              },
+              "inLanguage": "en-US",
+              "potentialAction": [
+                {
+                  "@type": "ReadAction",
+                  "target": [
+                    "https://www.sumasoft.com/case-studies/suma-soft-helps-detect-prevent-data-breach-at-a-leading-industrial-automation-company/"
+                  ]
+                }
+              ]
+            },
+            {
+              "@type": "ImageObject",
+              "inLanguage": "en-US",
+              "@id": "https://www.sumasoft.com/case-studies/suma-soft-helps-detect-prevent-data-breach-at-a-leading-industrial-automation-company/#primaryimage",
+              "url": "https://www.sumasoft.com/wp-content/uploads/2020/12/Clients-Background-Large-image1-2.jpg",
+              "contentUrl": "https://www.sumasoft.com/wp-content/uploads/2020/12/Clients-Background-Large-image1-2.jpg",
+              "width": 794,
+              "height": 445
+            },
+            {
+              "@type": "BreadcrumbList",
+              "@id": "https://www.sumasoft.com/case-studies/suma-soft-helps-detect-prevent-data-breach-at-a-leading-industrial-automation-company/#breadcrumb",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Portfolios",
+                  "item": "https://www.sumasoft.com/portfolios/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "Case Studies",
+                  "item": "https://www.sumasoft.com/case-studies/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 3,
+                  "name": "Suma Soft Helps Detect &#038; Prevent Data Breach at a Leading Industrial Automation Company"
+                }
+              ]
+            },
+            {
+              "@type": "WebSite",
+              "@id": "https://www.sumasoft.com/#website",
+              "url": "https://www.sumasoft.com/",
+              "name": "Suma Soft",
+              "description": "Reimagining Digital Prosperity",
+              "publisher": {
+                "@id": "https://www.sumasoft.com/#organization"
+              },
+              "potentialAction": [
+                {
+                  "@type": "SearchAction",
+                  "target": {
+                    "@type": "EntryPoint",
+                    "urlTemplate": "https://www.sumasoft.com/?s={search_term_string}"
+                  },
+                  "query-input": {
+                    "@type": "PropertyValueSpecification",
+                    "valueRequired": true,
+                    "valueName": "search_term_string"
+                  }
+                }
+              ],
+              "inLanguage": "en-US"
+            },
+            {
+              "@type": "Organization",
+              "@id": "https://www.sumasoft.com/#organization",
+              "name": "Suma Soft",
+              "url": "https://www.sumasoft.com/",
+              "logo": {
+                "@type": "ImageObject",
+                "inLanguage": "en-US",
+                "@id": "https://www.sumasoft.com/#/schema/logo/image/",
+                "url": "https://www.sumasoft.com/wp-content/uploads/2021/02/suma-soft-logo-1.png",
+                "contentUrl": "https://www.sumasoft.com/wp-content/uploads/2021/02/suma-soft-logo-1.png",
+                "width": 842,
+                "height": 446,
+                "caption": "Suma Soft"
+              },
+              "image": {
+                "@id": "https://www.sumasoft.com/#/schema/logo/image/"
+              },
+              "sameAs": [
+                "https://www.facebook.com/SumaSoftPvtLtd/",
+                "https://x.com/SumaSoftPvtLtd",
+                "https://www.instagram.com/sumasoftpvtlimited/",
+                "https://www.linkedin.com/company/suma-soft-pvt-ltd/",
+                "https://www.youtube.com/c/SumaSoft1"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "extraction_metadata": {
+      "fetch_method": "requests",
+      "http_status": 200,
+      "scraped_at": "2026-12-02T07:16:01.938214",
+      "fallback_reason": null,
+      "response_length": 414250,
+      "extracted_text_length": 3387,
+      "content_selection_strategy": "page_elementor",
+      "heading_source": "dom",
+      "description_source": "meta_description"
+    }
+  },
+  "preferred_url": "https://www.sumasoft.com/case-studies/suma-soft-helps-detect-prevent-data-breach-at-a-leading-industrial-automation-company",
+  "schema_version": "2.0",
+  "page_id": "c7cd36a2824c33ec",
+  "resolution_status": "unique",
+  "provenance": {
+    "source_files": [
+      "0f5fe05167fcfa6542f2907470f53304.json"
+    ],
+    "record_count": 1,
+    "minimum_content_similarity": 1.0,
+    "promotion": {
+      "source_pages_directory": "/home/abhilash.venugopal/Desktop/GENERIC_CHAT-BOT_1/data/crawl_runs/production-candidate-v2-20261202/canonical_resolved/pages",
+      "source_file": "c7cd36a2824c33ec.json",
+      "legacy_aliases_added": []
+    }
+  }
+}

@@ -1,0 +1,562 @@
+{
+  "aliases": [],
+  "site": {
+    "name": "Suma Soft",
+    "homepage_url": "https://www.sumasoft.com/"
+  },
+  "navigation_path": [],
+  "navigation_paths": [],
+  "navigation_status": "not_derived",
+  "page": {
+    "url": "https://www.sumasoft.com/application-services/consent-manager",
+    "canonical_url": "https://www.sumasoft.com/application-services/consent-manager",
+    "canonical_url_source": "html",
+    "title": "Secure Data Rights With DPI-Grade Consent Manager Services | Suma Soft",
+    "description": "Streamline data sharing for Open Finance, Lending, and Health networks. Our Consent Manager facilitates real-time, permissioned access to KYC and financial data.",
+    "category": "Application Services",
+    "subcategory": "Consent Manager",
+    "content": {
+      "sections": [
+        {
+          "heading": "Consent Manager",
+          "level": 1,
+          "content": "",
+          "subsections": [
+            {
+              "heading": "Consent Manager by Suma Soft: The Control Tower for Data Rights—Granular, Time-Bound, Revocable, and Auditable",
+              "level": 2,
+              "content": "",
+              "subsections": [
+                {
+                  "heading": "Empower users with seamless control over their data sharing in a trusted digital ecosystem.",
+                  "level": 4,
+                  "content": "Suma Soft draws on extensive expertise in consulting and implementing consent management standards and solutions, collaborating with governments, regulators, banks, insurers, health networks, fintechs, and industry schemes. We design, deploy, and scale DPI-grade consent managers that facilitate interoperable, consent-based data exchanges across sectors. Acting as a neutral interface, the consent manager allows individuals, merchants, or SMEs to review data requests—who wants what, why, and for how long—then approve, deny, or revoke access anytime. Behind the scenes, it enforces decisions through tokenized, scoped data flows, ensuring only authorized parties access information, with every action logged for audits. This supports diverse use cases beyond finance, including identity verification, service onboarding, healthcare record sharing, government benefit enrollment, and enterprise audits.",
+                  "subsections": []
+                }
+              ]
+            },
+            {
+              "heading": "Why Consent Managers Are Essential to Digital Public Infrastructure (DPI)",
+              "level": 2,
+              "content": "Interoperability across ecosystems: A unified consent interface and machine-readable artifacts standardize permission across apps and sectors, eliminating custom setups and ensuring consistent verification and enforcement.\n\nOpenness and neutrality: Transparent APIs and certification enable multiple providers to integrate without dependencies, fostering innovation.\n\nPrivacy by design: Purpose-specific scopes, minimal data tokens, and limited durations ensure sharing is precise and temporary, aligning with data protection principles.\n\nTrust and accountability: Comprehensive logs and receipts support regulatory audits, giving users clear visibility and control over their data rights.\n\nInclusion and scale: A shared consent layer simplifies processes, reduces paperwork, and makes secure data sharing accessible, affordable, and efficient for all users.",
+              "subsections": []
+            },
+            {
+              "heading": "Who Benefits from It",
+              "level": 2,
+              "content": "",
+              "subsections": [
+                {
+                  "heading": "Financial Services and Open Finance",
+                  "level": 3,
+                  "content": "Manage granular consents for sharing statements, balances, or KYC data; support recurring access for lending assessments with renewal prompts.",
+                  "subsections": []
+                },
+                {
+                  "heading": "Insurance and Credit",
+                  "level": 3,
+                  "content": "Access income proofs, policy details, or claims histories under defined purposes and boundaries.",
+                  "subsections": []
+                },
+                {
+                  "heading": "Healthcare and Welfare",
+                  "level": 3,
+                  "content": "Handle sensitive records with privacy-aligned policies, including emergency access and post-review audits.",
+                  "subsections": []
+                },
+                {
+                  "heading": "Government and Citizen Services",
+                  "level": 3,
+                  "content": "Streamline permissions for registries, licenses, or benefits, enabling verification without repeated submissions.",
+                  "subsections": []
+                },
+                {
+                  "heading": "Enterprise and Cross-Sector Exchanges",
+                  "level": 3,
+                  "content": "Facilitate partner data sharing with enforceable revocations, extending to onboarding, compliance checks, and supply chain verifications.",
+                  "subsections": []
+                }
+              ]
+            },
+            {
+              "heading": "What Suma Soft Provides",
+              "level": 2,
+              "content": "",
+              "subsections": [
+                {
+                  "heading": "Governance, Policy, and Standards",
+                  "level": 3,
+                  "content": "Artifact design: Craft standardized consent templates detailing purpose, data scopes, frequency, duration, and user rights Trust and accreditation: Develop rulebooks for participant onboarding, certification, and incident handling to ensure fair, multi-vendor ecosystems. Legal alignment: Map controller/processor roles, cross-border considerations, and audit-ready receipts. UX standards: Define plain-language interfaces, layered details, and accessibility to promote informed decisions.",
+                  "subsections": []
+                },
+                {
+                  "heading": "Technology Blueprint and Integration",
+                  "level": 3,
+                  "content": "Reference architecture: Include authorization servers, consent ledgers, policy enforcement points, key management, event notifications, and analytics. Standards-based protocols: Leverage OAuth2/OpenID, FAPI security, CIBA for decoupled flows, UMA 2.0 for user-managed access, and machine-readable receipts. Tokenized flows: Issue scoped, short-lived tokens; align refreshes with consent terms; deny access on expiry or revocation. Discovery services: Maintain registries for certified participants, scopes, and capabilities to ease integrations. Developer resources: Offer SDKs, samples, and test suites for quick ecosystem adoption.",
+                  "subsections": []
+                },
+                {
+                  "heading": "Adoption and Ecosystem Enablement",
+                  "level": 3,
+                  "content": "Integration playbooks: Guides for handling scopes, errors, and failures like expired consents. Education tools: Reusable content and visuals to explain consents, revocations, and renewals consistently. Operational insights: Dashboards tracking consent metrics, approvals, revocations, and flow performance. Certification support: Testing for artifact integrity, revocation SLAs, and data minimization.",
+                  "subsections": []
+                }
+              ]
+            },
+            {
+              "heading": "Product Capabilities",
+              "level": 2,
+              "content": "Granular Scopes and Purposes: Segment data into categories (e.g., balances, transactions, identities) with modifiers like time ranges or frequencies; tie tokens to specific uses and block overly broad requests.\n\nTime-Bound, Renewable Access: Enable one-off or recurring shares with auto-expiry and user-prompted renewals; prevent unauthorized ongoing access.\n\nInstant Revocation: Users revoke via apps or dashboards; system propagates changes, invalidates tokens, and stops flows per SLAs.\n\nReceipts and Ledgers: Produce signed receipts and store events immutably for audits, inquiries, or disputes.\n\nRisk-Based Step-Up: Escalate authentication for sensitive scopes or transfers using biometrics or strong methods.\n\nMinimization and Redaction: Deliver only requested data; mask identifiers; omit extras to enforce least privilege.\n\nEmergency Access: Allow \"break-glass\" scenarios with mandatory reviews, alerts, and justification logs.",
+              "subsections": []
+            },
+            {
+              "heading": "End-to-End Flow",
+              "level": 2,
+              "content": "",
+              "subsections": [
+                {
+                  "heading": "Request Initiation",
+                  "level": 3,
+                  "content": "Consumers specify purpose, scope, frequency, and duration for data access.",
+                  "subsections": []
+                },
+                {
+                  "heading": "Notification and Authentication",
+                  "level": 3,
+                  "content": "Principals get clear consent screens and authenticate via scheme methods.",
+                  "subsections": []
+                },
+                {
+                  "heading": "Review and Decision",
+                  "level": 3,
+                  "content": "Users examine details, approve/deny; high-risk may require escalation.",
+                  "subsections": []
+                },
+                {
+                  "heading": "Token Issuance",
+                  "level": 3,
+                  "content": "Manager generates scoped tokens; logs entries in the ledger.",
+                  "subsections": []
+                },
+                {
+                  "heading": "Data Transfer",
+                  "level": 3,
+                  "content": "Providers validate tokens and send purpose-bound data securely.",
+                  "subsections": []
+                },
+                {
+                  "heading": "Revocation and Renewal",
+                  "level": 3,
+                  "content": "Principals adjust consents anytime; tokens invalidate; expiries prompt renewals.",
+                  "subsections": []
+                },
+                {
+                  "heading": "Auditing and Insights",
+                  "level": 3,
+                  "content": "Dashboards and logs track activities for compliance and optimization.",
+                  "subsections": []
+                }
+              ]
+            },
+            {
+              "heading": "DPI Principles at Work",
+              "level": 2,
+              "content": "Interoperability: Uniform artifacts and scopes connect sectors without silos.\n\nOpenness and Neutrality: Public APIs and certifications promote diverse participation.\n\nInclusion: Simple interfaces make data rights accessible in low-tech environments.\n\nSecurity and Trust: Token enforcement, audits, and privacy features build confidence.",
+              "subsections": []
+            },
+            {
+              "heading": "Security, Compliance, and Reliability by Design",
+              "level": 2,
+              "content": "Financial-grade protections: Mutual TLS, signed requests, constrained tokens to prevent misuse.\n\nZero-trust enforcement: Scope-level checks; default denials on invalid consents.\n\nKey handling: HSM support, rotations, pinning for secure connections.\n\nData safeguards: Encryption, field protections, deletion schedules.\n\nResilience: Limits, breakers, retries for stable operations.\n\nCompliance tools: Built-in receipts, versioning, incident flows, regulatory reports.",
+              "subsections": []
+            },
+            {
+              "heading": "Why Choose Suma Soft",
+              "level": 2,
+              "content": "Standards-Driven Expertise Robust Security Adoption-Focused DPI-Scalable",
+              "subsections": [
+                {
+                  "heading": "Standards-Driven Expertise",
+                  "level": 3,
+                  "content": "",
+                  "subsections": [
+                    {
+                      "heading": "Robust Security",
+                      "level": 4,
+                      "content": "",
+                      "subsections": [
+                        {
+                          "heading": "Adoption-Focused",
+                          "level": 5,
+                          "content": "",
+                          "subsections": [
+                            {
+                              "heading": "DPI-Scalable",
+                              "level": 6,
+                              "content": "",
+                              "subsections": []
+                            },
+                            {
+                              "heading": "Standards-Driven Expertise",
+                              "level": 6,
+                              "content": "Open rulebooks and APIs for inclusive ecosystems without lock-in.",
+                              "subsections": []
+                            },
+                            {
+                              "heading": "Robust Security",
+                              "level": 6,
+                              "content": "Financial-grade features and telemetry from the start.",
+                              "subsections": []
+                            },
+                            {
+                              "heading": "Adoption-Focused",
+                              "level": 6,
+                              "content": "UX assets, toolkits, and tests accelerate integration.",
+                              "subsections": []
+                            },
+                            {
+                              "heading": "DPI-Scalable",
+                              "level": 6,
+                              "content": "Multi-sector designs with privacy and governance for long-term evolution.",
+                              "subsections": []
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "Implementation Roadmap",
+              "level": 2,
+              "content": "Phase 1",
+              "subsections": [
+                {
+                  "heading": "Strategy and Scheme Design",
+                  "level": 5,
+                  "content": "Outline scopes, purposes, defaults, and SLAs.\n\nCreate rulebooks: roles, onboarding, certifications.\n\nSet UX guidelines: language, visuals, accessibility.\n\nPhase 2",
+                  "subsections": []
+                },
+                {
+                  "heading": "Build and Integrate",
+                  "level": 5,
+                  "content": "Deploy servers, ledgers, tokens, registries, event systems.\n\nRelease docs, SDKs, tests; integrate pilots.\n\nStrengthen security (mTLS, signing, constraints).\n\nPhase 3",
+                  "subsections": []
+                },
+                {
+                  "heading": "Pilot and Calibrate",
+                  "level": 5,
+                  "content": "Test multi-party scenarios; track metrics like approvals, revocations.\n\nRefine UX and scopes based on feedback.\n\nVerify audits and workflows.\n\nPhase 4",
+                  "subsections": []
+                },
+                {
+                  "heading": "Scale and Certify",
+                  "level": 5,
+                  "content": "Extend to sectors; finalize accreditations.\n\nAdd recurring features and discoveries.\n\nEstablish governance for updates and reviews.",
+                  "subsections": []
+                }
+              ]
+            },
+            {
+              "heading": "Success Metrics to Track",
+              "level": 2,
+              "content": "UX Efficiency Safety Controls Adoption Growth Compliance Strength Impact",
+              "subsections": [
+                {
+                  "heading": "UX Efficiency",
+                  "level": 3,
+                  "content": "",
+                  "subsections": [
+                    {
+                      "heading": "Safety Controls",
+                      "level": 4,
+                      "content": "",
+                      "subsections": [
+                        {
+                          "heading": "Adoption Growth",
+                          "level": 5,
+                          "content": "",
+                          "subsections": [
+                            {
+                              "heading": "Compliance Strength",
+                              "level": 6,
+                              "content": "",
+                              "subsections": []
+                            },
+                            {
+                              "heading": "Impact",
+                              "level": 6,
+                              "content": "",
+                              "subsections": []
+                            },
+                            {
+                              "heading": "UX Efficiency",
+                              "level": 6,
+                              "content": "Approval times, drop-offs, user ratings.",
+                              "subsections": []
+                            },
+                            {
+                              "heading": "Safety Controls",
+                              "level": 6,
+                              "content": "Revocation latencies, rejection rates.",
+                              "subsections": []
+                            },
+                            {
+                              "heading": "Adoption Growth",
+                              "level": 6,
+                              "content": "Certified participants, active consents, sharing sessions.",
+                              "subsections": []
+                            },
+                            {
+                              "heading": "Compliance Strength",
+                              "level": 6,
+                              "content": "Receipt completeness, audit successes, incident resolution.",
+                              "subsections": []
+                            },
+                            {
+                              "heading": "Impact",
+                              "level": 6,
+                              "content": "Time savings, reduced friction, higher conversions.",
+                              "subsections": []
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "FAQs",
+              "level": 2,
+              "content": "",
+              "subsections": [
+                {
+                  "heading": "Is it just a preference tool?",
+                  "level": 5,
+                  "content": "No, it enforces legal data access with tokens andaudits, beyond marketing opts.",
+                  "subsections": []
+                },
+                {
+                  "heading": "What if data is over-pulled?",
+                  "level": 5,
+                  "content": "Scoped tokens and gateways reject excesses; logs trigger sanctions.",
+                  "subsections": []
+                },
+                {
+                  "heading": "Avoiding user fatigue?",
+                  "level": 5,
+                  "content": "Layered designs, defaults, grouped scopes, and renewalsminimize prompts.",
+                  "subsections": []
+                },
+                {
+                  "heading": "Cross-sector or border compatibility?",
+                  "level": 5,
+                  "content": "Yes, standardized artifacts and profilesenable neutral, safeguarded exchanges.",
+                  "subsections": []
+                },
+                {
+                  "heading": "Proving compliance?",
+                  "level": 5,
+                  "content": "Receipts, ledgers, and exports reconstruct events for audits.",
+                  "subsections": []
+                }
+              ]
+            },
+            {
+              "heading": "Ready to Empower Data Rights?",
+              "level": 2,
+              "content": "Planning a consent manager for transparent, enforceable data sharing? EngageSuma Soft for expert consulting on consent manager implementation—fromgovernance and standards to tokenized flows, certifications, and versatile use cases.Let's build a DPI layer that's globally inspired, locally effective.\n\nLet's Connect!",
+              "subsections": []
+            }
+          ]
+        }
+      ]
+    },
+    "links": [
+      {
+        "text": "Let's Connect!",
+        "url": "https://www.sumasoft.com/contact-us"
+      }
+    ],
+    "images": [
+      {
+        "url": "https://www.sumasoft.com/wp-content/uploads/2025/09/hands.svg",
+        "alt": "hands",
+        "title": null
+      },
+      {
+        "url": "https://www.sumasoft.com/wp-content/uploads/2025/09/lightbulb.svg",
+        "alt": "lightbulb",
+        "title": null
+      },
+      {
+        "url": "https://www.sumasoft.com/wp-content/uploads/2025/09/digital-transformation.svg",
+        "alt": "digital-transformation",
+        "title": null
+      },
+      {
+        "url": "https://www.sumasoft.com/wp-content/uploads/2025/09/why-us-768x541.webp",
+        "alt": "why-us",
+        "title": null
+      },
+      {
+        "url": "https://www.sumasoft.com/wp-content/uploads/2025/09/Success-768x768.webp",
+        "alt": "Success",
+        "title": null
+      }
+    ],
+    "tables": [],
+    "relationships": {
+      "related_content": []
+    },
+    "structured_metadata": {
+      "json_ld": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "WebPage",
+              "@id": "https://www.sumasoft.com/application-services/consent-manager/",
+              "url": "https://www.sumasoft.com/application-services/consent-manager/",
+              "name": "Secure Data Rights With DPI-Grade Consent Manager Services | Suma Soft",
+              "isPartOf": {
+                "@id": "https://www.sumasoft.com/#website"
+              },
+              "primaryImageOfPage": {
+                "@id": "https://www.sumasoft.com/application-services/consent-manager/#primaryimage"
+              },
+              "image": {
+                "@id": "https://www.sumasoft.com/application-services/consent-manager/#primaryimage"
+              },
+              "thumbnailUrl": "https://www.sumasoft.com/wp-content/uploads/2025/09/hands.svg",
+              "datePublished": "2025-09-10T06:01:41+00:00",
+              "dateModified": "2026-01-22T07:16:02+00:00",
+              "description": "Streamline data sharing for Open Finance, Lending, and Health networks. Our Consent Manager facilitates real-time, permissioned access to KYC and financial data.",
+              "breadcrumb": {
+                "@id": "https://www.sumasoft.com/application-services/consent-manager/#breadcrumb"
+              },
+              "inLanguage": "en-US",
+              "potentialAction": [
+                {
+                  "@type": "ReadAction",
+                  "target": [
+                    "https://www.sumasoft.com/application-services/consent-manager/"
+                  ]
+                }
+              ]
+            },
+            {
+              "@type": "ImageObject",
+              "inLanguage": "en-US",
+              "@id": "https://www.sumasoft.com/application-services/consent-manager/#primaryimage",
+              "url": "https://www.sumasoft.com/wp-content/uploads/2025/09/hands.svg",
+              "contentUrl": "https://www.sumasoft.com/wp-content/uploads/2025/09/hands.svg",
+              "width": 512,
+              "height": 512
+            },
+            {
+              "@type": "BreadcrumbList",
+              "@id": "https://www.sumasoft.com/application-services/consent-manager/#breadcrumb",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Application Services",
+                  "item": "https://www.sumasoft.com/application-services/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "Application Services",
+                  "item": "https://www.sumasoft.com/application-services/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 3,
+                  "name": "Consent Manager"
+                }
+              ]
+            },
+            {
+              "@type": "WebSite",
+              "@id": "https://www.sumasoft.com/#website",
+              "url": "https://www.sumasoft.com/",
+              "name": "Suma Soft",
+              "description": "Reimagining Digital Prosperity",
+              "publisher": {
+                "@id": "https://www.sumasoft.com/#organization"
+              },
+              "potentialAction": [
+                {
+                  "@type": "SearchAction",
+                  "target": {
+                    "@type": "EntryPoint",
+                    "urlTemplate": "https://www.sumasoft.com/?s={search_term_string}"
+                  },
+                  "query-input": {
+                    "@type": "PropertyValueSpecification",
+                    "valueRequired": true,
+                    "valueName": "search_term_string"
+                  }
+                }
+              ],
+              "inLanguage": "en-US"
+            },
+            {
+              "@type": "Organization",
+              "@id": "https://www.sumasoft.com/#organization",
+              "name": "Suma Soft",
+              "url": "https://www.sumasoft.com/",
+              "logo": {
+                "@type": "ImageObject",
+                "inLanguage": "en-US",
+                "@id": "https://www.sumasoft.com/#/schema/logo/image/",
+                "url": "https://www.sumasoft.com/wp-content/uploads/2021/02/suma-soft-logo-1.png",
+                "contentUrl": "https://www.sumasoft.com/wp-content/uploads/2021/02/suma-soft-logo-1.png",
+                "width": 842,
+                "height": 446,
+                "caption": "Suma Soft"
+              },
+              "image": {
+                "@id": "https://www.sumasoft.com/#/schema/logo/image/"
+              },
+              "sameAs": [
+                "https://www.facebook.com/SumaSoftPvtLtd/",
+                "https://x.com/SumaSoftPvtLtd",
+                "https://www.instagram.com/sumasoftpvtlimited/",
+                "https://www.linkedin.com/company/suma-soft-pvt-ltd/",
+                "https://www.youtube.com/c/SumaSoft1"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "extraction_metadata": {
+      "fetch_method": "requests",
+      "http_status": 200,
+      "scraped_at": "2026-12-02T07:27:51.695781",
+      "fallback_reason": null,
+      "response_length": 449415,
+      "extracted_text_length": 8027,
+      "content_selection_strategy": "page_elementor",
+      "heading_source": "dom",
+      "description_source": "meta_description"
+    }
+  },
+  "preferred_url": "https://www.sumasoft.com/application-services/consent-manager",
+  "schema_version": "2.0",
+  "page_id": "6d3e8c4386f27b4f",
+  "resolution_status": "unique",
+  "provenance": {
+    "source_files": [
+      "7bbf55652e9df1db2d08695119725dfd.json"
+    ],
+    "record_count": 1,
+    "minimum_content_similarity": 1.0
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "schema_version": "2.0",
+  "input_directory": "/home/abhilash.venugopal/Desktop/GENERIC_CHAT-BOT_1/data/crawl_runs/production-candidate-v2-20261202/structured",
+  "output_directory": "/home/abhilash.venugopal/Desktop/GENERIC_CHAT-BOT_1/data/crawl_runs/production-candidate-v2-20261202/canonical_resolved",
+  "total_input_records": 514,
+  "canonical_groups": 464,
+  "unique_records": 414,
+  "duplicate_groups": 50,
+  "merged_equivalent_groups": 50,
+  "manual_review_groups": 0,
+  "output_pages": 464
+}

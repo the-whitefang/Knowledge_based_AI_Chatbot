@@ -1,0 +1,199 @@
+{
+  "aliases": [],
+  "site": {
+    "name": "Suma Soft",
+    "homepage_url": "https://www.sumasoft.com/"
+  },
+  "navigation_path": [],
+  "navigation_paths": [],
+  "navigation_status": "not_derived",
+  "page": {
+    "url": "https://www.sumasoft.com/business-services/healthcare-data-entry-outsourcing",
+    "canonical_url": "https://www.sumasoft.com/business-services/healthcare-data-entry-outsourcing",
+    "canonical_url_source": "html",
+    "title": "Healthcare Data Entry Outsourcing | Healthcare Data Entry Solutions | Suma Soft",
+    "description": "Our customers have been able to save costs and gain a competitive advantage, thanks to Suma Soft's healthcare data entry outsourcing services. Contact us to get the best service.",
+    "category": "Business Services",
+    "subcategory": "Healthcare Data Entry Outsourcing",
+    "content": {
+      "sections": [
+        {
+          "heading": "Healthcare Data Entry Outsourcing",
+          "level": 1,
+          "content": "",
+          "subsections": [
+            {
+              "heading": "SUMA SOFT’s Data Entry Services for Healthcare Industry",
+              "level": 2,
+              "content": "Suma Soft’s Healthcare Business Process Management services have enabled our clients to optimize costs and unlock business value.\n\nOur experienced team has exposure and experience of working with following Healthcare Forms and Documents.\n\nProcedure Reports\n\nDischarge Summary\n\nPatient Demographics\n\nTreatment History\n\nFinancial Clearance Records\n\nConsent and Authorization forms\n\nProgress Notes\n\nOrder and Prescriptions\n\nRadiology Reports\n\nNursing Notes\n\nMedication List\n\nInsurance Verifications\n\nInsurance Cards\n\nIdentification Documents\n\nInsurance forms such as CMS 1450, CMS 1500, CMS 1984, CMS 10055, etc.",
+              "subsections": [
+                {
+                  "heading": "Questions? Contact One of Our Agents !",
+                  "level": 3,
+                  "content": "Phone: +1-281-408-4861 Phone: +91-20-40130400 Email: sales@sumasoft.com\n\nPhone: +1-281-408-4861\n\nPhone: +91-20-40130400\n\nEmail: sales@sumasoft.com\n\nContact Us\n\nSuma Soft has received globally recognized HIPAA compliance by completing Compliance Group’s proprietary HIPAA compliance process. Suma Soft has completed the Compliance Group’s Implementation Program to adhere to the required regulatory standards given in the HIPAA Privacy Rule, Breach Notification Rule, Security Rule, Omnibus Rule, and HITECH.\n\nWith an experience of 22 years in the field of Business Process Outsourcing domain and with excellent exposure to Healthcare Documents and forms, our teams are best placed to perform the job of Data Entry for any Healthcare Organizations including Hospitals, Clinics, Insurance Providers, etc.\n\nBeing a HIPAA Compliant and an ISO 27001:2013 Certified Organization, our highest emphasis is on Data Protection and Data Security while working with all Healthcare Records and Systems of our esteemed clients. At the same time, being an ISO 9001:2015 Certified Organization, we ensure to adhere to highest standards of quality. If you are thinking of Healthcare Data Entry Outsourcing, SUMA SOFT can offer the best solution for you at affordable cost.\n\nWe would love to understand your specific requirements and explore opportunities to provide our services to you. Please reach out to us by completing some information on our ‘Contact Us’ form and we will be happy to reach out to you with further information.",
+                  "subsections": [
+                    {
+                      "heading": "Let's Create A Brighter Future Together",
+                      "level": 6,
+                      "content": "We focus on the IT solutions, so you can focus on your business. See what we can do for you today!\n\nLet's Connect !",
+                      "subsections": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "links": [
+      {
+        "text": "Contact Us",
+        "url": "https://www.sumasoft.com/contact-us"
+      },
+      {
+        "text": "Let's Connect !",
+        "url": "https://www.sumasoft.com/contact-us"
+      }
+    ],
+    "images": [],
+    "tables": [],
+    "relationships": {
+      "related_content": []
+    },
+    "structured_metadata": {
+      "json_ld": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "WebPage",
+              "@id": "https://www.sumasoft.com/business-services/healthcare-data-entry-outsourcing/",
+              "url": "https://www.sumasoft.com/business-services/healthcare-data-entry-outsourcing/",
+              "name": "Healthcare Data Entry Outsourcing | Healthcare Data Entry Solutions | Suma Soft",
+              "isPartOf": {
+                "@id": "https://www.sumasoft.com/#website"
+              },
+              "datePublished": "2022-07-20T09:25:08+00:00",
+              "dateModified": "2022-10-03T08:17:49+00:00",
+              "description": "Our customers have been able to save costs and gain a competitive advantage, thanks to Suma Soft's healthcare data entry outsourcing services. Contact us to get the best service.",
+              "breadcrumb": {
+                "@id": "https://www.sumasoft.com/business-services/healthcare-data-entry-outsourcing/#breadcrumb"
+              },
+              "inLanguage": "en-US",
+              "potentialAction": [
+                {
+                  "@type": "ReadAction",
+                  "target": [
+                    "https://www.sumasoft.com/business-services/healthcare-data-entry-outsourcing/"
+                  ]
+                }
+              ]
+            },
+            {
+              "@type": "BreadcrumbList",
+              "@id": "https://www.sumasoft.com/business-services/healthcare-data-entry-outsourcing/#breadcrumb",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Business Services",
+                  "item": "https://www.sumasoft.com/business-services/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "Business Services",
+                  "item": "https://www.sumasoft.com/business-services/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 3,
+                  "name": "Healthcare Data Entry Outsourcing"
+                }
+              ]
+            },
+            {
+              "@type": "WebSite",
+              "@id": "https://www.sumasoft.com/#website",
+              "url": "https://www.sumasoft.com/",
+              "name": "Suma Soft",
+              "description": "Reimagining Digital Prosperity",
+              "publisher": {
+                "@id": "https://www.sumasoft.com/#organization"
+              },
+              "potentialAction": [
+                {
+                  "@type": "SearchAction",
+                  "target": {
+                    "@type": "EntryPoint",
+                    "urlTemplate": "https://www.sumasoft.com/?s={search_term_string}"
+                  },
+                  "query-input": {
+                    "@type": "PropertyValueSpecification",
+                    "valueRequired": true,
+                    "valueName": "search_term_string"
+                  }
+                }
+              ],
+              "inLanguage": "en-US"
+            },
+            {
+              "@type": "Organization",
+              "@id": "https://www.sumasoft.com/#organization",
+              "name": "Suma Soft",
+              "url": "https://www.sumasoft.com/",
+              "logo": {
+                "@type": "ImageObject",
+                "inLanguage": "en-US",
+                "@id": "https://www.sumasoft.com/#/schema/logo/image/",
+                "url": "https://www.sumasoft.com/wp-content/uploads/2021/02/suma-soft-logo-1.png",
+                "contentUrl": "https://www.sumasoft.com/wp-content/uploads/2021/02/suma-soft-logo-1.png",
+                "width": 842,
+                "height": 446,
+                "caption": "Suma Soft"
+              },
+              "image": {
+                "@id": "https://www.sumasoft.com/#/schema/logo/image/"
+              },
+              "sameAs": [
+                "https://www.facebook.com/SumaSoftPvtLtd/",
+                "https://x.com/SumaSoftPvtLtd",
+                "https://www.instagram.com/sumasoftpvtlimited/",
+                "https://www.linkedin.com/company/suma-soft-pvt-ltd/",
+                "https://www.youtube.com/c/SumaSoft1"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "extraction_metadata": {
+      "fetch_method": "requests",
+      "http_status": 200,
+      "scraped_at": "2026-12-02T07:26:11.002430",
+      "fallback_reason": null,
+      "response_length": 395032,
+      "extracted_text_length": 2239,
+      "content_selection_strategy": "page_elementor",
+      "heading_source": "dom",
+      "description_source": "meta_description"
+    }
+  },
+  "preferred_url": "https://www.sumasoft.com/business-services/healthcare-data-entry-outsourcing",
+  "schema_version": "2.0",
+  "page_id": "62263249f2956034",
+  "resolution_status": "unique",
+  "provenance": {
+    "source_files": [
+      "ade562f20c5f6b3e86a3ce016a14a10f.json"
+    ],
+    "record_count": 1,
+    "minimum_content_similarity": 1.0,
+    "promotion": {
+      "source_pages_directory": "/home/abhilash.venugopal/Desktop/GENERIC_CHAT-BOT_1/data/crawl_runs/production-candidate-v2-20261202/canonical_resolved/pages",
+      "source_file": "62263249f2956034.json",
+      "legacy_aliases_added": []
+    }
+  }
+}

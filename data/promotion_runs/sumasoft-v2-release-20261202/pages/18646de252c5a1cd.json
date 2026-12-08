@@ -1,0 +1,263 @@
+{
+  "aliases": [],
+  "site": {
+    "name": "Suma Soft",
+    "homepage_url": "https://www.sumasoft.com/"
+  },
+  "navigation_path": [],
+  "navigation_paths": [],
+  "navigation_status": "not_derived",
+  "page": {
+    "url": "https://www.sumasoft.com/digital/enterprise-mobility",
+    "canonical_url": "https://www.sumasoft.com/digital/enterprise-mobility",
+    "canonical_url_source": "html",
+    "title": "Enterprise Mobility - Suma Soft",
+    "description": "Enterprise MobilityIntroducing Mobility solutions that can bring better customer engagement, increase overall workplace productivity and build stronger partner alliances. These sorts of solutions not only enable your employees to efficiently do business more but also offer greater flexibility and freedom to work from anywhere, using any device. With mobility solutions, you will find a whole ...",
+    "category": "Digital",
+    "subcategory": "Enterprise Mobility",
+    "content": {
+      "sections": [
+        {
+          "heading": "Enterprise Mobility",
+          "level": 1,
+          "content": "Introducing Mobility solutions that can bring better customer engagement, increase overall workplace productivity and build stronger partner alliances. These sorts of solutions not only enable your employees to efficiently do business more but also offer greater flexibility and freedom to work from anywhere, using any device. With mobility solutions, you will find a whole different experience on how your teams collaborate and communicate.",
+          "subsections": [
+            {
+              "heading": "SUMA SOFT’S STRATEGIC APPROACH FOR MOBILITY SOLUTION",
+              "level": 3,
+              "content": "We help you define a step-by-step mobility roadmap and suggest ways that can fast track user adoption.\n\nBased on your current and future business needs, we help you determine the best mobility solution technology platforms, architectures, and components.\n\nOur team of engineers ideate, design, develop, test, deliver and maintain user-friendly applications that offer a range of features.\n\nWe help you migrate your existing applications to new platforms and integrate advanced mobility solutions into your old applications.\n\nWe help you eliminate errors with our advanced automation tools, continuous testing models, QA checks, and in-depth cross-verification methods.\n\nWe accelerate the digitization process for your organization with our unique cross-platform development techniques and processes.",
+              "subsections": [
+                {
+                  "heading": "Questions? Contact One of Our Agents !",
+                  "level": 4,
+                  "content": "Phone: +1-281-408-4861 Email: sales@sumasoft.com\n\nPhone: +1-281-408-4861\n\nEmail: sales@sumasoft.com\n\nContact Us",
+                  "subsections": [
+                    {
+                      "heading": "Application Services",
+                      "level": 6,
+                      "content": "View Our Case Studies",
+                      "subsections": []
+                    },
+                    {
+                      "heading": "SUMA SOFT’S STRATEGIC APPROACH FOR MOBILITY SOLUTION",
+                      "level": 5,
+                      "content": "1 We help you define a step-by-step mobility roadmap and suggest ways that can fast track user adoption.\n\n2 Based on your current and future business needs, we help you determine the best mobility solution technology platforms, architectures and components.\n\n3 Our engineers ideate, design, develop, test, deliver and maintain user-friendly applications that offer a range of features.\n\n4 We help you migrate your existing applications to new platforms and integrate advanced mobility solutions to your old applications.\n\n5 We help you eliminate errors with our advanced automation tools, continuous testing models, Q A checks, and detailed cross-verification methods.\n\n6 We accelerate digitalization process for your organization with our unique cross-platform development techniques and processes.",
+                      "subsections": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "Solutions for Businesses",
+              "level": 2,
+              "content": "",
+              "subsections": [
+                {
+                  "heading": "Application Services",
+                  "level": 4,
+                  "content": "Adapting to the Agile methodology using tailor-made solutions that meet business requirements is a necessity\n\nFind Out More",
+                  "subsections": []
+                },
+                {
+                  "heading": "Business Services",
+                  "level": 4,
+                  "content": "Our Business Service portfolio id deep rooted to enhance the end user experience",
+                  "subsections": []
+                },
+                {
+                  "heading": "Digital",
+                  "level": 4,
+                  "content": "Create and execute processes and procedures, and engage with your customers",
+                  "subsections": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "links": [
+      {
+        "text": "Contact Us",
+        "url": "https://www.sumasoft.com/contact-us"
+      },
+      {
+        "text": "View Our Case Studies",
+        "url": "https://www.sumasoft.com/case-studies"
+      },
+      {
+        "text": "Find Out More",
+        "url": "https://www.sumasoft.com/application-services"
+      },
+      {
+        "text": "Find Out More",
+        "url": "https://www.sumasoft.com/business-services"
+      },
+      {
+        "text": "Find Out More",
+        "url": "https://www.sumasoft.com/digital"
+      }
+    ],
+    "images": [
+      {
+        "url": "https://www.sumasoft.com/wp-content/uploads/2020/12/Mobility-Diagram-.png",
+        "alt": "Mobility-Diagram-",
+        "title": null
+      }
+    ],
+    "tables": [],
+    "relationships": {
+      "related_content": []
+    },
+    "structured_metadata": {
+      "json_ld": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "WebPage",
+              "@id": "https://www.sumasoft.com/digital/enterprise-mobility/",
+              "url": "https://www.sumasoft.com/digital/enterprise-mobility/",
+              "name": "Enterprise Mobility - Suma Soft %",
+              "isPartOf": {
+                "@id": "https://www.sumasoft.com/#website"
+              },
+              "primaryImageOfPage": {
+                "@id": "https://www.sumasoft.com/digital/enterprise-mobility/#primaryimage"
+              },
+              "image": {
+                "@id": "https://www.sumasoft.com/digital/enterprise-mobility/#primaryimage"
+              },
+              "thumbnailUrl": "https://www.sumasoft.com/wp-content/uploads/2020/12/Mobility-Diagram-.png",
+              "datePublished": "2020-12-18T07:47:38+00:00",
+              "dateModified": "2022-03-30T07:36:04+00:00",
+              "breadcrumb": {
+                "@id": "https://www.sumasoft.com/digital/enterprise-mobility/#breadcrumb"
+              },
+              "inLanguage": "en-US",
+              "potentialAction": [
+                {
+                  "@type": "ReadAction",
+                  "target": [
+                    "https://www.sumasoft.com/digital/enterprise-mobility/"
+                  ]
+                }
+              ]
+            },
+            {
+              "@type": "ImageObject",
+              "inLanguage": "en-US",
+              "@id": "https://www.sumasoft.com/digital/enterprise-mobility/#primaryimage",
+              "url": "https://www.sumasoft.com/wp-content/uploads/2020/12/Mobility-Diagram-.png",
+              "contentUrl": "https://www.sumasoft.com/wp-content/uploads/2020/12/Mobility-Diagram-.png",
+              "width": 500,
+              "height": 500
+            },
+            {
+              "@type": "BreadcrumbList",
+              "@id": "https://www.sumasoft.com/digital/enterprise-mobility/#breadcrumb",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Digital",
+                  "item": "https://www.sumasoft.com/digital/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "Digital",
+                  "item": "https://www.sumasoft.com/digital/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 3,
+                  "name": "Enterprise Mobility"
+                }
+              ]
+            },
+            {
+              "@type": "WebSite",
+              "@id": "https://www.sumasoft.com/#website",
+              "url": "https://www.sumasoft.com/",
+              "name": "Suma Soft",
+              "description": "Reimagining Digital Prosperity",
+              "publisher": {
+                "@id": "https://www.sumasoft.com/#organization"
+              },
+              "potentialAction": [
+                {
+                  "@type": "SearchAction",
+                  "target": {
+                    "@type": "EntryPoint",
+                    "urlTemplate": "https://www.sumasoft.com/?s={search_term_string}"
+                  },
+                  "query-input": {
+                    "@type": "PropertyValueSpecification",
+                    "valueRequired": true,
+                    "valueName": "search_term_string"
+                  }
+                }
+              ],
+              "inLanguage": "en-US"
+            },
+            {
+              "@type": "Organization",
+              "@id": "https://www.sumasoft.com/#organization",
+              "name": "Suma Soft",
+              "url": "https://www.sumasoft.com/",
+              "logo": {
+                "@type": "ImageObject",
+                "inLanguage": "en-US",
+                "@id": "https://www.sumasoft.com/#/schema/logo/image/",
+                "url": "https://www.sumasoft.com/wp-content/uploads/2021/02/suma-soft-logo-1.png",
+                "contentUrl": "https://www.sumasoft.com/wp-content/uploads/2021/02/suma-soft-logo-1.png",
+                "width": 842,
+                "height": 446,
+                "caption": "Suma Soft"
+              },
+              "image": {
+                "@id": "https://www.sumasoft.com/#/schema/logo/image/"
+              },
+              "sameAs": [
+                "https://www.facebook.com/SumaSoftPvtLtd/",
+                "https://x.com/SumaSoftPvtLtd",
+                "https://www.instagram.com/sumasoftpvtlimited/",
+                "https://www.linkedin.com/company/suma-soft-pvt-ltd/",
+                "https://www.youtube.com/c/SumaSoft1"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "extraction_metadata": {
+      "fetch_method": "requests",
+      "http_status": 200,
+      "scraped_at": "2026-12-02T07:26:04.230703",
+      "fallback_reason": null,
+      "response_length": 401936,
+      "extracted_text_length": 2450,
+      "content_selection_strategy": "page_elementor",
+      "heading_source": "dom",
+      "description_source": "open_graph"
+    }
+  },
+  "preferred_url": "https://www.sumasoft.com/digital/enterprise-mobility",
+  "schema_version": "2.0",
+  "page_id": "18646de252c5a1cd",
+  "resolution_status": "unique",
+  "provenance": {
+    "source_files": [
+      "8eed52cd61ee643e6097b9732201bfe9.json"
+    ],
+    "record_count": 1,
+    "minimum_content_similarity": 1.0,
+    "promotion": {
+      "source_pages_directory": "/home/abhilash.venugopal/Desktop/GENERIC_CHAT-BOT_1/data/crawl_runs/production-candidate-v2-20261202/canonical_resolved/pages",
+      "source_file": "18646de252c5a1cd.json",
+      "legacy_aliases_added": []
+    }
+  }
+}

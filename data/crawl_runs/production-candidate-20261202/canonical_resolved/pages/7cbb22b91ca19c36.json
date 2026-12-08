@@ -1,0 +1,273 @@
+{
+  "aliases": [],
+  "site": {
+    "name": "Suma Soft",
+    "homepage_url": "https://www.sumasoft.com/"
+  },
+  "navigation_path": [],
+  "navigation_paths": [],
+  "navigation_status": "not_derived",
+  "page": {
+    "url": "https://www.sumasoft.com/business-services/cert-in-certification",
+    "canonical_url": "https://www.sumasoft.com/business-services/cert-in-certification",
+    "canonical_url_source": "html",
+    "title": "Suma Soft is a Credible CERT In Certification Holder",
+    "description": "Indian CERT In certification holder and provider for IT Security Audit Services since 2012. Suma Soft offers credible Enterprise Security Solutions.",
+    "category": "Business Services",
+    "subcategory": "Cert In Certification",
+    "content": {
+      "sections": [
+        {
+          "heading": "CERT-IN Certification",
+          "level": 1,
+          "content": "",
+          "subsections": [
+            {
+              "heading": "Suma Soft CERT In Certification",
+              "level": 2,
+              "content": "Suma Soft is an Indian CERT In Certification holder and provider for IT Security Audit Services since 2012. Since then, Suma Soft has been instrumental in providing Enterprise Security Solutions Implementation in India and the USA. This demonstrates our technical expertise in conducting Information Security Audits.\n\nOrganizations that get their IT infrastructure audited by Suma Soft can rest assured that all the practices and benchmarks as suggested by CERT-IN followed during IT infrastructure audits.\n\nWe are an ISO 27001 certified company that strictly follows best-in-class data security measures to protect confidentiality. Suma Soft holds an ISO 9001 certificate too.\n\nAudit For Penetration Testing Technical Internal Vulnerability Assessment Improve Clients’ Credibility Audit For Penetration Testing As an impaneled IT, auditor, we conduct audits for Penetration Testing of Web Applications, and Networks of various enterprises, Government or even other PSU organization that has to undergo an annual IS Audit. Technical Internal Vulnerability Assessment Suma Soft conducts technical internal vulnerability assessments on servers and network devices to identify the IT infrastructure’s weak points. Improve Clients’ Credibility These audits allow our clients to be proactive in identifying vulnerabilities in IT infrastructure.\n\nAudit For Penetration Testing Technical Internal Vulnerability Assessment Improve Clients’ Credibility",
+              "subsections": [
+                {
+                  "heading": "Audit For Penetration Testing",
+                  "level": 3,
+                  "content": "",
+                  "subsections": [
+                    {
+                      "heading": "Technical Internal Vulnerability Assessment",
+                      "level": 4,
+                      "content": "",
+                      "subsections": [
+                        {
+                          "heading": "Improve Clients’ Credibility",
+                          "level": 5,
+                          "content": "Audit For Penetration Testing As an impaneled IT, auditor, we conduct audits for Penetration Testing of Web Applications, and Networks of various enterprises, Government or even other PSU organization that has to undergo an annual IS Audit. Technical Internal Vulnerability Assessment Suma Soft conducts technical internal vulnerability assessments on servers and network devices to identify the IT infrastructure’s weak points. Improve Clients’ Credibility These audits allow our clients to be proactive in identifying vulnerabilities in IT infrastructure.",
+                          "subsections": [
+                            {
+                              "heading": "Audit For Penetration Testing",
+                              "level": 6,
+                              "content": "As an impaneled IT, auditor, we conduct audits for Penetration Testing of Web Applications, and Networks of various enterprises, Government or even other PSU organization that has to undergo an annual IS Audit.",
+                              "subsections": []
+                            },
+                            {
+                              "heading": "Technical Internal Vulnerability Assessment",
+                              "level": 6,
+                              "content": "Suma Soft conducts technical internal vulnerability assessments on servers and network devices to identify the IT infrastructure’s weak points.",
+                              "subsections": []
+                            },
+                            {
+                              "heading": "Improve Clients’ Credibility",
+                              "level": 6,
+                              "content": "These audits allow our clients to be proactive in identifying vulnerabilities in IT infrastructure.",
+                              "subsections": []
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "All Cyber Security Services",
+              "level": 2,
+              "content": "VAPT Services\n\nData Governance And Compliance Services\n\nCloud Security Services\n\nEnterprise IT Security Solutions\n\nManaged Security Services\n\nDigital Forensic Services",
+              "subsections": []
+            },
+            {
+              "heading": "Here to Help with Your Every Business Need",
+              "level": 2,
+              "content": "Partner with Suma Soft for Rigorous CERT-IN Certification Audits.\n\nLet's Connect!",
+              "subsections": []
+            }
+          ]
+        }
+      ]
+    },
+    "links": [
+      {
+        "text": "VAPT Services",
+        "url": "https://www.sumasoft.com/business-services/vapt-services"
+      },
+      {
+        "text": "Data Governance And Compliance Services",
+        "url": "https://www.sumasoft.com/business-services/data-governance-and-compliance-services"
+      },
+      {
+        "text": "Cloud Security Services",
+        "url": "https://www.sumasoft.com/business-services/cloud-security-services"
+      },
+      {
+        "text": "Enterprise IT Security Solutions",
+        "url": "https://www.sumasoft.com/business-services/enterprise-it-security-solutions"
+      },
+      {
+        "text": "Managed Security Services",
+        "url": "https://www.sumasoft.com/business-services/managed-security-services"
+      },
+      {
+        "text": "Digital Forensic Services",
+        "url": "https://www.sumasoft.com/business-services/digital-forensic-services"
+      },
+      {
+        "text": "Let's Connect!",
+        "url": "https://www.sumasoft.com/contact-us"
+      }
+    ],
+    "images": [
+      {
+        "url": "https://www.sumasoft.com/wp-content/uploads/2023/10/Legacy-Application-Maintenance-And-Support-Services-768x623.webp",
+        "alt": "Legacy Application Maintenance And Support Services",
+        "title": null
+      }
+    ],
+    "tables": [],
+    "relationships": {
+      "related_content": []
+    },
+    "structured_metadata": {
+      "json_ld": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "WebPage",
+              "@id": "https://www.sumasoft.com/business-services/cert-in-certification/",
+              "url": "https://www.sumasoft.com/business-services/cert-in-certification/",
+              "name": "Suma Soft is a Credible CERT In Certification Holder",
+              "isPartOf": {
+                "@id": "https://www.sumasoft.com/#website"
+              },
+              "primaryImageOfPage": {
+                "@id": "https://www.sumasoft.com/business-services/cert-in-certification/#primaryimage"
+              },
+              "image": {
+                "@id": "https://www.sumasoft.com/business-services/cert-in-certification/#primaryimage"
+              },
+              "thumbnailUrl": "https://www.sumasoft.com/wp-content/uploads/2023/10/Cyber-Security.webp",
+              "datePublished": "2021-10-11T09:15:31+00:00",
+              "dateModified": "2023-12-12T05:58:13+00:00",
+              "description": "Indian CERT In certification holder and provider for IT Security Audit Services since 2012. Suma Soft offers credible Enterprise Security Solutions.",
+              "breadcrumb": {
+                "@id": "https://www.sumasoft.com/business-services/cert-in-certification/#breadcrumb"
+              },
+              "inLanguage": "en-US",
+              "potentialAction": [
+                {
+                  "@type": "ReadAction",
+                  "target": [
+                    "https://www.sumasoft.com/business-services/cert-in-certification/"
+                  ]
+                }
+              ]
+            },
+            {
+              "@type": "ImageObject",
+              "inLanguage": "en-US",
+              "@id": "https://www.sumasoft.com/business-services/cert-in-certification/#primaryimage",
+              "url": "https://www.sumasoft.com/wp-content/uploads/2023/10/Cyber-Security.webp",
+              "contentUrl": "https://www.sumasoft.com/wp-content/uploads/2023/10/Cyber-Security.webp",
+              "width": 1920,
+              "height": 474,
+              "caption": "Cyber-Security"
+            },
+            {
+              "@type": "BreadcrumbList",
+              "@id": "https://www.sumasoft.com/business-services/cert-in-certification/#breadcrumb",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Business Services",
+                  "item": "https://www.sumasoft.com/business-services/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "Business Services",
+                  "item": "https://www.sumasoft.com/business-services/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 3,
+                  "name": "CERT-IN Certification"
+                }
+              ]
+            },
+            {
+              "@type": "WebSite",
+              "@id": "https://www.sumasoft.com/#website",
+              "url": "https://www.sumasoft.com/",
+              "name": "Suma Soft",
+              "description": "Reimagining Digital Prosperity",
+              "publisher": {
+                "@id": "https://www.sumasoft.com/#organization"
+              },
+              "potentialAction": [
+                {
+                  "@type": "SearchAction",
+                  "target": {
+                    "@type": "EntryPoint",
+                    "urlTemplate": "https://www.sumasoft.com/?s={search_term_string}"
+                  },
+                  "query-input": {
+                    "@type": "PropertyValueSpecification",
+                    "valueRequired": true,
+                    "valueName": "search_term_string"
+                  }
+                }
+              ],
+              "inLanguage": "en-US"
+            },
+            {
+              "@type": "Organization",
+              "@id": "https://www.sumasoft.com/#organization",
+              "name": "Suma Soft",
+              "url": "https://www.sumasoft.com/",
+              "logo": {
+                "@type": "ImageObject",
+                "inLanguage": "en-US",
+                "@id": "https://www.sumasoft.com/#/schema/logo/image/",
+                "url": "https://www.sumasoft.com/wp-content/uploads/2021/02/suma-soft-logo-1.png",
+                "contentUrl": "https://www.sumasoft.com/wp-content/uploads/2021/02/suma-soft-logo-1.png",
+                "width": 842,
+                "height": 446,
+                "caption": "Suma Soft"
+              },
+              "image": {
+                "@id": "https://www.sumasoft.com/#/schema/logo/image/"
+              },
+              "sameAs": [
+                "https://www.facebook.com/SumaSoftPvtLtd/",
+                "https://x.com/SumaSoftPvtLtd",
+                "https://www.instagram.com/sumasoftpvtlimited/",
+                "https://www.linkedin.com/company/suma-soft-pvt-ltd/",
+                "https://www.youtube.com/c/SumaSoft1"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "extraction_metadata": {
+      "fetch_method": "requests",
+      "http_status": 200,
+      "scraped_at": "2026-12-02T06:26:46.131662",
+      "fallback_reason": null,
+      "response_length": 382704,
+      "extracted_text_length": 2700,
+      "content_selection_strategy": "page_elementor"
+    }
+  },
+  "preferred_url": "https://www.sumasoft.com/business-services/cert-in-certification",
+  "schema_version": "2.0",
+  "page_id": "7cbb22b91ca19c36",
+  "resolution_status": "unique",
+  "provenance": {
+    "source_files": [
+      "f958d5f91e85a9061bb47c7289dff1fc.json"
+    ],
+    "record_count": 1,
+    "minimum_content_similarity": 1.0
+  }
+}

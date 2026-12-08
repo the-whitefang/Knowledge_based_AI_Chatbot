@@ -1,0 +1,265 @@
+{
+  "aliases": [],
+  "site": {
+    "name": "Suma Soft",
+    "homepage_url": "https://www.sumasoft.com/"
+  },
+  "navigation_path": [],
+  "navigation_paths": [],
+  "navigation_status": "not_derived",
+  "page": {
+    "url": "https://www.sumasoft.com/case-studies/suma-softs-unique-loan-processing-set-up-helps-leading-mortgage-provider-with-faster-improved-procedures",
+    "canonical_url": "https://www.sumasoft.com/case-studies/suma-softs-unique-loan-processing-set-up-helps-leading-mortgage-provider-with-faster-improved-procedures",
+    "canonical_url_source": "html",
+    "title": "Suma Soft's Customized Solution Enhances Mortgage Procedure Efficiency",
+    "description": "Suma Soft's unique Mortgage Processing Services & setup helped leading mortgage providers with faster & improved procedures. This case study holds more on this.",
+    "category": "Case Studies",
+    "subcategory": "Suma Softs Unique Loan Processing Set Up Helps Leading Mortgage Provider With Faster Improved Procedures",
+    "content": {
+      "sections": [
+        {
+          "heading": "Unique Loan-Processing Solution",
+          "level": 1,
+          "content": "Suma Soft's Unique Loan-processing Set-up Helped Leading Mortgage Provider with Faster & Improved Procedures",
+          "subsections": [
+            {
+              "heading": "Client’s Background",
+              "level": 4,
+              "content": "The client is India’s leading Mortgage Company oering mortgage solutions to customers of varying income and credit type. With a team of dedicated professionals, the firm excels in finding the right loan- with best rates, terms and costs -to meet every customer’s unique needs.",
+              "subsections": []
+            },
+            {
+              "heading": "Project Requirements",
+              "level": 4,
+              "content": "The client's business was growing at a fast pace. Not only were the mortgage applicants asking for loans to be processed sooner, but they also needed the tax transcripts. This made the process time-consuming, tedious and could possibly damage the client's good customer relations.",
+              "subsections": [
+                {
+                  "heading": "Business Areas of Concern",
+                  "level": 5,
+                  "content": "Delay in procuring the transcripts\n\nHigher cancellation rates\n\nIncrease in cost due to re-ordering of transcripts",
+                  "subsections": []
+                }
+              ]
+            },
+            {
+              "heading": "Solution",
+              "level": 4,
+              "content": "Suma Soft set up a team of qualified and trained resources to validate the loan documents. The team members had excellent communication skills to deal with third-party vendors to see if additional information or corrected documents were required to order the transcripts.",
+              "subsections": [
+                {
+                  "heading": "Key Processes Established by Suma Soft",
+                  "level": 5,
+                  "content": "Verification of details required to order the transcripts\n\nValidation of legibility of the documents\n\nEffective communication and follow-up with third-party vendors",
+                  "subsections": []
+                }
+              ]
+            },
+            {
+              "heading": "Business Outcome",
+              "level": 4,
+              "content": "Suma Soft’s effective business processing team helped the client increase turn-around time at reduced costs and improved quality standards.\n\nReduction in the cost of ordering the transcripts\n\n50% decline in cancellation and re-ordering\n\nDecrease in loan-processing time as the transcripts were received on time\n\nThe queue maintained within 24-hour TAT",
+              "subsections": []
+            },
+            {
+              "heading": "Our Other Case Studies",
+              "level": 3,
+              "content": "",
+              "subsections": []
+            },
+            {
+              "heading": "Let's Create Prosperity For Us And Brighter Future Together",
+              "level": 2,
+              "content": "We focus on the IT solutions, so you can focus on your business. See what we can do for you today!\n\nLet's Connect !",
+              "subsections": []
+            }
+          ]
+        }
+      ]
+    },
+    "links": [
+      {
+        "text": "Let's Connect !",
+        "url": "https://www.sumasoft.com/contact-us"
+      }
+    ],
+    "images": [
+      {
+        "url": "https://www.sumasoft.com/wp-content/uploads/2020/12/Why-Using-a-Mortgage-Broker-is-Always-Better.webp",
+        "alt": "Client-Background",
+        "title": null
+      },
+      {
+        "url": "https://www.sumasoft.com/wp-content/uploads/2020/12/1003mortgage-edc8b1e1aa9947d4b2ffaa95e24dfcf9.webp",
+        "alt": "Project-requirement",
+        "title": null
+      },
+      {
+        "url": "https://www.sumasoft.com/wp-content/uploads/2020/12/man-signing-car-insurance-policy-1.webp",
+        "alt": "Project-requirement",
+        "title": null
+      },
+      {
+        "url": "https://www.sumasoft.com/wp-content/uploads/2020/12/Solution-large-size-1.webp",
+        "alt": "Solution-large-size-1",
+        "title": null
+      },
+      {
+        "url": "https://www.sumasoft.com/wp-content/uploads/2020/12/closeup-shot-person-thinking-buying-selling-house.webp",
+        "alt": "solution",
+        "title": null
+      },
+      {
+        "url": "https://www.sumasoft.com/wp-content/uploads/2020/12/answering-service-05.webp",
+        "alt": "Solution",
+        "title": null
+      }
+    ],
+    "tables": [],
+    "relationships": {
+      "related_content": []
+    },
+    "structured_metadata": {
+      "json_ld": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "WebPage",
+              "@id": "https://www.sumasoft.com/case-studies/suma-softs-unique-loan-processing-set-up-helps-leading-mortgage-provider-with-faster-improved-procedures/",
+              "url": "https://www.sumasoft.com/case-studies/suma-softs-unique-loan-processing-set-up-helps-leading-mortgage-provider-with-faster-improved-procedures/",
+              "name": "Suma Soft's Customized Solution Enhances Mortgage Procedure Efficiency",
+              "isPartOf": {
+                "@id": "https://www.sumasoft.com/#website"
+              },
+              "primaryImageOfPage": {
+                "@id": "https://www.sumasoft.com/case-studies/suma-softs-unique-loan-processing-set-up-helps-leading-mortgage-provider-with-faster-improved-procedures/#primaryimage"
+              },
+              "image": {
+                "@id": "https://www.sumasoft.com/case-studies/suma-softs-unique-loan-processing-set-up-helps-leading-mortgage-provider-with-faster-improved-procedures/#primaryimage"
+              },
+              "thumbnailUrl": "https://www.sumasoft.com/wp-content/uploads/2021/04/Suma-Soft_s-Loan-Origination-Process-Helped-Increase-Productivity-Of-USA_s-Leading-Mortgage-Provider-min-300x217-1.webp",
+              "datePublished": "2020-12-16T11:31:30+00:00",
+              "dateModified": "2025-04-07T12:01:05+00:00",
+              "description": "Suma Soft's unique Mortgage Processing Services & setup helped leading mortgage providers with faster & improved procedures. This case study holds more on this.",
+              "breadcrumb": {
+                "@id": "https://www.sumasoft.com/case-studies/suma-softs-unique-loan-processing-set-up-helps-leading-mortgage-provider-with-faster-improved-procedures/#breadcrumb"
+              },
+              "inLanguage": "en-US",
+              "potentialAction": [
+                {
+                  "@type": "ReadAction",
+                  "target": [
+                    "https://www.sumasoft.com/case-studies/suma-softs-unique-loan-processing-set-up-helps-leading-mortgage-provider-with-faster-improved-procedures/"
+                  ]
+                }
+              ]
+            },
+            {
+              "@type": "ImageObject",
+              "inLanguage": "en-US",
+              "@id": "https://www.sumasoft.com/case-studies/suma-softs-unique-loan-processing-set-up-helps-leading-mortgage-provider-with-faster-improved-procedures/#primaryimage",
+              "url": "https://www.sumasoft.com/wp-content/uploads/2021/04/Suma-Soft_s-Loan-Origination-Process-Helped-Increase-Productivity-Of-USA_s-Leading-Mortgage-Provider-min-300x217-1.webp",
+              "contentUrl": "https://www.sumasoft.com/wp-content/uploads/2021/04/Suma-Soft_s-Loan-Origination-Process-Helped-Increase-Productivity-Of-USA_s-Leading-Mortgage-Provider-min-300x217-1.webp",
+              "width": 300,
+              "height": 217
+            },
+            {
+              "@type": "BreadcrumbList",
+              "@id": "https://www.sumasoft.com/case-studies/suma-softs-unique-loan-processing-set-up-helps-leading-mortgage-provider-with-faster-improved-procedures/#breadcrumb",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Portfolios",
+                  "item": "https://www.sumasoft.com/portfolios/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "Case Studies",
+                  "item": "https://www.sumasoft.com/case-studies/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 3,
+                  "name": "Suma Soft’s Unique Loan-processing Set-up Helps Leading Mortgage Provider With Faster &#038; Improved Procedures"
+                }
+              ]
+            },
+            {
+              "@type": "WebSite",
+              "@id": "https://www.sumasoft.com/#website",
+              "url": "https://www.sumasoft.com/",
+              "name": "Suma Soft",
+              "description": "Reimagining Digital Prosperity",
+              "publisher": {
+                "@id": "https://www.sumasoft.com/#organization"
+              },
+              "potentialAction": [
+                {
+                  "@type": "SearchAction",
+                  "target": {
+                    "@type": "EntryPoint",
+                    "urlTemplate": "https://www.sumasoft.com/?s={search_term_string}"
+                  },
+                  "query-input": {
+                    "@type": "PropertyValueSpecification",
+                    "valueRequired": true,
+                    "valueName": "search_term_string"
+                  }
+                }
+              ],
+              "inLanguage": "en-US"
+            },
+            {
+              "@type": "Organization",
+              "@id": "https://www.sumasoft.com/#organization",
+              "name": "Suma Soft",
+              "url": "https://www.sumasoft.com/",
+              "logo": {
+                "@type": "ImageObject",
+                "inLanguage": "en-US",
+                "@id": "https://www.sumasoft.com/#/schema/logo/image/",
+                "url": "https://www.sumasoft.com/wp-content/uploads/2021/02/suma-soft-logo-1.png",
+                "contentUrl": "https://www.sumasoft.com/wp-content/uploads/2021/02/suma-soft-logo-1.png",
+                "width": 842,
+                "height": 446,
+                "caption": "Suma Soft"
+              },
+              "image": {
+                "@id": "https://www.sumasoft.com/#/schema/logo/image/"
+              },
+              "sameAs": [
+                "https://www.facebook.com/SumaSoftPvtLtd/",
+                "https://x.com/SumaSoftPvtLtd",
+                "https://www.instagram.com/sumasoftpvtlimited/",
+                "https://www.linkedin.com/company/suma-soft-pvt-ltd/",
+                "https://www.youtube.com/c/SumaSoft1"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "extraction_metadata": {
+      "fetch_method": "requests",
+      "http_status": 200,
+      "scraped_at": "2026-12-02T06:31:50.090934",
+      "fallback_reason": null,
+      "response_length": 411754,
+      "extracted_text_length": 1678,
+      "content_selection_strategy": "page_elementor"
+    }
+  },
+  "preferred_url": "https://www.sumasoft.com/case-studies/suma-softs-unique-loan-processing-set-up-helps-leading-mortgage-provider-with-faster-improved-procedures",
+  "schema_version": "2.0",
+  "page_id": "ea572838d7c57df1",
+  "resolution_status": "unique",
+  "provenance": {
+    "source_files": [
+      "ccaac10d17cc88bf5d32ab60cc868c5f.json"
+    ],
+    "record_count": 1,
+    "minimum_content_similarity": 1.0
+  }
+}

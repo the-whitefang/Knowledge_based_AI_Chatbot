@@ -1,0 +1,224 @@
+{
+  "url": "https://www.sumasoft.com/case-studies/suma-soft-designed-and-developed-e-commerce-portals-for-a-leading-manufacturing-industry-client",
+  "title": "Suma Soft Case Study on Hybrid App Development Services",
+  "canonical_url": "https://www.sumasoft.com/case-studies/suma-soft-designed-and-developed-e-commerce-portals-for-a-leading-manufacturing-industry-client",
+  "canonical_url_source": "html",
+  "meta_description": "Case Study shedding light on how Hybrid App Development Services helped a manufacturing business embrace digital transformation by building an E-commerce portal.",
+  "category": "Case Studies",
+  "subcategory": "Suma Soft Designed And Developed E Commerce Portals For A Leading Manufacturing Industry Client",
+  "sections": [
+    {
+      "heading": "Designed & Developed E-commerce Portal",
+      "level": 1,
+      "content": "Embraced Digital Transformation for a manufacturing industry by developing E-commerce portal.",
+      "subsections": [
+        {
+          "heading": "Client’s Background",
+          "level": 4,
+          "content": "The client is an industry leader in offering filtration solutions, coolants & chemical technologies for diesel engines. Furthermore, they are manufacturers of heavy-duty Air, Fuel, Lube, Hydraulic filters, Air Intake Systems, Coolants, and Chemical Products for On and Off-highway applications. They are also a supplier to the renowned automotive and industrial engine and equipment manufacturers.",
+          "subsections": []
+        },
+        {
+          "heading": "Project Requirements",
+          "level": 4,
+          "content": "After-sales take place via a long distribution chain; manufacturers can source the filters directly from the company. Traditional distribution chains offer better prices, but automobile owners face downtime and original or genuine parts' unavailability. This creates a dilemma in the customer's mind.\n\nThus, eCommerce Portal's idea came into existence thinking about providing the best possible delivery time and 24*7 availability for the specific product (i.e., filters). The client wanted to offer customers 24*7 availability of the desired/required spare part and a reliable delivery channel ensuring delivery of the same product within three business days. If the product doesn't reach the customer due to any reason, the company will give the product free of cost.",
+          "subsections": []
+        },
+        {
+          "heading": "Solution",
+          "level": 4,
+          "content": "Guaranteed availability of the product with reliable delivery instead of just selling the spare parts at the best price\n\nAll products on this portal will be sold on MRP\n\nThe portal was scalable enough to make the product available not only for filters but for the entire spectrum of spare parts manufacturers, hence developed a platform for all the suppliers\n\nEvery manufacturer placing their products on this platform has to ensure guaranteed, 24*7 product availability\n\nModules Implemented\n\nPart Number Search\n\nAdvanced Search\n\nRegistration form\n\nShopping cart\n\nMini shopping cart\n\nCompare Products\n\nCheckout\n\nMy Account\n\nWishlist\n\nRelated Products\n\nNew Arrivals\n\nReview and Rating\n\nShipping Charges Management\n\nImport from CSV/ Excel\n\nAdministrator Dashboard\n\nCustomer Registration Form\n\nProduct Master\n\nOrder Master\n\nTaxation Master\n\nRevenue Master\n\nCustomer Master\n\nDiscounts (Promotions)\n\nAdvertisements\n\nReports\n\nNotifications\n\nUser and Rights Master\n\nManage CMS content\n\nTechnology Used\n\nLAMP Stack – Open source web platform\n\nMySQL – For maintaining the database\n\nPHP – The technology used\n\nCentOS – Operating system\n\nSSL",
+          "subsections": []
+        },
+        {
+          "heading": "Our Other Case Studies",
+          "level": 4,
+          "content": "",
+          "subsections": []
+        },
+        {
+          "heading": "Let's Create Prosperity For Us And Brighter Future Together",
+          "level": 4,
+          "content": "We focus on the IT solutions, so you can focus on your business. See what we can do for you today!\n\nLet's Connect !",
+          "subsections": []
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "text": "Let's Connect !",
+      "url": "https://www.sumasoft.com/contact-us"
+    }
+  ],
+  "images": [
+    {
+      "url": "https://www.sumasoft.com/wp-content/uploads/2021/10/Client-background-5.webp",
+      "alt": "Client-background-5",
+      "title": null
+    },
+    {
+      "url": "https://www.sumasoft.com/wp-content/uploads/2021/10/Project-requirements-1-2-2.webp",
+      "alt": "Project-requirements-1-2-2",
+      "title": null
+    },
+    {
+      "url": "https://www.sumasoft.com/wp-content/uploads/2021/10/Project-requirements-2-2-2.webp",
+      "alt": "Project-requirements-2-2-2",
+      "title": null
+    },
+    {
+      "url": "https://www.sumasoft.com/wp-content/uploads/2021/10/Solutions-large-size.webp",
+      "alt": "Solutions-large-size",
+      "title": null
+    },
+    {
+      "url": "https://www.sumasoft.com/wp-content/uploads/2021/10/Solution-small-size1-4.webp",
+      "alt": "Solution-small-size1-4",
+      "title": null
+    },
+    {
+      "url": "https://www.sumasoft.com/wp-content/uploads/2021/10/Solution-small-size2-4.webp",
+      "alt": "Solution-small-size2-4",
+      "title": null
+    }
+  ],
+  "tables": [],
+  "relationships": {
+    "related_content": []
+  },
+  "structured_metadata": {
+    "json_ld": [
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebPage",
+            "@id": "https://www.sumasoft.com/case-studies/suma-soft-designed-and-developed-e-commerce-portals-for-a-leading-manufacturing-industry-client/",
+            "url": "https://www.sumasoft.com/case-studies/suma-soft-designed-and-developed-e-commerce-portals-for-a-leading-manufacturing-industry-client/",
+            "name": "Suma Soft Case Study on Hybrid App Development Services",
+            "isPartOf": {
+              "@id": "https://www.sumasoft.com/#website"
+            },
+            "primaryImageOfPage": {
+              "@id": "https://www.sumasoft.com/case-studies/suma-soft-designed-and-developed-e-commerce-portals-for-a-leading-manufacturing-industry-client/#primaryimage"
+            },
+            "image": {
+              "@id": "https://www.sumasoft.com/case-studies/suma-soft-designed-and-developed-e-commerce-portals-for-a-leading-manufacturing-industry-client/#primaryimage"
+            },
+            "thumbnailUrl": "https://www.sumasoft.com/wp-content/uploads/2021/10/omni-channel-technology-online-retail-business-1_adobe_express-300x157-1.webp",
+            "datePublished": "2021-10-01T18:49:29+00:00",
+            "dateModified": "2024-05-16T17:28:22+00:00",
+            "description": "Case Study shedding light on how Hybrid App Development Services helped a manufacturing business embrace digital transformation by building an E-commerce portal.",
+            "breadcrumb": {
+              "@id": "https://www.sumasoft.com/case-studies/suma-soft-designed-and-developed-e-commerce-portals-for-a-leading-manufacturing-industry-client/#breadcrumb"
+            },
+            "inLanguage": "en-US",
+            "potentialAction": [
+              {
+                "@type": "ReadAction",
+                "target": [
+                  "https://www.sumasoft.com/case-studies/suma-soft-designed-and-developed-e-commerce-portals-for-a-leading-manufacturing-industry-client/"
+                ]
+              }
+            ]
+          },
+          {
+            "@type": "ImageObject",
+            "inLanguage": "en-US",
+            "@id": "https://www.sumasoft.com/case-studies/suma-soft-designed-and-developed-e-commerce-portals-for-a-leading-manufacturing-industry-client/#primaryimage",
+            "url": "https://www.sumasoft.com/wp-content/uploads/2021/10/omni-channel-technology-online-retail-business-1_adobe_express-300x157-1.webp",
+            "contentUrl": "https://www.sumasoft.com/wp-content/uploads/2021/10/omni-channel-technology-online-retail-business-1_adobe_express-300x157-1.webp",
+            "width": 300,
+            "height": 157
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://www.sumasoft.com/case-studies/suma-soft-designed-and-developed-e-commerce-portals-for-a-leading-manufacturing-industry-client/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Portfolios",
+                "item": "https://www.sumasoft.com/portfolios/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Case Studies",
+                "item": "https://www.sumasoft.com/case-studies/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "Suma Soft Designed And Developed E Commerce Portals For A Leading Manufacturing Industry Client"
+              }
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://www.sumasoft.com/#website",
+            "url": "https://www.sumasoft.com/",
+            "name": "Suma Soft",
+            "description": "Reimagining Digital Prosperity",
+            "publisher": {
+              "@id": "https://www.sumasoft.com/#organization"
+            },
+            "potentialAction": [
+              {
+                "@type": "SearchAction",
+                "target": {
+                  "@type": "EntryPoint",
+                  "urlTemplate": "https://www.sumasoft.com/?s={search_term_string}"
+                },
+                "query-input": {
+                  "@type": "PropertyValueSpecification",
+                  "valueRequired": true,
+                  "valueName": "search_term_string"
+                }
+              }
+            ],
+            "inLanguage": "en-US"
+          },
+          {
+            "@type": "Organization",
+            "@id": "https://www.sumasoft.com/#organization",
+            "name": "Suma Soft",
+            "url": "https://www.sumasoft.com/",
+            "logo": {
+              "@type": "ImageObject",
+              "inLanguage": "en-US",
+              "@id": "https://www.sumasoft.com/#/schema/logo/image/",
+              "url": "https://www.sumasoft.com/wp-content/uploads/2021/02/suma-soft-logo-1.png",
+              "contentUrl": "https://www.sumasoft.com/wp-content/uploads/2021/02/suma-soft-logo-1.png",
+              "width": 842,
+              "height": 446,
+              "caption": "Suma Soft"
+            },
+            "image": {
+              "@id": "https://www.sumasoft.com/#/schema/logo/image/"
+            },
+            "sameAs": [
+              "https://www.facebook.com/SumaSoftPvtLtd/",
+              "https://x.com/SumaSoftPvtLtd",
+              "https://www.instagram.com/sumasoftpvtlimited/",
+              "https://www.linkedin.com/company/suma-soft-pvt-ltd/",
+              "https://www.youtube.com/c/SumaSoft1"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "metadata": {
+    "fetch_method": "requests",
+    "http_status": 200,
+    "scraped_at": "2026-12-02T07:16:06.886142",
+    "fallback_reason": null,
+    "response_length": 406633,
+    "extracted_text_length": 2504,
+    "content_selection_strategy": "page_elementor",
+    "heading_source": "dom",
+    "description_source": "meta_description"
+  }
+}

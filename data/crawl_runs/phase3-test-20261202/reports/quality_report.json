@@ -1,0 +1,17 @@
+{
+  "status": "pass",
+  "pages_directory": "/home/abhilash.venugopal/Desktop/GENERIC_CHAT-BOT_1/data/crawl_runs/phase3-test-20261202/canonical_resolved/pages",
+  "metrics": {
+    "files": 6,
+    "valid_pages": 6,
+    "sections": 144,
+    "characters": 26283,
+    "missing_descriptions": 0,
+    "request_url_canonicals": 0,
+    "related_content_relationships": 3
+  },
+  "error_count": 0,
+  "warning_count": 0,
+  "errors": [],
+  "warnings": []
+}

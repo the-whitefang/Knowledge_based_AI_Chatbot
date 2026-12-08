@@ -1,0 +1,259 @@
+{
+  "aliases": [],
+  "site": {
+    "name": "Suma Soft",
+    "homepage_url": "https://www.sumasoft.com/"
+  },
+  "navigation_path": [],
+  "navigation_paths": [],
+  "navigation_status": "not_derived",
+  "page": {
+    "url": "https://www.sumasoft.com/case-studies/suma-soft-helped-the-premium-supply-chain-solution-provider-to-effectively-migrate-from-g-suite-to-office-365",
+    "canonical_url": "https://www.sumasoft.com/case-studies/suma-soft-helped-the-premium-supply-chain-solution-provider-to-effectively-migrate-from-g-suite-to-office-365",
+    "canonical_url_source": "html",
+    "title": "Suma Soft Helped the Premium supply chain solution provider to Effectively Migrate from G-Suite to Office 365 - Suma Soft",
+    "description": "Premium Supply Chain SolutionSuma Soft Helped the Premium Supply Chain Solution Provider to Effectively Migrate from G-Suite to Office 365 Client’s Background The client is widely recognized as the premier supply chain solution provider for importers and exporters across North America. They offer a full suite of synergistic logistics solutions across major global pockets. Project ...",
+    "category": "Case Studies",
+    "subcategory": "Suma Soft Helped The Premium Supply Chain Solution Provider To Effectively Migrate From G Suite To Office 365",
+    "content": {
+      "sections": [
+        {
+          "heading": "Premium Supply Chain Solution",
+          "level": 1,
+          "content": "Suma Soft Helped the Premium Supply Chain Solution Provider to Effectively Migrate from G-Suite to Office 365",
+          "subsections": [
+            {
+              "heading": "Client’s Background",
+              "level": 4,
+              "content": "The client is widely recognized as the premier supply chain solution provider for importers and exporters across North America. They offer a full suite of synergistic logistics solutions across major global pockets.",
+              "subsections": []
+            },
+            {
+              "heading": "Project Requirements",
+              "level": 4,
+              "content": "Since the client work included sharing & uploading multiple, large size invoice prototypes on emails, the users often found that Gmail is unable to offer huge bandwidth for file sharing. They were restricted by the size limit of the G Suite, propelling the users to go for other ways of file sharing.\n\nDue to Gmail’s offering of very limited space to each mailbox user, the client wanted a scalable solution for 350 operated users that offered huge bandwidth to carry out day-to-day operations. They faced the below-listed challenges:\n\nSince Gmail does not automatically migrate to its equivalent Outlook system, it needs to be done manually.\n\nMigration of Custom-made user folders created within Gmail\n\nSince most of the users had customized their mailboxes into folders, data loss was one of the biggest concerns.\n\nAdoption of the completely new environment created discomfort in some users.",
+              "subsections": []
+            },
+            {
+              "heading": "Solution",
+              "level": 4,
+              "content": "Being the experienced cloud migration experts, we at Suma Soft has offered an efficient Office 365 migration solution that allows 50 GB mailbox space for each user with better bandwidth than IMAP mailboxes. We successfully migrated all the users, drives, groups, and sites present on G Suite to Office 365 without any data losses.\n\nSuccessful duplication of G Suite groups with all the members and their roles in the group intact in the Office 365 format.\n\nResolution of a subscription-level conflict between the first Office 365 subscription and other subscriptions where users were rolled in.\n\nCarefully taken care of passwords, 2-step authentications, domain verification, user addition, creation of migration batches, updating DNS, and successfully migrated files to Office 365.",
+              "subsections": []
+            },
+            {
+              "heading": "Workflow Process",
+              "level": 4,
+              "content": "",
+              "subsections": []
+            },
+            {
+              "heading": "Preparation of on-premises Inventory",
+              "level": 4,
+              "content": "Name of user mailboxes (shared resources) and their sizes & email addresses,\n\nStorage locations, Network, and configuration setting\n\nFeatures such as online meetings, instant messaging, integrated application systems, configured DNS records, etc.",
+              "subsections": []
+            },
+            {
+              "heading": "Inspection of Current Environment",
+              "level": 4,
+              "content": "Creation or synchronization of the accounts\n\nCheck User License requirement, and Network capacity and its suitability for the migration\n\nCheck authentication criteria for user accounts\n\nUpdation of Antivirus, Firewall, and Routers",
+              "subsections": []
+            },
+            {
+              "heading": "Preparation of Data to be Migrated",
+              "level": 4,
+              "content": "Active Directory is updated\n\nIn-active accounts are removed\n\nSetting up of offline or online archiving facilities\n\nCheck compliance requirements",
+              "subsections": []
+            },
+            {
+              "heading": "Set up of Office 365 Account",
+              "level": 4,
+              "content": "Get Office 365 subscription and licenses\n\nVerified domain names\n\nConfigured security permissions, applications utilization, directory synchronization for Office 365, and single sign-in feature\n\nPerformed test migration",
+              "subsections": []
+            }
+          ]
+        }
+      ]
+    },
+    "links": [],
+    "images": [
+      {
+        "url": "https://www.sumasoft.com/wp-content/uploads/2020/12/case-detail-img-01.jpg",
+        "alt": "case-detail-img-01.jpg",
+        "title": null
+      },
+      {
+        "url": "https://www.sumasoft.com/wp-content/uploads/2020/12/case-detail-img-02.jpg",
+        "alt": "case-detail-img-02.jpg",
+        "title": null
+      },
+      {
+        "url": "https://www.sumasoft.com/wp-content/uploads/2020/12/case-detail-img-03.jpg",
+        "alt": "case-detail-img-03.jpg",
+        "title": null
+      },
+      {
+        "url": "https://www.sumasoft.com/wp-content/uploads/2020/12/case-detail-img-04.jpg",
+        "alt": "case-detail-img-04.jpg",
+        "title": null
+      },
+      {
+        "url": "https://www.sumasoft.com/wp-content/uploads/2020/12/case-detail-img-05.jpg",
+        "alt": "case-detail-img-05.jpg",
+        "title": null
+      },
+      {
+        "url": "https://www.sumasoft.com/wp-content/uploads/2020/12/case-detail-img-06.jpg",
+        "alt": "case-detail-img-06.jpg",
+        "title": null
+      }
+    ],
+    "tables": [],
+    "relationships": {
+      "related_content": []
+    },
+    "structured_metadata": {
+      "json_ld": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "WebPage",
+              "@id": "https://www.sumasoft.com/case-studies/suma-soft-helped-the-premium-supply-chain-solution-provider-to-effectively-migrate-from-g-suite-to-office-365/",
+              "url": "https://www.sumasoft.com/case-studies/suma-soft-helped-the-premium-supply-chain-solution-provider-to-effectively-migrate-from-g-suite-to-office-365/",
+              "name": "Suma Soft Helped the Premium supply chain solution provider to Effectively Migrate from G-Suite to Office 365 - Suma Soft",
+              "isPartOf": {
+                "@id": "https://www.sumasoft.com/#website"
+              },
+              "primaryImageOfPage": {
+                "@id": "https://www.sumasoft.com/case-studies/suma-soft-helped-the-premium-supply-chain-solution-provider-to-effectively-migrate-from-g-suite-to-office-365/#primaryimage"
+              },
+              "image": {
+                "@id": "https://www.sumasoft.com/case-studies/suma-soft-helped-the-premium-supply-chain-solution-provider-to-effectively-migrate-from-g-suite-to-office-365/#primaryimage"
+              },
+              "thumbnailUrl": "https://www.sumasoft.com/wp-content/uploads/2020/12/case-detail-img-01.jpg",
+              "datePublished": "2021-04-05T07:23:23+00:00",
+              "dateModified": "2025-06-12T08:33:49+00:00",
+              "breadcrumb": {
+                "@id": "https://www.sumasoft.com/case-studies/suma-soft-helped-the-premium-supply-chain-solution-provider-to-effectively-migrate-from-g-suite-to-office-365/#breadcrumb"
+              },
+              "inLanguage": "en-US",
+              "potentialAction": [
+                {
+                  "@type": "ReadAction",
+                  "target": [
+                    "https://www.sumasoft.com/case-studies/suma-soft-helped-the-premium-supply-chain-solution-provider-to-effectively-migrate-from-g-suite-to-office-365/"
+                  ]
+                }
+              ]
+            },
+            {
+              "@type": "ImageObject",
+              "inLanguage": "en-US",
+              "@id": "https://www.sumasoft.com/case-studies/suma-soft-helped-the-premium-supply-chain-solution-provider-to-effectively-migrate-from-g-suite-to-office-365/#primaryimage",
+              "url": "https://www.sumasoft.com/wp-content/uploads/2020/12/case-detail-img-01.jpg",
+              "contentUrl": "https://www.sumasoft.com/wp-content/uploads/2020/12/case-detail-img-01.jpg",
+              "width": 794,
+              "height": 445
+            },
+            {
+              "@type": "BreadcrumbList",
+              "@id": "https://www.sumasoft.com/case-studies/suma-soft-helped-the-premium-supply-chain-solution-provider-to-effectively-migrate-from-g-suite-to-office-365/#breadcrumb",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Portfolios",
+                  "item": "https://www.sumasoft.com/portfolios/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "Case Studies",
+                  "item": "https://www.sumasoft.com/case-studies/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 3,
+                  "name": "Suma Soft Helped the Premium supply chain solution provider to Effectively Migrate from G-Suite to Office 365"
+                }
+              ]
+            },
+            {
+              "@type": "WebSite",
+              "@id": "https://www.sumasoft.com/#website",
+              "url": "https://www.sumasoft.com/",
+              "name": "Suma Soft",
+              "description": "Reimagining Digital Prosperity",
+              "publisher": {
+                "@id": "https://www.sumasoft.com/#organization"
+              },
+              "potentialAction": [
+                {
+                  "@type": "SearchAction",
+                  "target": {
+                    "@type": "EntryPoint",
+                    "urlTemplate": "https://www.sumasoft.com/?s={search_term_string}"
+                  },
+                  "query-input": {
+                    "@type": "PropertyValueSpecification",
+                    "valueRequired": true,
+                    "valueName": "search_term_string"
+                  }
+                }
+              ],
+              "inLanguage": "en-US"
+            },
+            {
+              "@type": "Organization",
+              "@id": "https://www.sumasoft.com/#organization",
+              "name": "Suma Soft",
+              "url": "https://www.sumasoft.com/",
+              "logo": {
+                "@type": "ImageObject",
+                "inLanguage": "en-US",
+                "@id": "https://www.sumasoft.com/#/schema/logo/image/",
+                "url": "https://www.sumasoft.com/wp-content/uploads/2021/02/suma-soft-logo-1.png",
+                "contentUrl": "https://www.sumasoft.com/wp-content/uploads/2021/02/suma-soft-logo-1.png",
+                "width": 842,
+                "height": 446,
+                "caption": "Suma Soft"
+              },
+              "image": {
+                "@id": "https://www.sumasoft.com/#/schema/logo/image/"
+              },
+              "sameAs": [
+                "https://www.facebook.com/SumaSoftPvtLtd/",
+                "https://x.com/SumaSoftPvtLtd",
+                "https://www.instagram.com/sumasoftpvtlimited/",
+                "https://www.linkedin.com/company/suma-soft-pvt-ltd/",
+                "https://www.youtube.com/c/SumaSoft1"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "extraction_metadata": {
+      "fetch_method": "requests",
+      "http_status": 200,
+      "scraped_at": "2026-12-02T07:28:56.716663",
+      "fallback_reason": null,
+      "response_length": 420671,
+      "extracted_text_length": 2837,
+      "content_selection_strategy": "page_elementor",
+      "heading_source": "dom",
+      "description_source": "open_graph"
+    }
+  },
+  "preferred_url": "https://www.sumasoft.com/case-studies/suma-soft-helped-the-premium-supply-chain-solution-provider-to-effectively-migrate-from-g-suite-to-office-365",
+  "schema_version": "2.0",
+  "page_id": "cac90aecf7efa50b",
+  "resolution_status": "unique",
+  "provenance": {
+    "source_files": [
+      "9049dc1b70bb6aeea209956f07e08ebb.json"
+    ],
+    "record_count": 1,
+    "minimum_content_similarity": 1.0
+  }
+}

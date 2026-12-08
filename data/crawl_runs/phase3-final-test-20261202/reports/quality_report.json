@@ -1,0 +1,29 @@
+{
+  "status": "pass",
+  "pages_directory": "/home/abhilash.venugopal/Desktop/GENERIC_CHAT-BOT_1/data/crawl_runs/phase3-final-test-20261202/canonical_resolved/pages",
+  "metrics": {
+    "files": 6,
+    "valid_pages": 6,
+    "sections": 144,
+    "characters": 26283,
+    "missing_descriptions": 0,
+    "request_url_canonicals": 0,
+    "related_content_relationships": 5,
+    "unresolved_related_content": 2
+  },
+  "error_count": 0,
+  "warning_count": 2,
+  "errors": [],
+  "warnings": [
+    {
+      "file": "0a895d04353574c2.json",
+      "code": "unresolved_relationship",
+      "message": "Software TestingCrafted and tested a customized home automation system to deliver maximum performance at cost-effective rates."
+    },
+    {
+      "file": "0a895d04353574c2.json",
+      "code": "unresolved_relationship",
+      "message": "Built a responsive customer care service structure for a leading Indian food delivery portal."
+    }
+  ]
+}

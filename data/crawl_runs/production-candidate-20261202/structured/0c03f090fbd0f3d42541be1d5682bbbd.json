@@ -1,0 +1,174 @@
+{
+  "url": "https://www.sumasoft.com/careers/sr-dot-net-developer",
+  "title": "Sr. Dot net Developer - Suma Soft",
+  "canonical_url": "https://www.sumasoft.com/careers/sr-dot-net-developer",
+  "canonical_url_source": "html",
+  "meta_description": "Sr. Dot net Developer Full Time Job Description Understanding the Business Application processes of pipeline business and its integrity, project systems and service management Proven ability to isolate/solve any number of problems from code bugs to database connectivity Self-learner on the latest technologies and framework and help business leveraging on it Experience with some source ...",
+  "category": "Careers",
+  "subcategory": "Sr Dot Net Developer",
+  "sections": [
+    {
+      "heading": "Sr. Dot net Developer",
+      "level": 1,
+      "content": "Full Time",
+      "subsections": [
+        {
+          "heading": "Job Description",
+          "level": 4,
+          "content": "Understanding the Business Application processes of pipeline business and its integrity, project systems and service management\n\nProven ability to isolate/solve any number of problems from code bugs to database connectivity\n\nSelf-learner on the latest technologies and framework and help business leveraging on it\n\nExperience with some source control tool (pretty much expected, kind of a red flag if a candidate doesn’t have this)\n\nExperience with C# / .NET is a plus\n\nExperience developing REST APIs\n\nExperience with Entity Framework\n\nExperience in .Net Core will be plus",
+          "subsections": []
+        },
+        {
+          "heading": "Education, Experience and Skillset",
+          "level": 4,
+          "content": "Bachelor’s degree\n\n3-5 yrs. of experience in experience as Software Developer\n\nGood communication skills",
+          "subsections": []
+        },
+        {
+          "heading": "Skills Required",
+          "level": 4,
+          "content": "MVC 5, Entity Framework, Linq\n\nWCF\n\nWeb API\n\nDesign patterns\n\nSQL\n\nWindows Services\n\nKnock out, Jquery, Ajax, CSS-LESS",
+          "subsections": []
+        },
+        {
+          "heading": "Good to have",
+          "level": 4,
+          "content": "Typescript\n\nAzure Cloud",
+          "subsections": []
+        },
+        {
+          "heading": "Want to Join Our Successful Team ?",
+          "level": 2,
+          "content": "We are always interested to meet potential team members to join our fast-growing, dynamic team of professionals.\n\nGet in Touch Now!",
+          "subsections": []
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "text": "Get in Touch Now!",
+      "url": "https://www.sumasoft.com"
+    }
+  ],
+  "images": [],
+  "tables": [],
+  "relationships": {
+    "related_content": []
+  },
+  "structured_metadata": {
+    "json_ld": [
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebPage",
+            "@id": "https://www.sumasoft.com/careers/sr-dot-net-developer/",
+            "url": "https://www.sumasoft.com/careers/sr-dot-net-developer/",
+            "name": "Sr. Dot net Developer - Suma Soft %",
+            "isPartOf": {
+              "@id": "https://www.sumasoft.com/#website"
+            },
+            "datePublished": "2021-01-08T11:28:22+00:00",
+            "dateModified": "2024-12-13T13:21:03+00:00",
+            "breadcrumb": {
+              "@id": "https://www.sumasoft.com/careers/sr-dot-net-developer/#breadcrumb"
+            },
+            "inLanguage": "en-US",
+            "potentialAction": [
+              {
+                "@type": "ReadAction",
+                "target": [
+                  "https://www.sumasoft.com/careers/sr-dot-net-developer/"
+                ]
+              }
+            ]
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://www.sumasoft.com/careers/sr-dot-net-developer/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Careers",
+                "item": "https://www.sumasoft.com/careers/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Careers",
+                "item": "https://www.sumasoft.com/careers/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "Sr. Dot net Developer"
+              }
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://www.sumasoft.com/#website",
+            "url": "https://www.sumasoft.com/",
+            "name": "Suma Soft",
+            "description": "Reimagining Digital Prosperity",
+            "publisher": {
+              "@id": "https://www.sumasoft.com/#organization"
+            },
+            "potentialAction": [
+              {
+                "@type": "SearchAction",
+                "target": {
+                  "@type": "EntryPoint",
+                  "urlTemplate": "https://www.sumasoft.com/?s={search_term_string}"
+                },
+                "query-input": {
+                  "@type": "PropertyValueSpecification",
+                  "valueRequired": true,
+                  "valueName": "search_term_string"
+                }
+              }
+            ],
+            "inLanguage": "en-US"
+          },
+          {
+            "@type": "Organization",
+            "@id": "https://www.sumasoft.com/#organization",
+            "name": "Suma Soft",
+            "url": "https://www.sumasoft.com/",
+            "logo": {
+              "@type": "ImageObject",
+              "inLanguage": "en-US",
+              "@id": "https://www.sumasoft.com/#/schema/logo/image/",
+              "url": "https://www.sumasoft.com/wp-content/uploads/2021/02/suma-soft-logo-1.png",
+              "contentUrl": "https://www.sumasoft.com/wp-content/uploads/2021/02/suma-soft-logo-1.png",
+              "width": 842,
+              "height": 446,
+              "caption": "Suma Soft"
+            },
+            "image": {
+              "@id": "https://www.sumasoft.com/#/schema/logo/image/"
+            },
+            "sameAs": [
+              "https://www.facebook.com/SumaSoftPvtLtd/",
+              "https://x.com/SumaSoftPvtLtd",
+              "https://www.instagram.com/sumasoftpvtlimited/",
+              "https://www.linkedin.com/company/suma-soft-pvt-ltd/",
+              "https://www.youtube.com/c/SumaSoft1"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "metadata": {
+    "fetch_method": "requests",
+    "http_status": 200,
+    "scraped_at": "2026-12-02T06:31:56.713281",
+    "fallback_reason": null,
+    "response_length": 397289,
+    "extracted_text_length": 958,
+    "content_selection_strategy": "page_elementor"
+  }
+}

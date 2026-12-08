@@ -1,0 +1,235 @@
+{
+  "aliases": [
+    "https://www.sumasoft.com/blogs/challenges-metric-for-testing-video-conference-application-2"
+  ],
+  "site": {
+    "name": "Suma Soft",
+    "homepage_url": "https://www.sumasoft.com/"
+  },
+  "navigation_path": [],
+  "navigation_paths": [],
+  "navigation_status": "not_derived",
+  "page": {
+    "url": "https://www.sumasoft.com/blogs/challenges-metric-for-testing-video-conference-application-2",
+    "canonical_url": "https://www.sumasoft.com/blogs/software-testing/video-conference-application-testing-challenges-metrics",
+    "canonical_url_source": "html",
+    "title": "Challenges & Metric for testing Video Conference application - Suma Soft",
+    "description": "Live Webinars, Virtual events, and conferences have become vital for communicating, collaborating, and selling products and services. Ensuring the rich media runs seamlessly for all users and participants. To deliver a delightful user experience. With our expertise in video conference testing services. We have put together a few key metrics you should monitor and challenges related ...",
+    "category": "Blogs",
+    "subcategory": "Challenges Metric For Testing Video Conference Application 2",
+    "content": {
+      "sections": [
+        {
+          "heading": "Challenges & Metric for testing Video Conference application",
+          "level": 1,
+          "content": "Live Webinars, Virtual events, and conferences have become vital for communicating, collaborating, and selling products and services. Ensuring the rich media runs seamlessly for all users and participants. To deliver a delightful user experience. With our expertise in video conference testing services. We have put together a few key metrics you should monitor and challenges related to testing streaming applications. Metrics — Buffering time , Lagging time, Data consumed, Lagging Ratio, Platform Capability, Subtitle Synchronization\n\nChallenges And Its Solution 1. Response Time In Different Networks And Varying Data Speed.\n\nThe ideal procedure will be to have a tool that gives access to test an application across different networks of varying data speed.\n\n2. Multiple Device & Browser Testing\n\nProviding flexible access to users and participants on smartphone, desktop, tablet, and even a 4K TV  screen is exciting. The testing may invite complications. The ideal scenario, in that case, is to use a cloud-based, cross-device, and cross-browser testing platform, OR Connect to physical devices in global locations where you can seamlessly test your application through connected medium.\n\n3. Traffic and Video Quality\n\nAny app comes with a limitation of traffic and it gets challenging to guess the right number of maximum user count that can access a specific video at any given point of time. The best way to address this challenge during the testing phase is to pre-define a maximum attendee limit and run the performance test for better video conferencing experience.",
+          "subsections": []
+        }
+      ]
+    },
+    "links": [],
+    "images": [],
+    "tables": [],
+    "relationships": {
+      "related_content": []
+    },
+    "structured_metadata": {
+      "json_ld": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "Article",
+              "@id": "https://www.sumasoft.com/blogs/software-testing/video-conference-application-testing-challenges-metrics/#article",
+              "isPartOf": {
+                "@id": "https://www.sumasoft.com/blogs/software-testing/video-conference-application-testing-challenges-metrics/"
+              },
+              "author": {
+                "name": "Abhishek Shinde",
+                "@id": "https://www.sumasoft.com/#/schema/person/11f4aeb8944c0bb779862a0d71996cb7"
+              },
+              "headline": "Challenges &#038; Metric for testing Video Conference application",
+              "datePublished": "2021-10-18T09:34:56+00:00",
+              "dateModified": "2025-09-02T09:19:52+00:00",
+              "mainEntityOfPage": {
+                "@id": "https://www.sumasoft.com/blogs/software-testing/video-conference-application-testing-challenges-metrics/"
+              },
+              "wordCount": 245,
+              "publisher": {
+                "@id": "https://www.sumasoft.com/#organization"
+              },
+              "image": {
+                "@id": "https://www.sumasoft.com/blogs/software-testing/video-conference-application-testing-challenges-metrics/#primaryimage"
+              },
+              "thumbnailUrl": "https://www.sumasoft.com/wp-content/uploads/2021/10/Challenges-Metric-for-testing-Video-Conference-application.webp",
+              "articleSection": [
+                "Software Testing"
+              ],
+              "inLanguage": "en-US"
+            },
+            {
+              "@type": "WebPage",
+              "@id": "https://www.sumasoft.com/blogs/software-testing/video-conference-application-testing-challenges-metrics/",
+              "url": "https://www.sumasoft.com/blogs/software-testing/video-conference-application-testing-challenges-metrics/",
+              "name": "Challenges & Metric for testing Video Conference application - Suma Soft",
+              "isPartOf": {
+                "@id": "https://www.sumasoft.com/#website"
+              },
+              "primaryImageOfPage": {
+                "@id": "https://www.sumasoft.com/blogs/software-testing/video-conference-application-testing-challenges-metrics/#primaryimage"
+              },
+              "image": {
+                "@id": "https://www.sumasoft.com/blogs/software-testing/video-conference-application-testing-challenges-metrics/#primaryimage"
+              },
+              "thumbnailUrl": "https://www.sumasoft.com/wp-content/uploads/2021/10/Challenges-Metric-for-testing-Video-Conference-application.webp",
+              "datePublished": "2021-10-18T09:34:56+00:00",
+              "dateModified": "2025-09-02T09:19:52+00:00",
+              "breadcrumb": {
+                "@id": "https://www.sumasoft.com/blogs/software-testing/video-conference-application-testing-challenges-metrics/#breadcrumb"
+              },
+              "inLanguage": "en-US",
+              "potentialAction": [
+                {
+                  "@type": "ReadAction",
+                  "target": [
+                    "https://www.sumasoft.com/blogs/software-testing/video-conference-application-testing-challenges-metrics/"
+                  ]
+                }
+              ]
+            },
+            {
+              "@type": "ImageObject",
+              "inLanguage": "en-US",
+              "@id": "https://www.sumasoft.com/blogs/software-testing/video-conference-application-testing-challenges-metrics/#primaryimage",
+              "url": "https://www.sumasoft.com/wp-content/uploads/2021/10/Challenges-Metric-for-testing-Video-Conference-application.webp",
+              "contentUrl": "https://www.sumasoft.com/wp-content/uploads/2021/10/Challenges-Metric-for-testing-Video-Conference-application.webp",
+              "width": 854,
+              "height": 724,
+              "caption": "Challenges-Metric-for-testing-Video-Conference-application"
+            },
+            {
+              "@type": "BreadcrumbList",
+              "@id": "https://www.sumasoft.com/blogs/software-testing/video-conference-application-testing-challenges-metrics/#breadcrumb",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Challenges &#038; Metric for testing Video Conference application",
+                  "item": "https://www.sumasoft.com/blogs/software-testing/video-conference-application-testing-challenges-metrics/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "Blogs",
+                  "item": "https://www.sumasoft.com/blogs/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 3,
+                  "name": "Software Testing",
+                  "item": "https://www.sumasoft.com/category/blogs/software-testing/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 4,
+                  "name": "Challenges &#038; Metric for testing Video Conference application"
+                }
+              ]
+            },
+            {
+              "@type": "WebSite",
+              "@id": "https://www.sumasoft.com/#website",
+              "url": "https://www.sumasoft.com/",
+              "name": "Suma Soft",
+              "description": "Reimagining Digital Prosperity",
+              "publisher": {
+                "@id": "https://www.sumasoft.com/#organization"
+              },
+              "potentialAction": [
+                {
+                  "@type": "SearchAction",
+                  "target": {
+                    "@type": "EntryPoint",
+                    "urlTemplate": "https://www.sumasoft.com/?s={search_term_string}"
+                  },
+                  "query-input": {
+                    "@type": "PropertyValueSpecification",
+                    "valueRequired": true,
+                    "valueName": "search_term_string"
+                  }
+                }
+              ],
+              "inLanguage": "en-US"
+            },
+            {
+              "@type": "Organization",
+              "@id": "https://www.sumasoft.com/#organization",
+              "name": "Suma Soft",
+              "url": "https://www.sumasoft.com/",
+              "logo": {
+                "@type": "ImageObject",
+                "inLanguage": "en-US",
+                "@id": "https://www.sumasoft.com/#/schema/logo/image/",
+                "url": "https://www.sumasoft.com/wp-content/uploads/2021/02/suma-soft-logo-1.png",
+                "contentUrl": "https://www.sumasoft.com/wp-content/uploads/2021/02/suma-soft-logo-1.png",
+                "width": 842,
+                "height": 446,
+                "caption": "Suma Soft"
+              },
+              "image": {
+                "@id": "https://www.sumasoft.com/#/schema/logo/image/"
+              },
+              "sameAs": [
+                "https://www.facebook.com/SumaSoftPvtLtd/",
+                "https://x.com/SumaSoftPvtLtd",
+                "https://www.instagram.com/sumasoftpvtlimited/",
+                "https://www.linkedin.com/company/suma-soft-pvt-ltd/",
+                "https://www.youtube.com/c/SumaSoft1"
+              ]
+            },
+            {
+              "@type": "Person",
+              "@id": "https://www.sumasoft.com/#/schema/person/11f4aeb8944c0bb779862a0d71996cb7",
+              "name": "Abhishek Shinde",
+              "image": {
+                "@type": "ImageObject",
+                "inLanguage": "en-US",
+                "@id": "https://secure.gravatar.com/avatar/e519cf01d090e96bb1c98f0a5de912f2545391c110e9aeecfa00ce1f3feed355?s=96&d=mm&r=g",
+                "url": "https://secure.gravatar.com/avatar/e519cf01d090e96bb1c98f0a5de912f2545391c110e9aeecfa00ce1f3feed355?s=96&d=mm&r=g",
+                "contentUrl": "https://secure.gravatar.com/avatar/e519cf01d090e96bb1c98f0a5de912f2545391c110e9aeecfa00ce1f3feed355?s=96&d=mm&r=g",
+                "caption": "Abhishek Shinde"
+              },
+              "sameAs": [
+                "https://staging.sumasoft.com"
+              ],
+              "url": "https://www.sumasoft.com/author/controller/"
+            }
+          ]
+        }
+      ]
+    },
+    "extraction_metadata": {
+      "fetch_method": "requests",
+      "http_status": 200,
+      "scraped_at": "2026-12-02T07:20:00.321074",
+      "fallback_reason": null,
+      "response_length": 384891,
+      "extracted_text_length": 1578,
+      "content_selection_strategy": "page_elementor",
+      "heading_source": "dom",
+      "description_source": "open_graph"
+    }
+  },
+  "preferred_url": "https://www.sumasoft.com/blogs/software-testing/video-conference-application-testing-challenges-metrics",
+  "schema_version": "2.0",
+  "page_id": "4018cf26a12f2792",
+  "resolution_status": "merged_equivalent",
+  "provenance": {
+    "source_files": [
+      "712fd26792ae455559e067c00c103ea8.json",
+      "aa007fb82fd0eff57bc790d0e9f7949a.json"
+    ],
+    "record_count": 2,
+    "minimum_content_similarity": 1.0
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.0",
+  "expectation_version": "sumasoft-qa-v2-20261203",
+  "source_workbook": "Sumasoft_Knowledge_based_AI_Chatbot_Testing_Results.xlsx",
+  "source_sheets": ["QA Result", "Retesting QA Result "],
+  "purpose": "Retain the 16 reviewed v2.1 overrides and correct eight additional references where semantic retrieval returned a more direct authoritative source.",
+  "overrides": {
+    "COM-002": {"expected_urls": ["https://www.sumasoft.com/about-us"], "classification": "qa_reference_correction"},
+    "COM-006": {"expected_urls": ["https://www.sumasoft.com/about-us"], "classification": "qa_reference_correction"},
+    "IND-004": {"expected_urls": ["https://www.sumasoft.com/industries"], "classification": "qa_reference_correction"},
+    "IND-005": {"expected_urls": ["https://www.sumasoft.com/industries", "https://www.sumasoft.com/business-services/finance-and-accounting-management-services"], "classification": "qa_reference_correction"},
+    "IND-007": {"expected_urls": ["https://www.sumasoft.com/industries", "https://www.sumasoft.com/business-services/e-commerce", "https://www.sumasoft.com/business-services/e-commerce-services-for-retail"], "classification": "qa_reference_correction"},
+    "IND-008": {"expected_urls": ["https://www.sumasoft.com/industries", "https://www.sumasoft.com/business-services/healthcare-and-hospital-administration"], "classification": "qa_reference_correction"},
+    "IND-014": {"expected_urls": ["https://www.sumasoft.com/case-studies/suma-soft-developed-a-backend-system-for-real-time-transportation-schedule-and-live-traffic-maps-for-a-well-known-usa-based-software-solution-provider", "https://www.sumasoft.com/case-studies/mobility-app"], "classification": "qa_reference_correction"},
+    "SERV-001": {"expected_urls": ["https://www.sumasoft.com/"], "classification": "service_taxonomy_relationship"},
+    "SERV-002": {"expected_urls": ["https://www.sumasoft.com/business-services"], "classification": "qa_reference_correction"},
+    "SERV-003": {"expected_urls": ["https://www.sumasoft.com/"], "classification": "service_taxonomy_relationship"},
+    "SERV-012": {"expected_urls": ["https://www.sumasoft.com/sitemap"], "classification": "qa_reference_correction"},
+    "SERV-023": {"expected_urls": ["https://www.sumasoft.com/"], "classification": "service_taxonomy_relationship"},
+    "SERV-029": {"expected_urls": ["https://www.sumasoft.com/business-services/nlp-services"], "classification": "qa_reference_correction"},
+    "SERV-036": {"expected_urls": ["https://www.sumasoft.com/"], "classification": "service_taxonomy_relationship"},
+    "SERV-037": {"expected_urls": ["https://www.sumasoft.com/digital/custom-crm-development-services", "https://www.sumasoft.com/digital/salesforce-professional-services"], "classification": "qa_reference_correction"},
+    "SERV-038": {"expected_urls": ["https://www.sumasoft.com/digital/e-learning-app-development-company"], "classification": "qa_reference_correction"},
+    "PROOF-001": {"expected_urls": ["https://www.sumasoft.com/case-studies"], "classification": "supplemental_relationship_index"},
+    "PROOF-002": {"expected_urls": ["https://www.sumasoft.com/case-studies/suma-soft-enhances-customer-experience-for-a-leading-retail-brand"], "classification": "qa_reference_correction"},
+    "PROOF-004": {"expected_urls": ["https://www.sumasoft.com/case-studies/suma-soft-offered-mobile-application-development-services-to-auto-finance-division-of-indias-leading-business-conglomerate"], "classification": "qa_reference_correction"},
+    "PROOF-005": {"expected_urls": ["https://www.sumasoft.com/case-studies/suma-soft-optimizes-customer-support-for-a-global-telecom-provider"], "classification": "qa_reference_correction"},
+    "PROOF-006": {"expected_urls": ["https://www.sumasoft.com/case-studies/suma-soft-designed-and-developed-e-commerce-portals-for-a-leading-manufacturing-industry-client", "https://www.sumasoft.com/case-studies/suma-soft-optimizes-it-asset-management-for-a-global-manufacturing-leader"], "classification": "qa_reference_correction"},
+    "SEM-004": {"expected_urls": ["https://www.sumasoft.com/business-services/finance-and-accounting-management-services", "https://www.sumasoft.com/business-services/mortgage-processing-services"], "classification": "qa_reference_correction"},
+    "CIT-003": {"expected_urls": ["https://www.sumasoft.com/"], "classification": "service_taxonomy_relationship"},
+    "CIT-004": {"expected_urls": ["https://www.sumasoft.com/sitemap", "https://www.sumasoft.com/application-services/functional-testing-services"], "classification": "qa_reference_correction"}
+  }
+}

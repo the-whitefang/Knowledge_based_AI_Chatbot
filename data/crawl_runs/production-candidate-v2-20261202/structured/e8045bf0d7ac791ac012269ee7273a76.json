@@ -1,0 +1,187 @@
+{
+  "url": "https://www.sumasoft.com/blogs/business-resilience-in-tough-times",
+  "title": "Business Resilience In Tough Times - Suma Soft",
+  "canonical_url": "https://www.sumasoft.com/blogs/business-resilience-in-tough-times",
+  "canonical_url_source": "html",
+  "meta_description": "Global stay-at-home is a drastic measure and only solution to save life during a pandemic. One of the Government’s first directives was to encourage IT sector to work from home, employing over 4.1 million in India alone. But were we prepared for this move? Very few of us can agree. After weeks of lockdown about ...",
+  "category": "Blogs",
+  "subcategory": "Business Resilience In Tough Times",
+  "sections": [
+    {
+      "heading": "Business Resilience In Tough Times",
+      "level": 1,
+      "content": "Global stay-at-home is a drastic measure and only solution to save life during a pandemic.  One of the Government’s first directives was to encourage IT sector to work from home, employing over 4.1 million in India alone. But were we prepared for this move? Very few of us can agree. After weeks of lockdown about 80% of IT businesses moved to work from home. As this requires infrastructure support, processes and importantly employee mindset. As many may argue that their work depends on networks, servers, applications etc. To meet these challenges and to keep up with commitments made to our clients we would like to share a few proactive steps we took. And yes, this could not have been possible without our client’s active corporation and support.\n\nEmployee Safety – Nothing precedes over the safety and well being of our employees. We made immediate return travel of employees who were on international visits, including those in Italy, USA and other Europe regions well before the situation got out of hand. Self quarantine was made mandatory on their return, and also to those who showed minor cough/cold symptoms.\n\nHigh Availability – Preparedness to detect, react and recover from a disruption is our resilience strategy. We configured new servers, leveraged cloud and moved in-premise infrastructure to cloud to support client operations. This minimized our downtime and allowed our clients to have uninterrupted access to applications and software systems. We mapped and took immediate decisions to enhance our cloud IT environments. This effort led to infrastructure availability of 100% to enable continued business operations in less than 1 week.\n\nContinuous Operations – Organising computers and internet connections on short notice was set as a high priority. Our helpdesk team arranged and managed infrastructure support by providing VPN access and even as far as setting up work desktops at our employee’s home, including security and antivirus tools to ensure smooth operations with data security. All Business and Technical teams adopted google hangout and zoom meetings to communicate with clients and internal team members. There is more to business resilience than meets the eye. The advanced and hybrid adoption of cloud in the IT industry puts infrastructure Facilities, Application and Data Governance at the forefront of service offerings. Organisation structure, processes and strategy should fall in-line to address them. IT and software more than ever has become a substantial part of business functioning even for the smallest of the enterprises impacting our day-to-day lives. These tough times calls for tougher measures. Identifying business priorities, administering ability and quality of service to make necessary decisions is a prerequisite. IT industry holds a prominent position in being  cutting-edge, sustainable, and one of the most progressive sectors. It’s time once again to strive in such challenging times and enhance our own capabilities.",
+      "subsections": []
+    }
+  ],
+  "links": [
+    {
+      "text": "4.1 million",
+      "url": "https://www.ibef.org/industry/information-technology-india.aspx"
+    }
+  ],
+  "images": [],
+  "tables": [],
+  "relationships": {
+    "related_content": []
+  },
+  "structured_metadata": {
+    "json_ld": [
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Article",
+            "@id": "https://www.sumasoft.com/blogs/business-resilience-in-tough-times/#article",
+            "isPartOf": {
+              "@id": "https://www.sumasoft.com/blogs/business-resilience-in-tough-times/"
+            },
+            "author": {
+              "name": "Abhishek Shinde",
+              "@id": "https://www.sumasoft.com/#/schema/person/11f4aeb8944c0bb779862a0d71996cb7"
+            },
+            "headline": "Business Resilience In Tough Times",
+            "datePublished": "2021-10-20T06:14:59+00:00",
+            "dateModified": "2023-08-10T10:28:24+00:00",
+            "mainEntityOfPage": {
+              "@id": "https://www.sumasoft.com/blogs/business-resilience-in-tough-times/"
+            },
+            "wordCount": 476,
+            "publisher": {
+              "@id": "https://www.sumasoft.com/#organization"
+            },
+            "articleSection": [
+              "Blogs"
+            ],
+            "inLanguage": "en-US"
+          },
+          {
+            "@type": "WebPage",
+            "@id": "https://www.sumasoft.com/blogs/business-resilience-in-tough-times/",
+            "url": "https://www.sumasoft.com/blogs/business-resilience-in-tough-times/",
+            "name": "Business Resilience In Tough Times - Suma Soft",
+            "isPartOf": {
+              "@id": "https://www.sumasoft.com/#website"
+            },
+            "datePublished": "2021-10-20T06:14:59+00:00",
+            "dateModified": "2023-08-10T10:28:24+00:00",
+            "breadcrumb": {
+              "@id": "https://www.sumasoft.com/blogs/business-resilience-in-tough-times/#breadcrumb"
+            },
+            "inLanguage": "en-US",
+            "potentialAction": [
+              {
+                "@type": "ReadAction",
+                "target": [
+                  "https://www.sumasoft.com/blogs/business-resilience-in-tough-times/"
+                ]
+              }
+            ]
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://www.sumasoft.com/blogs/business-resilience-in-tough-times/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Business Resilience In Tough Times",
+                "item": "https://www.sumasoft.com/blogs/business-resilience-in-tough-times/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Blogs",
+                "item": "https://www.sumasoft.com/blogs/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "Business Resilience In Tough Times"
+              }
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://www.sumasoft.com/#website",
+            "url": "https://www.sumasoft.com/",
+            "name": "Suma Soft",
+            "description": "Reimagining Digital Prosperity",
+            "publisher": {
+              "@id": "https://www.sumasoft.com/#organization"
+            },
+            "potentialAction": [
+              {
+                "@type": "SearchAction",
+                "target": {
+                  "@type": "EntryPoint",
+                  "urlTemplate": "https://www.sumasoft.com/?s={search_term_string}"
+                },
+                "query-input": {
+                  "@type": "PropertyValueSpecification",
+                  "valueRequired": true,
+                  "valueName": "search_term_string"
+                }
+              }
+            ],
+            "inLanguage": "en-US"
+          },
+          {
+            "@type": "Organization",
+            "@id": "https://www.sumasoft.com/#organization",
+            "name": "Suma Soft",
+            "url": "https://www.sumasoft.com/",
+            "logo": {
+              "@type": "ImageObject",
+              "inLanguage": "en-US",
+              "@id": "https://www.sumasoft.com/#/schema/logo/image/",
+              "url": "https://www.sumasoft.com/wp-content/uploads/2021/02/suma-soft-logo-1.png",
+              "contentUrl": "https://www.sumasoft.com/wp-content/uploads/2021/02/suma-soft-logo-1.png",
+              "width": 842,
+              "height": 446,
+              "caption": "Suma Soft"
+            },
+            "image": {
+              "@id": "https://www.sumasoft.com/#/schema/logo/image/"
+            },
+            "sameAs": [
+              "https://www.facebook.com/SumaSoftPvtLtd/",
+              "https://x.com/SumaSoftPvtLtd",
+              "https://www.instagram.com/sumasoftpvtlimited/",
+              "https://www.linkedin.com/company/suma-soft-pvt-ltd/",
+              "https://www.youtube.com/c/SumaSoft1"
+            ]
+          },
+          {
+            "@type": "Person",
+            "@id": "https://www.sumasoft.com/#/schema/person/11f4aeb8944c0bb779862a0d71996cb7",
+            "name": "Abhishek Shinde",
+            "image": {
+              "@type": "ImageObject",
+              "inLanguage": "en-US",
+              "@id": "https://secure.gravatar.com/avatar/e519cf01d090e96bb1c98f0a5de912f2545391c110e9aeecfa00ce1f3feed355?s=96&d=mm&r=g",
+              "url": "https://secure.gravatar.com/avatar/e519cf01d090e96bb1c98f0a5de912f2545391c110e9aeecfa00ce1f3feed355?s=96&d=mm&r=g",
+              "contentUrl": "https://secure.gravatar.com/avatar/e519cf01d090e96bb1c98f0a5de912f2545391c110e9aeecfa00ce1f3feed355?s=96&d=mm&r=g",
+              "caption": "Abhishek Shinde"
+            },
+            "sameAs": [
+              "https://staging.sumasoft.com"
+            ],
+            "url": "https://www.sumasoft.com/author/controller/"
+          }
+        ]
+      }
+    ]
+  },
+  "metadata": {
+    "fetch_method": "requests",
+    "http_status": 200,
+    "scraped_at": "2026-12-02T07:19:53.830352",
+    "fallback_reason": null,
+    "response_length": 382667,
+    "extracted_text_length": 2989,
+    "content_selection_strategy": "page_elementor",
+    "heading_source": "dom",
+    "description_source": "open_graph"
+  }
+}

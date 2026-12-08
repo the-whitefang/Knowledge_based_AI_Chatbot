@@ -1,0 +1,665 @@
+{
+  "status": "fail",
+  "pages_directory": "/home/abhilash.venugopal/Desktop/GENERIC_CHAT-BOT_1/data/crawl_runs/production-candidate-20261202/canonical_resolved/pages",
+  "metrics": {
+    "files": 484,
+    "valid_pages": 463,
+    "sections": 10150,
+    "characters": 2973461,
+    "missing_descriptions": 16,
+    "request_url_canonicals": 0,
+    "related_content_relationships": 290,
+    "unresolved_related_content": 92
+  },
+  "error_count": 21,
+  "warning_count": 108,
+  "errors": [
+    {
+      "file": "04abefa711e16048.json",
+      "code": "thin_content",
+      "message": "only 4 text characters and no images"
+    },
+    {
+      "file": "0aa8b87d9e09004d.json",
+      "code": "thin_content",
+      "message": "only 4 text characters and no images"
+    },
+    {
+      "file": "0d68f56912ba9957.json",
+      "code": "thin_content",
+      "message": "only 4 text characters and no images"
+    },
+    {
+      "file": "0d7477cde5e29e69.json",
+      "code": "thin_content",
+      "message": "only 4 text characters and no images"
+    },
+    {
+      "file": "20cf69b4d1638cb7.json",
+      "code": "thin_content",
+      "message": "only 4 text characters and no images"
+    },
+    {
+      "file": "230ed314423d6c36.json",
+      "code": "thin_content",
+      "message": "only 4 text characters and no images"
+    },
+    {
+      "file": "3a15e834f949e5fa.json",
+      "code": "thin_content",
+      "message": "only 23 text characters and no images"
+    },
+    {
+      "file": "4164401f7209638d.json",
+      "code": "thin_content",
+      "message": "only 4 text characters and no images"
+    },
+    {
+      "file": "468350613aebf30c.json",
+      "code": "thin_content",
+      "message": "only 78 text characters and no images"
+    },
+    {
+      "file": "578af8d9a89d1c18.json",
+      "code": "thin_content",
+      "message": "only 4 text characters and no images"
+    },
+    {
+      "file": "82ef71f1c1875e0a.json",
+      "code": "root_only",
+      "message": "page is flattened into one Root section"
+    },
+    {
+      "file": "99ce35187f69df81.json",
+      "code": "thin_content",
+      "message": "only 4 text characters and no images"
+    },
+    {
+      "file": "9a4a5ce0524b6483.json",
+      "code": "thin_content",
+      "message": "only 4 text characters and no images"
+    },
+    {
+      "file": "9cdbb2974295dbba.json",
+      "code": "thin_content",
+      "message": "only 4 text characters and no images"
+    },
+    {
+      "file": "9fcbc9b7aeb67f13.json",
+      "code": "thin_content",
+      "message": "only 10 text characters and no images"
+    },
+    {
+      "file": "aa82df27ed4a3bf5.json",
+      "code": "thin_content",
+      "message": "only 75 text characters and no images"
+    },
+    {
+      "file": "af4e8fddeed75151.json",
+      "code": "root_only",
+      "message": "page is flattened into one Root section"
+    },
+    {
+      "file": "b4fb55b07fb3d7a1.json",
+      "code": "thin_content",
+      "message": "only 4 text characters and no images"
+    },
+    {
+      "file": "e7911e07b1051211.json",
+      "code": "thin_content",
+      "message": "only 7 text characters and no images"
+    },
+    {
+      "file": "eae21839fbe0d2b5.json",
+      "code": "thin_content",
+      "message": "only 65 text characters and no images"
+    },
+    {
+      "file": "ef8ae40bfa980bf9.json",
+      "code": "thin_content",
+      "message": "only 4 text characters and no images"
+    }
+  ],
+  "warnings": [
+    {
+      "file": "0018ffb8ed04392b.json",
+      "code": "unresolved_relationship",
+      "message": "Software Testing"
+    },
+    {
+      "file": "0018ffb8ed04392b.json",
+      "code": "unresolved_relationship",
+      "message": "Built a responsive customer care service structure for a leading Indian food delivery portal."
+    },
+    {
+      "file": "04abefa711e16048.json",
+      "code": "missing_description",
+      "message": "description is empty"
+    },
+    {
+      "file": "08f8c614dba0d2dd.json",
+      "code": "unresolved_relationship",
+      "message": "Software Testing"
+    },
+    {
+      "file": "08f8c614dba0d2dd.json",
+      "code": "unresolved_relationship",
+      "message": "Built a responsive customer care service structure for a leading Indian food delivery portal."
+    },
+    {
+      "file": "096459f1421e5f00.json",
+      "code": "unresolved_relationship",
+      "message": "Software Testing"
+    },
+    {
+      "file": "096459f1421e5f00.json",
+      "code": "unresolved_relationship",
+      "message": "Built a responsive customer care service structure for a leading Indian food delivery portal."
+    },
+    {
+      "file": "0a895d04353574c2.json",
+      "code": "unresolved_relationship",
+      "message": "Software Testing"
+    },
+    {
+      "file": "0a895d04353574c2.json",
+      "code": "unresolved_relationship",
+      "message": "Built a responsive customer care service structure for a leading Indian food delivery portal."
+    },
+    {
+      "file": "0aa8b87d9e09004d.json",
+      "code": "missing_description",
+      "message": "description is empty"
+    },
+    {
+      "file": "0d68f56912ba9957.json",
+      "code": "missing_description",
+      "message": "description is empty"
+    },
+    {
+      "file": "0d7477cde5e29e69.json",
+      "code": "missing_description",
+      "message": "description is empty"
+    },
+    {
+      "file": "1814efc26b524df5.json",
+      "code": "unresolved_relationship",
+      "message": "Software Testing"
+    },
+    {
+      "file": "1814efc26b524df5.json",
+      "code": "unresolved_relationship",
+      "message": "Built a responsive customer care service structure for a leading Indian food delivery portal."
+    },
+    {
+      "file": "1c208044dab44484.json",
+      "code": "unresolved_relationship",
+      "message": "Software Testing"
+    },
+    {
+      "file": "1c208044dab44484.json",
+      "code": "unresolved_relationship",
+      "message": "Built a responsive customer care service structure for a leading Indian food delivery portal."
+    },
+    {
+      "file": "20cf69b4d1638cb7.json",
+      "code": "missing_description",
+      "message": "description is empty"
+    },
+    {
+      "file": "2270dc9a44c4a3a1.json",
+      "code": "unresolved_relationship",
+      "message": "Software Testing"
+    },
+    {
+      "file": "2270dc9a44c4a3a1.json",
+      "code": "unresolved_relationship",
+      "message": "Built a responsive customer care service structure for a leading Indian food delivery portal."
+    },
+    {
+      "file": "22f2304bbe5e5ca4.json",
+      "code": "unresolved_relationship",
+      "message": "Software Testing"
+    },
+    {
+      "file": "22f2304bbe5e5ca4.json",
+      "code": "unresolved_relationship",
+      "message": "Built a responsive customer care service structure for a leading Indian food delivery portal."
+    },
+    {
+      "file": "230ed314423d6c36.json",
+      "code": "missing_description",
+      "message": "description is empty"
+    },
+    {
+      "file": "26549fe0caadc424.json",
+      "code": "unresolved_relationship",
+      "message": "Software Testing"
+    },
+    {
+      "file": "26549fe0caadc424.json",
+      "code": "unresolved_relationship",
+      "message": "Built a responsive customer care service structure for a leading Indian food delivery portal."
+    },
+    {
+      "file": "26de92771ef36416.json",
+      "code": "unresolved_relationship",
+      "message": "Software Testing"
+    },
+    {
+      "file": "26de92771ef36416.json",
+      "code": "unresolved_relationship",
+      "message": "Built a responsive customer care service structure for a leading Indian food delivery portal."
+    },
+    {
+      "file": "34552b9cbc643acf.json",
+      "code": "unresolved_relationship",
+      "message": "Software Testing"
+    },
+    {
+      "file": "34552b9cbc643acf.json",
+      "code": "unresolved_relationship",
+      "message": "Built a responsive customer care service structure for a leading Indian food delivery portal."
+    },
+    {
+      "file": "40bf1b23fecd5c94.json",
+      "code": "unresolved_relationship",
+      "message": "Software Testing"
+    },
+    {
+      "file": "40bf1b23fecd5c94.json",
+      "code": "unresolved_relationship",
+      "message": "Built a responsive customer care service structure for a leading Indian food delivery portal."
+    },
+    {
+      "file": "4164401f7209638d.json",
+      "code": "missing_description",
+      "message": "description is empty"
+    },
+    {
+      "file": "41f964bacd4c7224.json",
+      "code": "unresolved_relationship",
+      "message": "Software Testing"
+    },
+    {
+      "file": "41f964bacd4c7224.json",
+      "code": "unresolved_relationship",
+      "message": "Built a responsive customer care service structure for a leading Indian food delivery portal."
+    },
+    {
+      "file": "4278fb5e78314905.json",
+      "code": "unresolved_relationship",
+      "message": "Software Testing"
+    },
+    {
+      "file": "4278fb5e78314905.json",
+      "code": "unresolved_relationship",
+      "message": "Built a responsive customer care service structure for a leading Indian food delivery portal."
+    },
+    {
+      "file": "45725911ba99f61f.json",
+      "code": "unresolved_relationship",
+      "message": "Software Testing"
+    },
+    {
+      "file": "45725911ba99f61f.json",
+      "code": "unresolved_relationship",
+      "message": "Built a responsive customer care service structure for a leading Indian food delivery portal."
+    },
+    {
+      "file": "4af874443f7a2451.json",
+      "code": "unresolved_relationship",
+      "message": "Software Testing"
+    },
+    {
+      "file": "4af874443f7a2451.json",
+      "code": "unresolved_relationship",
+      "message": "Built a responsive customer care service structure for a leading Indian food delivery portal."
+    },
+    {
+      "file": "4e86b206d0b90e31.json",
+      "code": "unresolved_relationship",
+      "message": "Suma Soft Elevates HR Efficiency for a Multinational Manufacturing Company"
+    },
+    {
+      "file": "4e86b206d0b90e31.json",
+      "code": "unresolved_relationship",
+      "message": "Suma Soft Streamlines HR Operations for a Global Technology Firm"
+    },
+    {
+      "file": "578af8d9a89d1c18.json",
+      "code": "missing_description",
+      "message": "description is empty"
+    },
+    {
+      "file": "592dc082d20f33d6.json",
+      "code": "unresolved_relationship",
+      "message": "Suma Soft Elevates HR Efficiency for a Multinational Manufacturing Company"
+    },
+    {
+      "file": "592dc082d20f33d6.json",
+      "code": "unresolved_relationship",
+      "message": "Suma Soft Streamlines HR Operations for a Global Technology Firm"
+    },
+    {
+      "file": "5d5177986941392f.json",
+      "code": "unresolved_relationship",
+      "message": "Software Testing"
+    },
+    {
+      "file": "5d5177986941392f.json",
+      "code": "unresolved_relationship",
+      "message": "Built a responsive customer care service structure for a leading Indian food delivery portal."
+    },
+    {
+      "file": "64d63ffb65a16796.json",
+      "code": "unresolved_relationship",
+      "message": "Software Testing"
+    },
+    {
+      "file": "64d63ffb65a16796.json",
+      "code": "unresolved_relationship",
+      "message": "Built a responsive customer care service structure for a leading Indian food delivery portal."
+    },
+    {
+      "file": "695b59b11958eba3.json",
+      "code": "unresolved_relationship",
+      "message": "Software Testing"
+    },
+    {
+      "file": "695b59b11958eba3.json",
+      "code": "unresolved_relationship",
+      "message": "Built a responsive customer care service structure for a leading Indian food delivery portal."
+    },
+    {
+      "file": "6a15fff160ab4543.json",
+      "code": "unresolved_relationship",
+      "message": "Software Testing"
+    },
+    {
+      "file": "6a15fff160ab4543.json",
+      "code": "unresolved_relationship",
+      "message": "Built a responsive customer care service structure for a leading Indian food delivery portal."
+    },
+    {
+      "file": "6ef275ac90cc205e.json",
+      "code": "unresolved_relationship",
+      "message": "Software Testing"
+    },
+    {
+      "file": "6ef275ac90cc205e.json",
+      "code": "unresolved_relationship",
+      "message": "Built a responsive customer care service structure for a leading Indian food delivery portal."
+    },
+    {
+      "file": "6f2f621d2a915587.json",
+      "code": "unresolved_relationship",
+      "message": "Software Testing"
+    },
+    {
+      "file": "6f2f621d2a915587.json",
+      "code": "unresolved_relationship",
+      "message": "Built a responsive customer care service structure for a leading Indian food delivery portal."
+    },
+    {
+      "file": "77099d8633627169.json",
+      "code": "missing_description",
+      "message": "description is empty"
+    },
+    {
+      "file": "7b87c104045b6d5c.json",
+      "code": "unresolved_relationship",
+      "message": "Software Testing"
+    },
+    {
+      "file": "7b87c104045b6d5c.json",
+      "code": "unresolved_relationship",
+      "message": "Built a responsive customer care service structure for a leading Indian food delivery portal."
+    },
+    {
+      "file": "7edbacf68b482a85.json",
+      "code": "unresolved_relationship",
+      "message": "Software Testing"
+    },
+    {
+      "file": "7edbacf68b482a85.json",
+      "code": "unresolved_relationship",
+      "message": "Built a responsive customer care service structure for a leading Indian food delivery portal."
+    },
+    {
+      "file": "7f4a1ce3db0bc155.json",
+      "code": "unresolved_relationship",
+      "message": "Software Testing"
+    },
+    {
+      "file": "7f4a1ce3db0bc155.json",
+      "code": "unresolved_relationship",
+      "message": "Built a responsive customer care service structure for a leading Indian food delivery portal."
+    },
+    {
+      "file": "7fb7bc1c0421eb83.json",
+      "code": "unresolved_relationship",
+      "message": "Software Testing"
+    },
+    {
+      "file": "7fb7bc1c0421eb83.json",
+      "code": "unresolved_relationship",
+      "message": "Built a responsive customer care service structure for a leading Indian food delivery portal."
+    },
+    {
+      "file": "82ef71f1c1875e0a.json",
+      "code": "missing_description",
+      "message": "description is empty"
+    },
+    {
+      "file": "84341dad9a689944.json",
+      "code": "unresolved_relationship",
+      "message": "Software Testing"
+    },
+    {
+      "file": "84341dad9a689944.json",
+      "code": "unresolved_relationship",
+      "message": "Built a responsive customer care service structure for a leading Indian food delivery portal."
+    },
+    {
+      "file": "89d106df6e031da0.json",
+      "code": "unresolved_relationship",
+      "message": "Software Testing"
+    },
+    {
+      "file": "89d106df6e031da0.json",
+      "code": "unresolved_relationship",
+      "message": "Built a responsive customer care service structure for a leading Indian food delivery portal."
+    },
+    {
+      "file": "91b981fc5a998839.json",
+      "code": "unresolved_relationship",
+      "message": "Software Testing"
+    },
+    {
+      "file": "91b981fc5a998839.json",
+      "code": "unresolved_relationship",
+      "message": "Built a responsive customer care service structure for a leading Indian food delivery portal."
+    },
+    {
+      "file": "99ce35187f69df81.json",
+      "code": "missing_description",
+      "message": "description is empty"
+    },
+    {
+      "file": "99edd5f8e01a4c1b.json",
+      "code": "unresolved_relationship",
+      "message": "Software Testing"
+    },
+    {
+      "file": "99edd5f8e01a4c1b.json",
+      "code": "unresolved_relationship",
+      "message": "Built a responsive customer care service structure for a leading Indian food delivery portal."
+    },
+    {
+      "file": "9a4a5ce0524b6483.json",
+      "code": "missing_description",
+      "message": "description is empty"
+    },
+    {
+      "file": "9cdbb2974295dbba.json",
+      "code": "missing_description",
+      "message": "description is empty"
+    },
+    {
+      "file": "9fcbc9b7aeb67f13.json",
+      "code": "missing_description",
+      "message": "description is empty"
+    },
+    {
+      "file": "aa601cd63f727dcb.json",
+      "code": "unresolved_relationship",
+      "message": "Software Testing"
+    },
+    {
+      "file": "aa601cd63f727dcb.json",
+      "code": "unresolved_relationship",
+      "message": "Built a responsive customer care service structure for a leading Indian food delivery portal."
+    },
+    {
+      "file": "ac1024d3ebdd0a98.json",
+      "code": "missing_description",
+      "message": "description is empty"
+    },
+    {
+      "file": "ae79f2411d26541d.json",
+      "code": "unresolved_relationship",
+      "message": "Suma Soft Elevates HR Efficiency for a Multinational Manufacturing Company"
+    },
+    {
+      "file": "ae79f2411d26541d.json",
+      "code": "unresolved_relationship",
+      "message": "Suma Soft Streamlines HR Operations for a Global Technology Firm"
+    },
+    {
+      "file": "b4fb55b07fb3d7a1.json",
+      "code": "missing_description",
+      "message": "description is empty"
+    },
+    {
+      "file": "bee39e57d904b71e.json",
+      "code": "unresolved_relationship",
+      "message": "Suma Soft Elevates HR Efficiency for a Multinational Manufacturing Company"
+    },
+    {
+      "file": "bee39e57d904b71e.json",
+      "code": "unresolved_relationship",
+      "message": "Suma Soft Streamlines HR Operations for a Global Technology Firm"
+    },
+    {
+      "file": "c07c0869710a43a0.json",
+      "code": "unresolved_relationship",
+      "message": "Software Testing"
+    },
+    {
+      "file": "c07c0869710a43a0.json",
+      "code": "unresolved_relationship",
+      "message": "Built a responsive customer care service structure for a leading Indian food delivery portal."
+    },
+    {
+      "file": "c0c193b7152e8195.json",
+      "code": "unresolved_relationship",
+      "message": "Software Testing"
+    },
+    {
+      "file": "c0c193b7152e8195.json",
+      "code": "unresolved_relationship",
+      "message": "Built a responsive customer care service structure for a leading Indian food delivery portal."
+    },
+    {
+      "file": "c6268362d2f4ad3c.json",
+      "code": "unresolved_relationship",
+      "message": "Software Testing"
+    },
+    {
+      "file": "c6268362d2f4ad3c.json",
+      "code": "unresolved_relationship",
+      "message": "Built a responsive customer care service structure for a leading Indian food delivery portal."
+    },
+    {
+      "file": "c8fc450161c29b7b.json",
+      "code": "unresolved_relationship",
+      "message": "Software Testing"
+    },
+    {
+      "file": "c8fc450161c29b7b.json",
+      "code": "unresolved_relationship",
+      "message": "Built a responsive customer care service structure for a leading Indian food delivery portal."
+    },
+    {
+      "file": "cc8c338e86039235.json",
+      "code": "unresolved_relationship",
+      "message": "Software Testing"
+    },
+    {
+      "file": "cc8c338e86039235.json",
+      "code": "unresolved_relationship",
+      "message": "Built a responsive customer care service structure for a leading Indian food delivery portal."
+    },
+    {
+      "file": "cdcc1415abb1e198.json",
+      "code": "unresolved_relationship",
+      "message": "Software Testing"
+    },
+    {
+      "file": "cdcc1415abb1e198.json",
+      "code": "unresolved_relationship",
+      "message": "Built a responsive customer care service structure for a leading Indian food delivery portal."
+    },
+    {
+      "file": "dc1d02b9c15a75ee.json",
+      "code": "unresolved_relationship",
+      "message": "Software Testing"
+    },
+    {
+      "file": "dc1d02b9c15a75ee.json",
+      "code": "unresolved_relationship",
+      "message": "Built a responsive customer care service structure for a leading Indian food delivery portal."
+    },
+    {
+      "file": "e0cbeda3a3d4ac8f.json",
+      "code": "unresolved_relationship",
+      "message": "Software Testing"
+    },
+    {
+      "file": "e0cbeda3a3d4ac8f.json",
+      "code": "unresolved_relationship",
+      "message": "Built a responsive customer care service structure for a leading Indian food delivery portal."
+    },
+    {
+      "file": "ec33039f2f0ad191.json",
+      "code": "unresolved_relationship",
+      "message": "Suma Soft Elevates HR Efficiency for a Multinational Manufacturing Company"
+    },
+    {
+      "file": "ec33039f2f0ad191.json",
+      "code": "unresolved_relationship",
+      "message": "Suma Soft Streamlines HR Operations for a Global Technology Firm"
+    },
+    {
+      "file": "f1baea5b1c6440dd.json",
+      "code": "unresolved_relationship",
+      "message": "Suma Soft Elevates HR Efficiency for a Multinational Manufacturing Company"
+    },
+    {
+      "file": "f1baea5b1c6440dd.json",
+      "code": "unresolved_relationship",
+      "message": "Suma Soft Streamlines HR Operations for a Global Technology Firm"
+    },
+    {
+      "file": "f36301e45fc77bda.json",
+      "code": "unresolved_relationship",
+      "message": "Software Testing"
+    },
+    {
+      "file": "f36301e45fc77bda.json",
+      "code": "unresolved_relationship",
+      "message": "Built a responsive customer care service structure for a leading Indian food delivery portal."
+    }
+  ]
+}

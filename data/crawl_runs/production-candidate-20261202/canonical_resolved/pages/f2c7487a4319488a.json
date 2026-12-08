@@ -1,0 +1,417 @@
+{
+  "aliases": [],
+  "site": {
+    "name": "Suma Soft",
+    "homepage_url": "https://www.sumasoft.com/"
+  },
+  "navigation_path": [],
+  "navigation_paths": [],
+  "navigation_status": "not_derived",
+  "page": {
+    "url": "https://www.sumasoft.com/case-studies/suma-soft-modernizes-it-operations-for-a-global-retail-giant",
+    "canonical_url": "https://www.sumasoft.com/case-studies/suma-soft-modernizes-it-operations-for-a-global-retail-giant",
+    "canonical_url_source": "html",
+    "title": "ServiceNow ITOM | Modernizing IT Operations for Global Businesses",
+    "description": "Gain real-time insights into your IT ecosystem and automate key processes with Suma Soft's ServiceNow ITOM solutions. Transform IT operations by improving visibility, efficiency, and service delivery.",
+    "category": "Case Studies",
+    "subcategory": "Suma Soft Modernizes It Operations For A Global Retail Giant",
+    "content": {
+      "sections": [
+        {
+          "heading": "Suma Soft Modernizes IT Operations for a Global Retail Giant",
+          "level": 1,
+          "content": "",
+          "subsections": [
+            {
+              "heading": "Client's Background",
+              "level": 2,
+              "content": "A globally recognized retail leader operating a sophisticated, multi-channel business model, encompassing a vast network of physical stores complemented by a dynamic and high-volume online platform. The business processes millions of daily transactions and serves a diverse customer base worldwide. They are deeply committed to prioritizing uninterrupted customer service for continued success and growth.",
+              "subsections": []
+            },
+            {
+              "heading": "Challenges",
+              "level": 2,
+              "content": "Complex IT Landscape: Managing a highly complex IT environment with interconnected applications, servers, networks, and cloud services presents significant operational challenges.",
+              "subsections": [
+                {
+                  "heading": "Complex IT Landscape:",
+                  "level": 3,
+                  "content": "Ensuring Uninterrupted Customer Service: Maintaining consistent and reliable service across physical and online platforms is crucial, but given the scale and complexity of operations, this can be difficult.",
+                  "subsections": []
+                },
+                {
+                  "heading": "Ensuring Uninterrupted Customer Service:",
+                  "level": 3,
+                  "content": "Optimization of IT Operations: Continuous optimization of IT operations to ensure efficiency, scalability, and cost-effectiveness is a constant endeavor.",
+                  "subsections": []
+                },
+                {
+                  "heading": "Optimization of IT Operations:",
+                  "level": 3,
+                  "content": "Handling High Transaction Volume: Processing millions of transactions daily requires a highly resilient and performant IT infrastructure.",
+                  "subsections": []
+                },
+                {
+                  "heading": "Handling High Transaction Volume:",
+                  "level": 3,
+                  "content": "",
+                  "subsections": []
+                }
+              ]
+            },
+            {
+              "heading": "Project Requirements",
+              "level": 2,
+              "content": "Real-time IT Ecosystem Visibility: The project required a solution that provided real-time insights into the entire IT ecosystem to enable prompt issue detection and resolution. Real-time visibility aimed to reduce the time IT staff spent on manual infrastructure monitoring by 45%, which previously hindered effective management and quick response to incidents.",
+              "subsections": [
+                {
+                  "heading": "Real-time IT Ecosystem Visibility:",
+                  "level": 3,
+                  "content": "Integrated IT Operations Management: Siloed tools and manual processes created inefficiencies across an incident, problem, and change management. The project required a unified platform to integrate these functions and automate at least 60% of workflows for streamlined IT operations.",
+                  "subsections": []
+                },
+                {
+                  "heading": "Integrated IT Operations Management:",
+                  "level": 3,
+                  "content": "Change and Configuration Management: Frequent service outages caused by untracked changes and configuration drift negatively impacted customer satisfaction. To prevent outages and ensure service stability, the project required a solution to reduce the number of servers with configuration deviations by 35%.",
+                  "subsections": []
+                },
+                {
+                  "heading": "Change and Configuration Management:",
+                  "level": 3,
+                  "content": "IT Management: Reactive IT management practices failed to address potential problems before they escalated. The project required a shift to a proactive IT management approach, enabling the identification and resolution of critical IT incidents, with a resolution time by 50% before they impact services.",
+                  "subsections": []
+                },
+                {
+                  "heading": "IT Management:",
+                  "level": 3,
+                  "content": "",
+                  "subsections": []
+                }
+              ]
+            },
+            {
+              "heading": "The Suma Soft Approach",
+              "level": 2,
+              "content": "Suma Soft partnered with the client to implement ServiceNow ITOM , customizing the solution to centralize operations, improve visibility, and enable proactive management of IT services. After thoroughly evaluating the client’s IT infrastructure and operational workflows, a customized roadmap was developed using ServiceNow ITOM’s advanced features to address inefficiencies and vulnerabilities.",
+              "subsections": []
+            },
+            {
+              "heading": "ServiceNow Solution",
+              "level": 2,
+              "content": "Real-time Infrastructure Visibility: ServiceNow ITOM provided real-time visibility into the IT infrastructure, reducing the time IT staff spent on manual infrastructure monitoring by 55%.",
+              "subsections": [
+                {
+                  "heading": "Real-time Infrastructure Visibility:",
+                  "level": 3,
+                  "content": "Prompt Issue Resolution: This visibility enabled the IT team to identify and resolve issues promptly, significantly reducing service disruptions. The average time to resolve a critical IT incident was decreased by 60%, and the number of critical incidents resolved within the first hour increased by 30%, minimizing the impact on business operations.",
+                  "subsections": []
+                },
+                {
+                  "heading": "Prompt Issue Resolution:",
+                  "level": 3,
+                  "content": "Centralized Event Management: Centralized Event Management eliminated operational silos, ensuring seamless coordination across IT systems and a 45% improvement in cross-functional collaboration between IT teams.",
+                  "subsections": []
+                },
+                {
+                  "heading": "Centralized Event Management:",
+                  "level": 3,
+                  "content": "Automated Key Workflows: Automation of 65% of key workflows improved operational efficiency and freed up resources for strategic initiatives.",
+                  "subsections": []
+                },
+                {
+                  "heading": "Automated Key Workflows:",
+                  "level": 3,
+                  "content": "Predictive Monitoring and Configuration Compliance: Predictive monitoring and configuration compliance enhanced governance and reduced risks associated with unauthorized changes, reducing the number of servers with configuration deviations to 35%.",
+                  "subsections": []
+                },
+                {
+                  "heading": "Predictive Monitoring and Configuration Compliance:",
+                  "level": 3,
+                  "content": "Robust and Scalable ITOM Platform: The robust and scalable ITOM platform enabled better alignment between IT and business objectives.",
+                  "subsections": []
+                },
+                {
+                  "heading": "Robust and Scalable ITOM Platform:",
+                  "level": 3,
+                  "content": "",
+                  "subsections": []
+                },
+                {
+                  "heading": "Business Outcomes",
+                  "level": 3,
+                  "content": "Suma Soft’s implementation of ServiceNow ITOM enabled the global retail giant to modernize its IT operations and deliver exceptional service quality in today’s competitive landscape. They achieved the following:\n\n40% Reduction in IT operating costs",
+                  "subsections": [
+                    {
+                      "heading": "40% Reduction in IT operating costs",
+                      "level": 4,
+                      "content": "55% Improvement in visibility into key performance indicators",
+                      "subsections": []
+                    },
+                    {
+                      "heading": "55% Improvement in visibility into key performance indicators",
+                      "level": 4,
+                      "content": "15% Increase in System Uptime",
+                      "subsections": []
+                    },
+                    {
+                      "heading": "15% Increase in System Uptime",
+                      "level": 4,
+                      "content": "35% Increase in First-call resolution rate",
+                      "subsections": []
+                    },
+                    {
+                      "heading": "35% Increase in First-call resolution rate",
+                      "level": 4,
+                      "content": "60% Increase in User satisfaction with IT services",
+                      "subsections": []
+                    },
+                    {
+                      "heading": "60% Increase in User satisfaction with IT services",
+                      "level": 4,
+                      "content": "Streamlined Workflows",
+                      "subsections": []
+                    },
+                    {
+                      "heading": "Streamlined Workflows",
+                      "level": 4,
+                      "content": "Integrated Advanced Analytics",
+                      "subsections": []
+                    },
+                    {
+                      "heading": "Integrated Advanced Analytics",
+                      "level": 4,
+                      "content": "Improved Service Reliability",
+                      "subsections": []
+                    },
+                    {
+                      "heading": "Improved Service Reliability",
+                      "level": 4,
+                      "content": "Improved Operational Efficiency",
+                      "subsections": []
+                    },
+                    {
+                      "heading": "Improved Operational Efficiency",
+                      "level": 4,
+                      "content": "",
+                      "subsections": []
+                    }
+                  ]
+                },
+                {
+                  "heading": "Our Other Case Studies",
+                  "level": 3,
+                  "content": "",
+                  "subsections": [
+                    {
+                      "heading": "Let's Create Prosperity For Us And Brighter Future Together",
+                      "level": 5,
+                      "content": "",
+                      "subsections": [
+                        {
+                          "heading": "We focus on the IT solutions, so you can focus on your business. See what we can do for you today!",
+                          "level": 6,
+                          "content": "Let's Connect !",
+                          "subsections": []
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "links": [
+      {
+        "text": "ServiceNow ITOM",
+        "url": "https://www.sumasoft.com/business-services/servicenow-it-operations-management-services"
+      },
+      {
+        "text": "Let's Connect !",
+        "url": "https://www.sumasoft.com/contact-us"
+      }
+    ],
+    "images": [
+      {
+        "url": "https://www.sumasoft.com/wp-content/uploads/2025/05/portrait-cheerful-call-center-agent-talking-with-customer.webp",
+        "alt": "Clients-Background",
+        "title": null
+      },
+      {
+        "url": "https://www.sumasoft.com/wp-content/uploads/2025/05/colleagues-working-together-call-center-office.webp",
+        "alt": "Project-Requirements",
+        "title": null
+      },
+      {
+        "url": "https://www.sumasoft.com/wp-content/uploads/2025/05/two-business-people-using-laptop-desk-discussing-strategy-company.webp",
+        "alt": "Clients-Background",
+        "title": null
+      },
+      {
+        "url": "https://www.sumasoft.com/wp-content/uploads/2025/05/analyst-team-utilizing-bi-fintech-analyze-financial-data-table-meeting-room-businesspeople-analyzing-bi-dashboard-power-business-insight-strategic-marketing-planning-prudent.webp",
+        "alt": "Solution",
+        "title": null
+      },
+      {
+        "url": "https://www.sumasoft.com/wp-content/uploads/2025/05/two-business-people-using-laptop-desk-discussing-strategy-company-1.webp",
+        "alt": "Solution",
+        "title": null
+      },
+      {
+        "url": "https://www.sumasoft.com/wp-content/uploads/2025/05/side-view-woman-using-laptop-home.webp",
+        "alt": "Solution",
+        "title": null
+      }
+    ],
+    "tables": [],
+    "relationships": {
+      "related_content": []
+    },
+    "structured_metadata": {
+      "json_ld": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "WebPage",
+              "@id": "https://www.sumasoft.com/case-studies/suma-soft-modernizes-it-operations-for-a-global-retail-giant/",
+              "url": "https://www.sumasoft.com/case-studies/suma-soft-modernizes-it-operations-for-a-global-retail-giant/",
+              "name": "ServiceNow ITOM | Modernizing IT Operations for Global Businesses",
+              "isPartOf": {
+                "@id": "https://www.sumasoft.com/#website"
+              },
+              "primaryImageOfPage": {
+                "@id": "https://www.sumasoft.com/case-studies/suma-soft-modernizes-it-operations-for-a-global-retail-giant/#primaryimage"
+              },
+              "image": {
+                "@id": "https://www.sumasoft.com/case-studies/suma-soft-modernizes-it-operations-for-a-global-retail-giant/#primaryimage"
+              },
+              "thumbnailUrl": "https://www.sumasoft.com/wp-content/uploads/2025/05/abstract-blur-defocused-shopping-mall-center-department-store.webp",
+              "datePublished": "2025-05-16T06:07:36+00:00",
+              "dateModified": "2026-09-29T05:02:49+00:00",
+              "description": "Gain real-time insights into your IT ecosystem and automate key processes with Suma Soft's ServiceNow ITOM solutions. Transform IT operations by improving visibility, efficiency, and service delivery.",
+              "breadcrumb": {
+                "@id": "https://www.sumasoft.com/case-studies/suma-soft-modernizes-it-operations-for-a-global-retail-giant/#breadcrumb"
+              },
+              "inLanguage": "en-US",
+              "potentialAction": [
+                {
+                  "@type": "ReadAction",
+                  "target": [
+                    "https://www.sumasoft.com/case-studies/suma-soft-modernizes-it-operations-for-a-global-retail-giant/"
+                  ]
+                }
+              ]
+            },
+            {
+              "@type": "ImageObject",
+              "inLanguage": "en-US",
+              "@id": "https://www.sumasoft.com/case-studies/suma-soft-modernizes-it-operations-for-a-global-retail-giant/#primaryimage",
+              "url": "https://www.sumasoft.com/wp-content/uploads/2025/05/abstract-blur-defocused-shopping-mall-center-department-store.webp",
+              "contentUrl": "https://www.sumasoft.com/wp-content/uploads/2025/05/abstract-blur-defocused-shopping-mall-center-department-store.webp",
+              "width": 746,
+              "height": 497
+            },
+            {
+              "@type": "BreadcrumbList",
+              "@id": "https://www.sumasoft.com/case-studies/suma-soft-modernizes-it-operations-for-a-global-retail-giant/#breadcrumb",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Portfolios",
+                  "item": "https://www.sumasoft.com/portfolios/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "Case Studies",
+                  "item": "https://www.sumasoft.com/case-studies/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 3,
+                  "name": "Suma Soft Modernizes IT Operations for a Global Retail Giant"
+                }
+              ]
+            },
+            {
+              "@type": "WebSite",
+              "@id": "https://www.sumasoft.com/#website",
+              "url": "https://www.sumasoft.com/",
+              "name": "Suma Soft",
+              "description": "Reimagining Digital Prosperity",
+              "publisher": {
+                "@id": "https://www.sumasoft.com/#organization"
+              },
+              "potentialAction": [
+                {
+                  "@type": "SearchAction",
+                  "target": {
+                    "@type": "EntryPoint",
+                    "urlTemplate": "https://www.sumasoft.com/?s={search_term_string}"
+                  },
+                  "query-input": {
+                    "@type": "PropertyValueSpecification",
+                    "valueRequired": true,
+                    "valueName": "search_term_string"
+                  }
+                }
+              ],
+              "inLanguage": "en-US"
+            },
+            {
+              "@type": "Organization",
+              "@id": "https://www.sumasoft.com/#organization",
+              "name": "Suma Soft",
+              "url": "https://www.sumasoft.com/",
+              "logo": {
+                "@type": "ImageObject",
+                "inLanguage": "en-US",
+                "@id": "https://www.sumasoft.com/#/schema/logo/image/",
+                "url": "https://www.sumasoft.com/wp-content/uploads/2021/02/suma-soft-logo-1.png",
+                "contentUrl": "https://www.sumasoft.com/wp-content/uploads/2021/02/suma-soft-logo-1.png",
+                "width": 842,
+                "height": 446,
+                "caption": "Suma Soft"
+              },
+              "image": {
+                "@id": "https://www.sumasoft.com/#/schema/logo/image/"
+              },
+              "sameAs": [
+                "https://www.facebook.com/SumaSoftPvtLtd/",
+                "https://x.com/SumaSoftPvtLtd",
+                "https://www.instagram.com/sumasoftpvtlimited/",
+                "https://www.linkedin.com/company/suma-soft-pvt-ltd/",
+                "https://www.youtube.com/c/SumaSoft1"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "extraction_metadata": {
+      "fetch_method": "requests",
+      "http_status": 200,
+      "scraped_at": "2026-12-02T06:22:01.408083",
+      "fallback_reason": null,
+      "response_length": 423798,
+      "extracted_text_length": 4554,
+      "content_selection_strategy": "page_elementor"
+    }
+  },
+  "preferred_url": "https://www.sumasoft.com/case-studies/suma-soft-modernizes-it-operations-for-a-global-retail-giant",
+  "schema_version": "2.0",
+  "page_id": "f2c7487a4319488a",
+  "resolution_status": "unique",
+  "provenance": {
+    "source_files": [
+      "7fe75b12b88114b19e69385b19859d47.json"
+    ],
+    "record_count": 1,
+    "minimum_content_similarity": 1.0
+  }
+}

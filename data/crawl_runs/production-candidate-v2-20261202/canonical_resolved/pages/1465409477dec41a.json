@@ -1,0 +1,384 @@
+{
+  "aliases": [],
+  "site": {
+    "name": "Suma Soft",
+    "homepage_url": "https://www.sumasoft.com/"
+  },
+  "navigation_path": [],
+  "navigation_paths": [],
+  "navigation_status": "not_derived",
+  "page": {
+    "url": "https://www.sumasoft.com/case-studies/suma-soft-elevates-hr-efficiency-for-a-multinational-manufacturing-company",
+    "canonical_url": "https://www.sumasoft.com/case-studies/suma-soft-elevates-hr-efficiency-for-a-multinational-manufacturing-company",
+    "canonical_url_source": "html",
+    "title": "ServiceNow HRSD | Modernizing and Transforming HR Operations for Efficiency",
+    "description": "Improve employee satisfaction and reduce HR workload with Suma Soft's ServiceNow HRSD implementation. Integrate your HR systems and improve data accuracy to boost your ROI.",
+    "category": "Case Studies",
+    "subcategory": "Suma Soft Elevates Hr Efficiency For A Multinational Manufacturing Company",
+    "content": {
+      "sections": [
+        {
+          "heading": "Suma Soft Elevates HR Efficiency for a Multinational Manufacturing Company",
+          "level": 1,
+          "content": "",
+          "subsections": [
+            {
+              "heading": "Client's Background",
+              "level": 2,
+              "content": "A multinational manufacturing leader with a strong workforce of over 50,000+ employees operating across multiple sectors, such as automotive, aerospace, and industrial equipment. Their HR operations comprise essential functions such as seamless onboarding, accurate and timely payroll processing, strict adherence to regulatory compliance, and effective employee grievance resolution. Committed to fostering a positive and productive work environment across all their global locations, the organization drives substantial improvements in operational efficiency.",
+              "subsections": []
+            },
+            {
+              "heading": "Challenges",
+              "level": 2,
+              "content": "Complex and Inefficient HR Processes: The existing HR operations suffered from inefficiencies that hindered employee satisfaction and operational productivity.",
+              "subsections": [
+                {
+                  "heading": "Complex and Inefficient HR Processes:",
+                  "level": 3,
+                  "content": "Scale and Diversity: Managing HR for a workforce of 50,000+ employees across diverse sectors and global regions was a logistical and operational challenge.",
+                  "subsections": []
+                },
+                {
+                  "heading": "Scale and Diversity:",
+                  "level": 3,
+                  "content": "Varied Regional Compliance: Ensuring consistent compliance with diverse labor laws and regulations across different geographic locations was challenging.",
+                  "subsections": []
+                },
+                {
+                  "heading": "Varied Regional Compliance:",
+                  "level": 3,
+                  "content": "Employee Experience Variation: Maintaining a uniform and positive employee experience across all locations and sectors proved challenging.",
+                  "subsections": []
+                },
+                {
+                  "heading": "Employee Experience Variation:",
+                  "level": 3,
+                  "content": "",
+                  "subsections": []
+                }
+              ]
+            },
+            {
+              "heading": "Project Requirements",
+              "level": 2,
+              "content": "Streamlined & Centralized System: A streamlined and centralized system will enable employees to get HR support quickly, reducing confusion and delays.",
+              "subsections": [
+                {
+                  "heading": "Streamlined & Centralized System:",
+                  "level": 3,
+                  "content": "Automated Workflows: Automated workflows for tedious and time-consuming processes like onboarding, leave management, and policy updates that consume significant resources.",
+                  "subsections": []
+                },
+                {
+                  "heading": "Automated Workflows:",
+                  "level": 3,
+                  "content": "Efficient Tracking System: Centralized tracking system enabling HR teams to monitor, prioritize, and resolve service requests efficiently.",
+                  "subsections": []
+                },
+                {
+                  "heading": "Efficient Tracking System:",
+                  "level": 3,
+                  "content": "Integrated Self-Service Options: Integration of self-service options that reduced the dependency on HR staff and slowed operations.",
+                  "subsections": []
+                },
+                {
+                  "heading": "Integrated Self-Service Options:",
+                  "level": 3,
+                  "content": "",
+                  "subsections": []
+                }
+              ]
+            },
+            {
+              "heading": "Optimizing ServiceNow HRSD:",
+              "level": 2,
+              "content": "Suma Soft partnered with the client to enhance their ServiceNow HRSD platform. Our ServiceNow HR Service Delivery Team focuses on developing a seamless, centralized, automated HR system. The approach centered on empowering employees with self-service by automating repetitive processes and integrating systems to provide real-time insights and better visibility.",
+              "subsections": []
+            },
+            {
+              "heading": "ServiceNow Solution",
+              "level": 2,
+              "content": "",
+              "subsections": []
+            },
+            {
+              "heading": "Suma Soft implemented a customized ServiceNow HRSD solution, focusing on:",
+              "level": 2,
+              "content": "Centralized Platform: The unified platform allowed employees to resolve queries and access services independently, significantly improving satisfaction by 35% and reducing HR dependency by 15%.",
+              "subsections": [
+                {
+                  "heading": "Centralized Platform:",
+                  "level": 3,
+                  "content": "Onboarding and Offboarding of Employees: Our ServiceNow HR Service Delivery provided automated workflows, streamlined the employee lifecycle, and facilitated cross-departmental collaboration, ensuring a smooth onboarding experience.",
+                  "subsections": []
+                },
+                {
+                  "heading": "Onboarding and Offboarding of Employees:",
+                  "level": 3,
+                  "content": "Automated workflows: Streamlined processes, such as onboarding and compliance tracking, ensuring 30% faster turnaround times and fewer errors.",
+                  "subsections": []
+                },
+                {
+                  "heading": "Automated workflows:",
+                  "level": 3,
+                  "content": "Real-time visibility: HR teams gained real-time insights into service requests and operational metrics, enabling them to prioritize tasks and address issues proactively.",
+                  "subsections": []
+                },
+                {
+                  "heading": "Real-time visibility:",
+                  "level": 3,
+                  "content": "Integration of ServiceNow with external systems: Platform integration enabled seamless information flow, enhanced accuracy, and reduced redundancies by 45%.",
+                  "subsections": []
+                },
+                {
+                  "heading": "Integration of ServiceNow with external systems:",
+                  "level": 3,
+                  "content": "",
+                  "subsections": []
+                },
+                {
+                  "heading": "Business Outcome",
+                  "level": 3,
+                  "content": "With Suma Soft’s ServiceNow HR Service Delivery Services, the multinational manufacturing company significantly transformed its HR operations, achieving the following:\n\nProcess efficiency increased by 55% due to automation and streamlined workflows.",
+                  "subsections": [
+                    {
+                      "heading": "Process efficiency increased by 55% due to automation and streamlined workflows.",
+                      "level": 4,
+                      "content": "Employee self-service capabilities improved satisfaction by 35% and reduced HR ticket volume.",
+                      "subsections": []
+                    },
+                    {
+                      "heading": "Employee self-service capabilities improved satisfaction by 35% and reduced HR ticket volume.",
+                      "level": 4,
+                      "content": "Freed-up HR time allowed teams to focus on strategic initiatives such as talent development and employee engagement.",
+                      "subsections": []
+                    },
+                    {
+                      "heading": "Freed-up HR time allowed teams to focus on strategic initiatives such as talent development and employee engagement.",
+                      "level": 4,
+                      "content": "",
+                      "subsections": []
+                    }
+                  ]
+                },
+                {
+                  "heading": "Our Other Case Studies",
+                  "level": 3,
+                  "content": "",
+                  "subsections": [
+                    {
+                      "heading": "Let's Create Prosperity For Us And Brighter Future Together",
+                      "level": 5,
+                      "content": "",
+                      "subsections": [
+                        {
+                          "heading": "We focus on the IT solutions, so you can focus on your business. See what we can do for you today!",
+                          "level": 6,
+                          "content": "Let's Connect !",
+                          "subsections": []
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "links": [
+      {
+        "text": "ServiceNow HRSD:",
+        "url": "https://www.sumasoft.com/business-services/servicenow-hr-service-delivery"
+      },
+      {
+        "text": "Let's Connect !",
+        "url": "https://www.sumasoft.com/contact-us"
+      }
+    ],
+    "images": [
+      {
+        "url": "https://www.sumasoft.com/wp-content/uploads/2025/05/portrait-factory-worker-with-arms-crossed-standing-by-industrial-machine.webp",
+        "alt": "client background",
+        "title": null
+      },
+      {
+        "url": "https://www.sumasoft.com/wp-content/uploads/2025/04/Challenges.webp",
+        "alt": "Challenges",
+        "title": null
+      },
+      {
+        "url": "https://www.sumasoft.com/wp-content/uploads/2025/04/challenges-2.webp",
+        "alt": "challenges",
+        "title": null
+      },
+      {
+        "url": "https://www.sumasoft.com/wp-content/uploads/2025/04/solutions.webp",
+        "alt": "solutions",
+        "title": null
+      },
+      {
+        "url": "https://www.sumasoft.com/wp-content/uploads/2025/04/Solution.webp",
+        "alt": "Solution",
+        "title": null
+      },
+      {
+        "url": "https://www.sumasoft.com/wp-content/uploads/2025/04/senior-tech-startup-hr-recruiter-identifying-candidates-job-reviewing-cvs.webp",
+        "alt": "Solution",
+        "title": null
+      }
+    ],
+    "tables": [],
+    "relationships": {
+      "related_content": []
+    },
+    "structured_metadata": {
+      "json_ld": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "WebPage",
+              "@id": "https://www.sumasoft.com/case-studies/suma-soft-elevates-hr-efficiency-for-a-multinational-manufacturing-company/",
+              "url": "https://www.sumasoft.com/case-studies/suma-soft-elevates-hr-efficiency-for-a-multinational-manufacturing-company/",
+              "name": "ServiceNow HRSD | Modernizing and Transforming HR Operations for Efficiency",
+              "isPartOf": {
+                "@id": "https://www.sumasoft.com/#website"
+              },
+              "primaryImageOfPage": {
+                "@id": "https://www.sumasoft.com/case-studies/suma-soft-elevates-hr-efficiency-for-a-multinational-manufacturing-company/#primaryimage"
+              },
+              "image": {
+                "@id": "https://www.sumasoft.com/case-studies/suma-soft-elevates-hr-efficiency-for-a-multinational-manufacturing-company/#primaryimage"
+              },
+              "thumbnailUrl": "https://www.sumasoft.com/wp-content/uploads/2025/04/factory-aluminum-pvc-windows-doors-production-details-industrial-equipment.webp",
+              "datePublished": "2025-05-14T15:01:37+00:00",
+              "dateModified": "2025-05-20T10:26:05+00:00",
+              "description": "Improve employee satisfaction and reduce HR workload with Suma Soft's ServiceNow HRSD implementation. Integrate your HR systems and improve data accuracy to boost your ROI.",
+              "breadcrumb": {
+                "@id": "https://www.sumasoft.com/case-studies/suma-soft-elevates-hr-efficiency-for-a-multinational-manufacturing-company/#breadcrumb"
+              },
+              "inLanguage": "en-US",
+              "potentialAction": [
+                {
+                  "@type": "ReadAction",
+                  "target": [
+                    "https://www.sumasoft.com/case-studies/suma-soft-elevates-hr-efficiency-for-a-multinational-manufacturing-company/"
+                  ]
+                }
+              ]
+            },
+            {
+              "@type": "ImageObject",
+              "inLanguage": "en-US",
+              "@id": "https://www.sumasoft.com/case-studies/suma-soft-elevates-hr-efficiency-for-a-multinational-manufacturing-company/#primaryimage",
+              "url": "https://www.sumasoft.com/wp-content/uploads/2025/04/factory-aluminum-pvc-windows-doors-production-details-industrial-equipment.webp",
+              "contentUrl": "https://www.sumasoft.com/wp-content/uploads/2025/04/factory-aluminum-pvc-windows-doors-production-details-industrial-equipment.webp",
+              "width": 745,
+              "height": 497,
+              "caption": "Suma Soft Elevates HR Efficiency for a Multinational Manufacturing Company"
+            },
+            {
+              "@type": "BreadcrumbList",
+              "@id": "https://www.sumasoft.com/case-studies/suma-soft-elevates-hr-efficiency-for-a-multinational-manufacturing-company/#breadcrumb",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Portfolios",
+                  "item": "https://www.sumasoft.com/portfolios/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "Case Studies",
+                  "item": "https://www.sumasoft.com/case-studies/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 3,
+                  "name": "Suma Soft Elevates HR Efficiency for a Multinational Manufacturing Company"
+                }
+              ]
+            },
+            {
+              "@type": "WebSite",
+              "@id": "https://www.sumasoft.com/#website",
+              "url": "https://www.sumasoft.com/",
+              "name": "Suma Soft",
+              "description": "Reimagining Digital Prosperity",
+              "publisher": {
+                "@id": "https://www.sumasoft.com/#organization"
+              },
+              "potentialAction": [
+                {
+                  "@type": "SearchAction",
+                  "target": {
+                    "@type": "EntryPoint",
+                    "urlTemplate": "https://www.sumasoft.com/?s={search_term_string}"
+                  },
+                  "query-input": {
+                    "@type": "PropertyValueSpecification",
+                    "valueRequired": true,
+                    "valueName": "search_term_string"
+                  }
+                }
+              ],
+              "inLanguage": "en-US"
+            },
+            {
+              "@type": "Organization",
+              "@id": "https://www.sumasoft.com/#organization",
+              "name": "Suma Soft",
+              "url": "https://www.sumasoft.com/",
+              "logo": {
+                "@type": "ImageObject",
+                "inLanguage": "en-US",
+                "@id": "https://www.sumasoft.com/#/schema/logo/image/",
+                "url": "https://www.sumasoft.com/wp-content/uploads/2021/02/suma-soft-logo-1.png",
+                "contentUrl": "https://www.sumasoft.com/wp-content/uploads/2021/02/suma-soft-logo-1.png",
+                "width": 842,
+                "height": 446,
+                "caption": "Suma Soft"
+              },
+              "image": {
+                "@id": "https://www.sumasoft.com/#/schema/logo/image/"
+              },
+              "sameAs": [
+                "https://www.facebook.com/SumaSoftPvtLtd/",
+                "https://x.com/SumaSoftPvtLtd",
+                "https://www.instagram.com/sumasoftpvtlimited/",
+                "https://www.linkedin.com/company/suma-soft-pvt-ltd/",
+                "https://www.youtube.com/c/SumaSoft1"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "extraction_metadata": {
+      "fetch_method": "requests",
+      "http_status": 200,
+      "scraped_at": "2026-12-02T07:10:48.764073",
+      "fallback_reason": null,
+      "response_length": 417789,
+      "extracted_text_length": 3483,
+      "content_selection_strategy": "page_elementor",
+      "heading_source": "dom",
+      "description_source": "meta_description"
+    }
+  },
+  "preferred_url": "https://www.sumasoft.com/case-studies/suma-soft-elevates-hr-efficiency-for-a-multinational-manufacturing-company",
+  "schema_version": "2.0",
+  "page_id": "1465409477dec41a",
+  "resolution_status": "unique",
+  "provenance": {
+    "source_files": [
+      "8823acba8a20c68181be069d50bfa8f9.json"
+    ],
+    "record_count": 1,
+    "minimum_content_similarity": 1.0
+  }
+}

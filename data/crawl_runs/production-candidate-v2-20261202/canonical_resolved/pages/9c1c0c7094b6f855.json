@@ -1,0 +1,193 @@
+{
+  "aliases": [],
+  "site": {
+    "name": "Suma Soft",
+    "homepage_url": "https://www.sumasoft.com/"
+  },
+  "navigation_path": [],
+  "navigation_paths": [],
+  "navigation_status": "not_derived",
+  "page": {
+    "url": "https://www.sumasoft.com/careers/sr-associate-associate-prior-authorization-rcm",
+    "canonical_url": "https://www.sumasoft.com/careers/sr-associate-associate-prior-authorization-rcm",
+    "canonical_url_source": "html",
+    "title": "Sr. Associate / Associate – Prior Authorization (RCM) - Suma Soft",
+    "description": "Sr. Associate / Associate – Prior Authorization (RCM) Full TimeCompany Overview Suma Soft Inc, a US subsidiary of Suma Soft Private Limited, is a leading provider of IT services & consulting company delivering deep domain expertise, digital expertise, and innovation to help enterprises leverage digital processes and excel in their business. For more information please visit ...",
+    "category": "Careers",
+    "subcategory": "Sr Associate Associate Prior Authorization Rcm",
+    "content": {
+      "sections": [
+        {
+          "heading": "Sr. Associate / Associate – Prior Authorization (RCM)",
+          "level": 1,
+          "content": "Full Time",
+          "subsections": [
+            {
+              "heading": "Company Overview",
+              "level": 4,
+              "content": "Suma Soft Inc, a US subsidiary of Suma Soft Private Limited, is a leading provider of IT services & consulting company delivering deep domain expertise, digital expertise, and innovation to help enterprises leverage digital processes and excel in their business. For more information please visit www.sumasoft.com\n\nFor over 20 years, we have built lasting relationships that have kept us on the cutting edge of innovation. We will endeavour to continue to inspire, transform, and create synergies that shape the digital world and ensure shared prosperity for all.",
+              "subsections": []
+            },
+            {
+              "heading": "Job Description",
+              "level": 4,
+              "content": "We are looking for an Associate/Sr. Associate with 2+ years of domain experience in Prior Authorization (RCM). This role requires managing the end-to-end authorization process and applying EPIC software. A graduation in Life Science/Pharmacy is preferred, but other graduates will be considered as well. This role requires excellent communication skills and attention to detail.",
+              "subsections": []
+            },
+            {
+              "heading": "Education, Experience and Skillset",
+              "level": 4,
+              "content": "Graduation in Life Science/Pharmacy preferred; candidates from other streams may also apply\n\nEPIC software preferred; end-to-end authorization process experience\n\nDomain Experience – 2+ Years\n\nExcellent communication skills",
+              "subsections": []
+            },
+            {
+              "heading": "Want to Join Our Successful Team ?",
+              "level": 2,
+              "content": "We are always interested to meet potential team members to join our fast-growing, dynamic team of professionals.\n\nGet in Touch Now!",
+              "subsections": []
+            }
+          ]
+        }
+      ]
+    },
+    "links": [
+      {
+        "text": "Get in Touch Now!",
+        "url": "https://www.sumasoft.com"
+      }
+    ],
+    "images": [],
+    "tables": [],
+    "relationships": {
+      "related_content": []
+    },
+    "structured_metadata": {
+      "json_ld": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "WebPage",
+              "@id": "https://www.sumasoft.com/careers/sr-associate-associate-prior-authorization-rcm/",
+              "url": "https://www.sumasoft.com/careers/sr-associate-associate-prior-authorization-rcm/",
+              "name": "Sr. Associate / Associate – Prior Authorization (RCM) - Suma Soft %",
+              "isPartOf": {
+                "@id": "https://www.sumasoft.com/#website"
+              },
+              "datePublished": "2025-11-27T06:34:51+00:00",
+              "dateModified": "2025-11-28T11:20:24+00:00",
+              "breadcrumb": {
+                "@id": "https://www.sumasoft.com/careers/sr-associate-associate-prior-authorization-rcm/#breadcrumb"
+              },
+              "inLanguage": "en-US",
+              "potentialAction": [
+                {
+                  "@type": "ReadAction",
+                  "target": [
+                    "https://www.sumasoft.com/careers/sr-associate-associate-prior-authorization-rcm/"
+                  ]
+                }
+              ]
+            },
+            {
+              "@type": "BreadcrumbList",
+              "@id": "https://www.sumasoft.com/careers/sr-associate-associate-prior-authorization-rcm/#breadcrumb",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Sr. Associate / Associate – Prior Authorization (RCM)",
+                  "item": "https://www.sumasoft.com/careers/sr-associate-associate-prior-authorization-rcm/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "Careers",
+                  "item": "https://www.sumasoft.com/careers/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 3,
+                  "name": "Sr. Associate / Associate – Prior Authorization (RCM)"
+                }
+              ]
+            },
+            {
+              "@type": "WebSite",
+              "@id": "https://www.sumasoft.com/#website",
+              "url": "https://www.sumasoft.com/",
+              "name": "Suma Soft",
+              "description": "Reimagining Digital Prosperity",
+              "publisher": {
+                "@id": "https://www.sumasoft.com/#organization"
+              },
+              "potentialAction": [
+                {
+                  "@type": "SearchAction",
+                  "target": {
+                    "@type": "EntryPoint",
+                    "urlTemplate": "https://www.sumasoft.com/?s={search_term_string}"
+                  },
+                  "query-input": {
+                    "@type": "PropertyValueSpecification",
+                    "valueRequired": true,
+                    "valueName": "search_term_string"
+                  }
+                }
+              ],
+              "inLanguage": "en-US"
+            },
+            {
+              "@type": "Organization",
+              "@id": "https://www.sumasoft.com/#organization",
+              "name": "Suma Soft",
+              "url": "https://www.sumasoft.com/",
+              "logo": {
+                "@type": "ImageObject",
+                "inLanguage": "en-US",
+                "@id": "https://www.sumasoft.com/#/schema/logo/image/",
+                "url": "https://www.sumasoft.com/wp-content/uploads/2021/02/suma-soft-logo-1.png",
+                "contentUrl": "https://www.sumasoft.com/wp-content/uploads/2021/02/suma-soft-logo-1.png",
+                "width": 842,
+                "height": 446,
+                "caption": "Suma Soft"
+              },
+              "image": {
+                "@id": "https://www.sumasoft.com/#/schema/logo/image/"
+              },
+              "sameAs": [
+                "https://www.facebook.com/SumaSoftPvtLtd/",
+                "https://x.com/SumaSoftPvtLtd",
+                "https://www.instagram.com/sumasoftpvtlimited/",
+                "https://www.linkedin.com/company/suma-soft-pvt-ltd/",
+                "https://www.youtube.com/c/SumaSoft1"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "extraction_metadata": {
+      "fetch_method": "requests",
+      "http_status": 200,
+      "scraped_at": "2026-12-02T07:27:25.929075",
+      "fallback_reason": null,
+      "response_length": 385762,
+      "extracted_text_length": 1304,
+      "content_selection_strategy": "page_elementor",
+      "heading_source": "dom",
+      "description_source": "open_graph"
+    }
+  },
+  "preferred_url": "https://www.sumasoft.com/careers/sr-associate-associate-prior-authorization-rcm",
+  "schema_version": "2.0",
+  "page_id": "9c1c0c7094b6f855",
+  "resolution_status": "unique",
+  "provenance": {
+    "source_files": [
+      "e37d538bb0e32bc3c59172cb545ef4b8.json"
+    ],
+    "record_count": 1,
+    "minimum_content_similarity": 1.0
+  }
+}

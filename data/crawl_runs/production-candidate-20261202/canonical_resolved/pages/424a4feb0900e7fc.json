@@ -1,0 +1,198 @@
+{
+  "aliases": [],
+  "site": {
+    "name": "Suma Soft",
+    "homepage_url": "https://www.sumasoft.com/"
+  },
+  "navigation_path": [],
+  "navigation_paths": [],
+  "navigation_status": "not_derived",
+  "page": {
+    "url": "https://www.sumasoft.com/history",
+    "canonical_url": "https://www.sumasoft.com/history",
+    "canonical_url_source": "html",
+    "title": "Suma Soft History - Milestones, Updates & Growth Journey",
+    "description": "Explore Suma Soft history—key updates, achievements, and innovations that shaped our journey. Stay informed with the latest developments and milestones.",
+    "category": "History",
+    "subcategory": null,
+    "content": {
+      "sections": [
+        {
+          "heading": "History",
+          "level": 1,
+          "content": "Helping Businesses to Reimagine Their Digital Prosperity For Over 20 Years.\n\n2000\n\nFounded under the able guidance of Mr. Pramod Naralkar & Mr. Surendra Brahme with a potential focus on IT & ITES services.\n\n2002\n\nGained first overseas customer: A US-based subscription management company worth $1 million. Moved its operations to a 25000 sqft state-of-the-art business complex.\n\n2003\n\nAchieved first ISO 9001 Certification for high-class Quality Management System.\n\n2005\n\nAchieved first BS7799 Security Standard Certificate which was later converted to ISO 27001 certification, that is awarded for following the best practices in Information Security Management.\n\n2006\n\nEntered the non-banking finance company (NBFC) market in India.\n\n2007\n\nStarted serving the US logistics industry for document collection, track, and trace.\n\n2012\n\nBecame Indian Computer Emergency Response Team, CERT-IN empanelled provider for IT Security Audit Solutions. Also started ITRSM (Information Technology Risk & Software Management) services.\n\n2013\n\nStarted catering to the mortgage industry for US markets. Undertook loan origination and loan servicing, underwriting, and post-closing audit.\n\n2015\n\nAchieved Standardisation Testing & Quality Certification (STQC) Empanelment from the Department of Electronics & Information Technology(DeitY) and Government of India. Completed 16 years of working with the leading logistics & supply chain companies in the US, Banks & mortgage industry in the USA & NBFC alongside ITES companies in India.\n\n2018\n\nExpanded mortgage, loan processing, and logistics services to achieve significant growth. Employee strength grew to 1300+ employees. Launched additional delivery centers at Nashik & Coimbatore to improve availability & expand geographic footprint. Expanded software development offerings to include .NET, ROR, SharePoint, MS Dynamics, and cross-platform mobile development services.\n\n2020\n\nCelebrated 20 years of helping our precious clients in their digital transformation journey. We entered into the education industry to support E-learning platforms and software tools. Employee strength grew to 2000+ employees.",
+          "subsections": []
+        }
+      ]
+    },
+    "links": [],
+    "images": [
+      {
+        "url": "https://www.sumasoft.com/wp-content/uploads/2025/07/new-suma-center-footer-scaled-e1792061650802.webp",
+        "alt": "new suma-center-footer",
+        "title": null
+      },
+      {
+        "url": "https://www.sumasoft.com/wp-content/uploads/2021/12/IMG-20211217-WA0027.png.webp",
+        "alt": "India HQ, Pune",
+        "title": null
+      },
+      {
+        "url": "https://www.sumasoft.com/wp-content/uploads/2021/09/VN-GS.jpg.webp",
+        "alt": "Suma Soft, Pune",
+        "title": null
+      },
+      {
+        "url": "https://www.sumasoft.com/wp-content/uploads/2021/12/1-e1792061691584.jpg",
+        "alt": "suma soft",
+        "title": null
+      },
+      {
+        "url": "https://www.sumasoft.com/wp-content/uploads/2021/12/IMG-20211217-WA0027-1-e1792061704414.png",
+        "alt": "Suma Soft, Mumbai",
+        "title": null
+      }
+    ],
+    "tables": [],
+    "relationships": {
+      "related_content": []
+    },
+    "structured_metadata": {
+      "json_ld": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "WebPage",
+              "@id": "https://www.sumasoft.com/history/",
+              "url": "https://www.sumasoft.com/history/",
+              "name": "Suma Soft History - Milestones, Updates & Growth Journey",
+              "isPartOf": {
+                "@id": "https://www.sumasoft.com/#website"
+              },
+              "primaryImageOfPage": {
+                "@id": "https://www.sumasoft.com/history/#primaryimage"
+              },
+              "image": {
+                "@id": "https://www.sumasoft.com/history/#primaryimage"
+              },
+              "thumbnailUrl": "https://www.sumasoft.com/wp-content/uploads/2025/07/new-suma-center-footer-scaled-e1792061650802.webp",
+              "datePublished": "2020-12-24T10:49:27+00:00",
+              "dateModified": "2026-10-15T11:01:43+00:00",
+              "description": "Explore Suma Soft history—key updates, achievements, and innovations that shaped our journey. Stay informed with the latest developments and milestones.",
+              "breadcrumb": {
+                "@id": "https://www.sumasoft.com/history/#breadcrumb"
+              },
+              "inLanguage": "en-US",
+              "potentialAction": [
+                {
+                  "@type": "ReadAction",
+                  "target": [
+                    "https://www.sumasoft.com/history/"
+                  ]
+                }
+              ]
+            },
+            {
+              "@type": "ImageObject",
+              "inLanguage": "en-US",
+              "@id": "https://www.sumasoft.com/history/#primaryimage",
+              "url": "https://www.sumasoft.com/wp-content/uploads/2025/07/new-suma-center-footer-scaled-e1792061650802.webp",
+              "contentUrl": "https://www.sumasoft.com/wp-content/uploads/2025/07/new-suma-center-footer-scaled-e1792061650802.webp",
+              "width": 220,
+              "height": 149
+            },
+            {
+              "@type": "BreadcrumbList",
+              "@id": "https://www.sumasoft.com/history/#breadcrumb",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "History",
+                  "item": "https://www.sumasoft.com/history/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "History"
+                }
+              ]
+            },
+            {
+              "@type": "WebSite",
+              "@id": "https://www.sumasoft.com/#website",
+              "url": "https://www.sumasoft.com/",
+              "name": "Suma Soft",
+              "description": "Reimagining Digital Prosperity",
+              "publisher": {
+                "@id": "https://www.sumasoft.com/#organization"
+              },
+              "potentialAction": [
+                {
+                  "@type": "SearchAction",
+                  "target": {
+                    "@type": "EntryPoint",
+                    "urlTemplate": "https://www.sumasoft.com/?s={search_term_string}"
+                  },
+                  "query-input": {
+                    "@type": "PropertyValueSpecification",
+                    "valueRequired": true,
+                    "valueName": "search_term_string"
+                  }
+                }
+              ],
+              "inLanguage": "en-US"
+            },
+            {
+              "@type": "Organization",
+              "@id": "https://www.sumasoft.com/#organization",
+              "name": "Suma Soft",
+              "url": "https://www.sumasoft.com/",
+              "logo": {
+                "@type": "ImageObject",
+                "inLanguage": "en-US",
+                "@id": "https://www.sumasoft.com/#/schema/logo/image/",
+                "url": "https://www.sumasoft.com/wp-content/uploads/2021/02/suma-soft-logo-1.png",
+                "contentUrl": "https://www.sumasoft.com/wp-content/uploads/2021/02/suma-soft-logo-1.png",
+                "width": 842,
+                "height": 446,
+                "caption": "Suma Soft"
+              },
+              "image": {
+                "@id": "https://www.sumasoft.com/#/schema/logo/image/"
+              },
+              "sameAs": [
+                "https://www.facebook.com/SumaSoftPvtLtd/",
+                "https://x.com/SumaSoftPvtLtd",
+                "https://www.instagram.com/sumasoftpvtlimited/",
+                "https://www.linkedin.com/company/suma-soft-pvt-ltd/",
+                "https://www.youtube.com/c/SumaSoft1"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "extraction_metadata": {
+      "fetch_method": "requests",
+      "http_status": 200,
+      "scraped_at": "2026-12-02T06:28:19.995763",
+      "fallback_reason": null,
+      "response_length": 403554,
+      "extracted_text_length": 2143,
+      "content_selection_strategy": "page_elementor"
+    }
+  },
+  "preferred_url": "https://www.sumasoft.com/history",
+  "schema_version": "2.0",
+  "page_id": "424a4feb0900e7fc",
+  "resolution_status": "unique",
+  "provenance": {
+    "source_files": [
+      "45b88c3ed8b0ac5a2bef48d36714a4d6.json"
+    ],
+    "record_count": 1,
+    "minimum_content_similarity": 1.0
+  }
+}

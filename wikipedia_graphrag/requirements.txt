@@ -1,0 +1,4 @@
+# Install only in this project's isolated virtual environment.
+graphrag
+streamlit
+requests

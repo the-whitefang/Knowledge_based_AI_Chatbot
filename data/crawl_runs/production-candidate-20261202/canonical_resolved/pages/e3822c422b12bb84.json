@@ -1,0 +1,241 @@
+{
+  "aliases": [
+    "https://www.sumasoft.com/blogs/bpm-services/7-ways-a-coo-can-save-upto-50-of-your-operation-cost-with-a-logistics-business-process-outsourcing-partner"
+  ],
+  "site": {
+    "name": "Suma Soft",
+    "homepage_url": "https://www.sumasoft.com/"
+  },
+  "navigation_path": [],
+  "navigation_paths": [],
+  "navigation_status": "not_derived",
+  "page": {
+    "url": "https://www.sumasoft.com/blogs/bpm-services/reduce-operation-cost-by-half-with-logistics-bpo-partner",
+    "canonical_url": "https://www.sumasoft.com/blogs/bpm-services/reduce-operation-cost-by-half-with-logistics-bpo-partner",
+    "canonical_url_source": "html",
+    "title": "Save Cost With Logistics and Supply Chain Management Services",
+    "description": "Outsourcing Logistics and Supply Chain Management Services help in cost reduction, advanced business processes, and operational efficiency. Know How.",
+    "category": "Blogs",
+    "subcategory": "Bpm Services",
+    "content": {
+      "sections": [
+        {
+          "heading": "7 ways a COO can save upto 50% of your operation cost with a Logistics Business Process Outsourcing partner!",
+          "level": 1,
+          "content": "Logistics Business Process Outsourcing companies increase business benefits by providing cost-efficient solutions. Certain key Advantages of outsourcing Logistics and Supply Chain Management Services include cost reduction, advanced business processes, improved delivery models, and operational efficiency.",
+          "subsections": [
+            {
+              "heading": "7 ways a COO can save upto 50% of your operation cost with a Logistics Business Process Outsourcing partner!",
+              "level": 4,
+              "content": "Reduce 50% cost of custom documentation & track and trace services with an expert Logistics BPO provider.\n\nSignificant increase in productivity of in-house employees by 2X and focus on core capabilities\n\nTechnology cost invested in a BPO can be reduced by 70% because of outsourcing.\n\nWorking during client’s night hours help provide maximum back office support coverage hence reducing TAT.\n\nA BPO partner that uses a work force management tool gives an extra competitive edge.\n\nPartnering with an experienced BPO provider that has catered to various global companies belonging to different industry verticals helps increase productivity just like outsourcing Logistics and Supply Chain Management Services do.\n\nOutsourcing to an ISO 27001 and 9001 certified BPO partner which gives importance to security, accuracy and quality becomes primary.\n\nSuma Soft helps logistics and Supply Chain companies improve customer service.\n\nThrough back-office documentation services. Logistics companies can save upto 50% cost by outsourcing their logistics BPO services. Suma Soft has been delivering cost effective BPO solution for 20+ years.",
+              "subsections": []
+            }
+          ]
+        }
+      ]
+    },
+    "links": [],
+    "images": [],
+    "tables": [],
+    "relationships": {
+      "related_content": []
+    },
+    "structured_metadata": {
+      "json_ld": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "Article",
+              "@id": "https://www.sumasoft.com/blogs/bpm-services/reduce-operation-cost-by-half-with-logistics-bpo-partner/#article",
+              "isPartOf": {
+                "@id": "https://www.sumasoft.com/blogs/bpm-services/reduce-operation-cost-by-half-with-logistics-bpo-partner/"
+              },
+              "author": {
+                "name": "Abhishek Shinde",
+                "@id": "https://www.sumasoft.com/#/schema/person/11f4aeb8944c0bb779862a0d71996cb7"
+              },
+              "headline": "7 ways a COO can save upto 50% of your operation cost with a Logistics Business Process Outsourcing partner!",
+              "datePublished": "2022-10-23T07:19:31+00:00",
+              "dateModified": "2025-09-02T09:14:27+00:00",
+              "mainEntityOfPage": {
+                "@id": "https://www.sumasoft.com/blogs/bpm-services/reduce-operation-cost-by-half-with-logistics-bpo-partner/"
+              },
+              "wordCount": 230,
+              "publisher": {
+                "@id": "https://www.sumasoft.com/#organization"
+              },
+              "image": {
+                "@id": "https://www.sumasoft.com/blogs/bpm-services/reduce-operation-cost-by-half-with-logistics-bpo-partner/#primaryimage"
+              },
+              "thumbnailUrl": "https://www.sumasoft.com/wp-content/uploads/2022/10/7-ways-a-COO-can-save-upto-50-of-your-operation-cost-with-a-Logistics-Business-Process-Outsourcing-partner-1.webp",
+              "articleSection": [
+                "BPM Services"
+              ],
+              "inLanguage": "en-US"
+            },
+            {
+              "@type": "WebPage",
+              "@id": "https://www.sumasoft.com/blogs/bpm-services/reduce-operation-cost-by-half-with-logistics-bpo-partner/",
+              "url": "https://www.sumasoft.com/blogs/bpm-services/reduce-operation-cost-by-half-with-logistics-bpo-partner/",
+              "name": "Save Cost With Logistics and Supply Chain Management Services",
+              "isPartOf": {
+                "@id": "https://www.sumasoft.com/#website"
+              },
+              "primaryImageOfPage": {
+                "@id": "https://www.sumasoft.com/blogs/bpm-services/reduce-operation-cost-by-half-with-logistics-bpo-partner/#primaryimage"
+              },
+              "image": {
+                "@id": "https://www.sumasoft.com/blogs/bpm-services/reduce-operation-cost-by-half-with-logistics-bpo-partner/#primaryimage"
+              },
+              "thumbnailUrl": "https://www.sumasoft.com/wp-content/uploads/2022/10/7-ways-a-COO-can-save-upto-50-of-your-operation-cost-with-a-Logistics-Business-Process-Outsourcing-partner-1.webp",
+              "datePublished": "2022-10-23T07:19:31+00:00",
+              "dateModified": "2025-09-02T09:14:27+00:00",
+              "description": "Outsourcing Logistics and Supply Chain Management Services help in cost reduction, advanced business processes, and operational efficiency. Know How.",
+              "breadcrumb": {
+                "@id": "https://www.sumasoft.com/blogs/bpm-services/reduce-operation-cost-by-half-with-logistics-bpo-partner/#breadcrumb"
+              },
+              "inLanguage": "en-US",
+              "potentialAction": [
+                {
+                  "@type": "ReadAction",
+                  "target": [
+                    "https://www.sumasoft.com/blogs/bpm-services/reduce-operation-cost-by-half-with-logistics-bpo-partner/"
+                  ]
+                }
+              ]
+            },
+            {
+              "@type": "ImageObject",
+              "inLanguage": "en-US",
+              "@id": "https://www.sumasoft.com/blogs/bpm-services/reduce-operation-cost-by-half-with-logistics-bpo-partner/#primaryimage",
+              "url": "https://www.sumasoft.com/wp-content/uploads/2022/10/7-ways-a-COO-can-save-upto-50-of-your-operation-cost-with-a-Logistics-Business-Process-Outsourcing-partner-1.webp",
+              "contentUrl": "https://www.sumasoft.com/wp-content/uploads/2022/10/7-ways-a-COO-can-save-upto-50-of-your-operation-cost-with-a-Logistics-Business-Process-Outsourcing-partner-1.webp",
+              "width": 690,
+              "height": 808,
+              "caption": "7-ways-a-COO-can-save-upto-50-of-your-operation-cost-with-a-Logistics-Business-Process-Outsourcing-partner"
+            },
+            {
+              "@type": "BreadcrumbList",
+              "@id": "https://www.sumasoft.com/blogs/bpm-services/reduce-operation-cost-by-half-with-logistics-bpo-partner/#breadcrumb",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "7 ways a COO can save upto 50% of your operation cost with a Logistics Business Process Outsourcing partner!",
+                  "item": "https://www.sumasoft.com/blogs/bpm-services/reduce-operation-cost-by-half-with-logistics-bpo-partner/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "Blogs",
+                  "item": "https://www.sumasoft.com/blogs/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 3,
+                  "name": "BPM Services",
+                  "item": "https://www.sumasoft.com/category/blogs/bpm-services/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 4,
+                  "name": "7 ways a COO can save upto 50% of your operation cost with a Logistics Business Process Outsourcing partner!"
+                }
+              ]
+            },
+            {
+              "@type": "WebSite",
+              "@id": "https://www.sumasoft.com/#website",
+              "url": "https://www.sumasoft.com/",
+              "name": "Suma Soft",
+              "description": "Reimagining Digital Prosperity",
+              "publisher": {
+                "@id": "https://www.sumasoft.com/#organization"
+              },
+              "potentialAction": [
+                {
+                  "@type": "SearchAction",
+                  "target": {
+                    "@type": "EntryPoint",
+                    "urlTemplate": "https://www.sumasoft.com/?s={search_term_string}"
+                  },
+                  "query-input": {
+                    "@type": "PropertyValueSpecification",
+                    "valueRequired": true,
+                    "valueName": "search_term_string"
+                  }
+                }
+              ],
+              "inLanguage": "en-US"
+            },
+            {
+              "@type": "Organization",
+              "@id": "https://www.sumasoft.com/#organization",
+              "name": "Suma Soft",
+              "url": "https://www.sumasoft.com/",
+              "logo": {
+                "@type": "ImageObject",
+                "inLanguage": "en-US",
+                "@id": "https://www.sumasoft.com/#/schema/logo/image/",
+                "url": "https://www.sumasoft.com/wp-content/uploads/2021/02/suma-soft-logo-1.png",
+                "contentUrl": "https://www.sumasoft.com/wp-content/uploads/2021/02/suma-soft-logo-1.png",
+                "width": 842,
+                "height": 446,
+                "caption": "Suma Soft"
+              },
+              "image": {
+                "@id": "https://www.sumasoft.com/#/schema/logo/image/"
+              },
+              "sameAs": [
+                "https://www.facebook.com/SumaSoftPvtLtd/",
+                "https://x.com/SumaSoftPvtLtd",
+                "https://www.instagram.com/sumasoftpvtlimited/",
+                "https://www.linkedin.com/company/suma-soft-pvt-ltd/",
+                "https://www.youtube.com/c/SumaSoft1"
+              ]
+            },
+            {
+              "@type": "Person",
+              "@id": "https://www.sumasoft.com/#/schema/person/11f4aeb8944c0bb779862a0d71996cb7",
+              "name": "Abhishek Shinde",
+              "image": {
+                "@type": "ImageObject",
+                "inLanguage": "en-US",
+                "@id": "https://secure.gravatar.com/avatar/e519cf01d090e96bb1c98f0a5de912f2545391c110e9aeecfa00ce1f3feed355?s=96&d=mm&r=g",
+                "url": "https://secure.gravatar.com/avatar/e519cf01d090e96bb1c98f0a5de912f2545391c110e9aeecfa00ce1f3feed355?s=96&d=mm&r=g",
+                "contentUrl": "https://secure.gravatar.com/avatar/e519cf01d090e96bb1c98f0a5de912f2545391c110e9aeecfa00ce1f3feed355?s=96&d=mm&r=g",
+                "caption": "Abhishek Shinde"
+              },
+              "sameAs": [
+                "https://staging.sumasoft.com"
+              ],
+              "url": "https://www.sumasoft.com/author/controller/"
+            }
+          ]
+        }
+      ]
+    },
+    "extraction_metadata": {
+      "fetch_method": "requests",
+      "http_status": 200,
+      "scraped_at": "2026-12-02T06:37:24.576236",
+      "fallback_reason": null,
+      "response_length": 390961,
+      "extracted_text_length": 1436,
+      "content_selection_strategy": "page_elementor"
+    }
+  },
+  "preferred_url": "https://www.sumasoft.com/blogs/bpm-services/reduce-operation-cost-by-half-with-logistics-bpo-partner",
+  "schema_version": "2.0",
+  "page_id": "e3822c422b12bb84",
+  "resolution_status": "merged_equivalent",
+  "provenance": {
+    "source_files": [
+      "4d49480b6d11a5e962d142b5dc1fe997.json",
+      "cb7a3bc61fe0fbba421d67576851e996.json"
+    ],
+    "record_count": 2,
+    "minimum_content_similarity": 1.0
+  }
+}

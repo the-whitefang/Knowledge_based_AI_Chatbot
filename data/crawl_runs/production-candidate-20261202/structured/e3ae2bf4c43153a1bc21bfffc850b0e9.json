@@ -1,0 +1,382 @@
+{
+  "url": "https://www.sumasoft.com/case-studies/suma-soft-optimizes-it-asset-management-for-a-global-manufacturing-leader",
+  "title": "ServiceNow ITAM | Automating and Enhancing IT Asset Management Efficiency",
+  "canonical_url": "https://www.sumasoft.com/case-studies/suma-soft-optimizes-it-asset-management-for-a-global-manufacturing-leader",
+  "canonical_url_source": "html",
+  "meta_description": "Gain real-time visibility into your IT assets and improve control with Suma Soft's ServiceNow ITAM solutions. Improve asset visibility, automate workflows, and reduce IT spending.",
+  "category": "Case Studies",
+  "subcategory": "Suma Soft Optimizes It Asset Management For A Global Manufacturing Leader",
+  "sections": [
+    {
+      "heading": "Suma Soft Optimizes IT Asset Management for a Global Manufacturing Leader",
+      "level": 1,
+      "content": "",
+      "subsections": [
+        {
+          "heading": "Client's Background",
+          "level": 2,
+          "content": "The client is a global leader in manufacturing, with operations in over 25 countries and a workforce exceeding 50,000. Their sophisticated IT ecosystem is the backbone of their operations, encompassing thousands of hardware devices, a diverse portfolio of software licenses, and a robust suite of cloud services.",
+          "subsections": []
+        },
+        {
+          "heading": "Challenges",
+          "level": 2,
+          "content": "Secure IT Infrastructure: Maintaining a cohesive and secure IT infrastructure across numerous geographical locations.",
+          "subsections": [
+            {
+              "heading": "Secure IT Infrastructure:",
+              "level": 3,
+              "content": "Asset Lifecycle: Managing the lifecycle of thousands of hardware devices and software licenses.",
+              "subsections": []
+            },
+            {
+              "heading": "Asset Lifecycle:",
+              "level": 3,
+              "content": "Seamless Integration : Ensuring diverse cloud services' seamless integration and optimal performance.",
+              "subsections": []
+            },
+            {
+              "heading": "Seamless Integration :",
+              "level": 3,
+              "content": "Communication Challenges: The large workforce scale and the company's geographical spread can lead to communication challenges.",
+              "subsections": []
+            },
+            {
+              "heading": "Communication Challenges:",
+              "level": 3,
+              "content": "Security Protocols : Maintaining up-to-date security protocols across all devices and locations.",
+              "subsections": []
+            },
+            {
+              "heading": "Security Protocols :",
+              "level": 3,
+              "content": "",
+              "subsections": []
+            }
+          ]
+        },
+        {
+          "heading": "Project Requirements",
+          "level": 2,
+          "content": "Track IT Assets: Build an accurate count for all IT assets on a single source, including hardware, software, and cloud services.",
+          "subsections": [
+            {
+              "heading": "Track IT Assets:",
+              "level": 3,
+              "content": "Holistic View of IT Assets: Real-time visibility and insights into asset utilization, location, and status.",
+              "subsections": []
+            },
+            {
+              "heading": "Holistic View of IT Assets:",
+              "level": 3,
+              "content": "Streamlined Process: Streamline asset-related processes with automated workflows, such as procurement, deployment, and decommissioning.",
+              "subsections": []
+            },
+            {
+              "heading": "Streamlined Process:",
+              "level": 3,
+              "content": "Compliance: Ensure compliance with software vendor agreements and industry regulations.",
+              "subsections": []
+            },
+            {
+              "heading": "Compliance:",
+              "level": 3,
+              "content": "Cost Reduction: Reduce IT spending by eliminating redundant or underutilized assets.",
+              "subsections": []
+            },
+            {
+              "heading": "Cost Reduction:",
+              "level": 3,
+              "content": "Complete Control: Establish strong controls and audit trails for all IT assets.",
+              "subsections": []
+            },
+            {
+              "heading": "Complete Control:",
+              "level": 3,
+              "content": "",
+              "subsections": []
+            }
+          ]
+        },
+        {
+          "heading": "ServiceNow Solution",
+          "level": 2,
+          "content": "",
+          "subsections": []
+        },
+        {
+          "heading": "Solution & Implementation Suma Soft deployed ServiceNow ITAM, leveraging:",
+          "level": 2,
+          "content": "Hardware Asset Management (HAM): Discover and track all hardware assets, including servers, desktops, laptops, and mobile devices, achieving accuracy in hardware asset tracking within 3 months.",
+          "subsections": [
+            {
+              "heading": "Hardware Asset Management (HAM):",
+              "level": 3,
+              "content": "Software Asset Management (SAM) : Monitors software licenses, identifies underutilized software, and optimizes software spending, reducing software licensing costs by 15% in the first year.",
+              "subsections": []
+            },
+            {
+              "heading": "Software Asset Management (SAM) :",
+              "level": 3,
+              "content": "Automated Workflows: Streamline asset lifecycle management through automated processes, reducing procurement time by 20% and deployment time by 30%.",
+              "subsections": []
+            },
+            {
+              "heading": "Automated Workflows:",
+              "level": 3,
+              "content": "Dashboards and Reporting: Provide real-time visibility into asset utilization, compliance, and costs, enabling data-driven decisions and proactive asset management.",
+              "subsections": []
+            },
+            {
+              "heading": "Dashboards and Reporting:",
+              "level": 3,
+              "content": "Integrations: Provide Integrate with other IT systems, such as procurement, finance, and ITSM, for seamless data flow and enhanced efficiency.",
+              "subsections": []
+            },
+            {
+              "heading": "Integrations:",
+              "level": 3,
+              "content": "",
+              "subsections": []
+            },
+            {
+              "heading": "Business Impact & Results Within six months, the client achieved:",
+              "level": 3,
+              "content": "70% accuracy in IT asset inventory, establishing a single source of truth.",
+              "subsections": [
+                {
+                  "heading": "70% accuracy in IT asset inventory, establishing a single source of truth.",
+                  "level": 4,
+                  "content": "15% reduction in asset-related support tickets due to improved visibility.",
+                  "subsections": []
+                },
+                {
+                  "heading": "15% reduction in asset-related support tickets due to improved visibility.",
+                  "level": 4,
+                  "content": "40% decrease in manual effort through automated asset lifecycle processes.",
+                  "subsections": []
+                },
+                {
+                  "heading": "40% decrease in manual effort through automated asset lifecycle processes.",
+                  "level": 4,
+                  "content": "60% improvement in software license compliance, minimizing audit risks.",
+                  "subsections": []
+                },
+                {
+                  "heading": "60% improvement in software license compliance, minimizing audit risks.",
+                  "level": 4,
+                  "content": "12% reduction in IT spending through optimized asset utilization and license management.",
+                  "subsections": []
+                },
+                {
+                  "heading": "12% reduction in IT spending through optimized asset utilization and license management.",
+                  "level": 4,
+                  "content": "By implementing ServiceNow ITAM, the manufacturer gained control over its IT asset landscape, optimized spending, and strengthened compliance—driving operational efficiency and supporting business growth.",
+                  "subsections": []
+                }
+              ]
+            },
+            {
+              "heading": "Our Other Case Studies",
+              "level": 3,
+              "content": "",
+              "subsections": [
+                {
+                  "heading": "Let's Create Prosperity For Us And Brighter Future Together",
+                  "level": 5,
+                  "content": "",
+                  "subsections": [
+                    {
+                      "heading": "We focus on the IT solutions, so you can focus on your business. See what we can do for you today!",
+                      "level": 6,
+                      "content": "Let's Connect !",
+                      "subsections": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "text": "ServiceNow ITAM,",
+      "url": "https://www.sumasoft.com/business-services/servicenow-itsm-implementation-services"
+    },
+    {
+      "text": "Let's Connect !",
+      "url": "https://www.sumasoft.com/contact-us"
+    }
+  ],
+  "images": [
+    {
+      "url": "https://www.sumasoft.com/wp-content/uploads/2025/04/male-worker-factory.webp",
+      "alt": "Client’s Background",
+      "title": null
+    },
+    {
+      "url": "https://www.sumasoft.com/wp-content/uploads/2025/04/happy-mature-company-manager-handshaking-with-worker-while-visiting-factory-plant.webp",
+      "alt": "Project-Requirements",
+      "title": null
+    },
+    {
+      "url": "https://www.sumasoft.com/wp-content/uploads/2025/04/Untitled-380-x-256-px.webp",
+      "alt": "Project-Requirements",
+      "title": null
+    },
+    {
+      "url": "https://www.sumasoft.com/wp-content/uploads/2025/04/programming-language-notebook-used-by-server-room-it-experts-close-up.webp",
+      "alt": "Solution",
+      "title": null
+    },
+    {
+      "url": "https://www.sumasoft.com/wp-content/uploads/2025/04/quality-assurance-concept-businessman-use-laptop-with-high-quality-assurance-mark-iso-certification-standardization-concept-certificate-approval-compliance-requirements.webp",
+      "alt": "solutions",
+      "title": null
+    },
+    {
+      "url": "https://www.sumasoft.com/wp-content/uploads/2025/04/ambitious-leader-works-office-infographics-reports-setting-objectives.webp",
+      "alt": "Solution",
+      "title": null
+    }
+  ],
+  "tables": [],
+  "relationships": {
+    "related_content": []
+  },
+  "structured_metadata": {
+    "json_ld": [
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebPage",
+            "@id": "https://www.sumasoft.com/case-studies/suma-soft-optimizes-it-asset-management-for-a-global-manufacturing-leader/",
+            "url": "https://www.sumasoft.com/case-studies/suma-soft-optimizes-it-asset-management-for-a-global-manufacturing-leader/",
+            "name": "ServiceNow ITAM | Automating and Enhancing IT Asset Management Efficiency",
+            "isPartOf": {
+              "@id": "https://www.sumasoft.com/#website"
+            },
+            "primaryImageOfPage": {
+              "@id": "https://www.sumasoft.com/case-studies/suma-soft-optimizes-it-asset-management-for-a-global-manufacturing-leader/#primaryimage"
+            },
+            "image": {
+              "@id": "https://www.sumasoft.com/case-studies/suma-soft-optimizes-it-asset-management-for-a-global-manufacturing-leader/#primaryimage"
+            },
+            "thumbnailUrl": "https://www.sumasoft.com/wp-content/uploads/2025/04/automated-robotic-systems-enhance-manufacturing-smart-warehouses.webp",
+            "datePublished": "2025-04-10T11:53:14+00:00",
+            "dateModified": "2025-05-16T06:54:35+00:00",
+            "description": "Gain real-time visibility into your IT assets and improve control with Suma Soft's ServiceNow ITAM solutions. Improve asset visibility, automate workflows, and reduce IT spending.",
+            "breadcrumb": {
+              "@id": "https://www.sumasoft.com/case-studies/suma-soft-optimizes-it-asset-management-for-a-global-manufacturing-leader/#breadcrumb"
+            },
+            "inLanguage": "en-US",
+            "potentialAction": [
+              {
+                "@type": "ReadAction",
+                "target": [
+                  "https://www.sumasoft.com/case-studies/suma-soft-optimizes-it-asset-management-for-a-global-manufacturing-leader/"
+                ]
+              }
+            ]
+          },
+          {
+            "@type": "ImageObject",
+            "inLanguage": "en-US",
+            "@id": "https://www.sumasoft.com/case-studies/suma-soft-optimizes-it-asset-management-for-a-global-manufacturing-leader/#primaryimage",
+            "url": "https://www.sumasoft.com/wp-content/uploads/2025/04/automated-robotic-systems-enhance-manufacturing-smart-warehouses.webp",
+            "contentUrl": "https://www.sumasoft.com/wp-content/uploads/2025/04/automated-robotic-systems-enhance-manufacturing-smart-warehouses.webp",
+            "width": 887,
+            "height": 497
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://www.sumasoft.com/case-studies/suma-soft-optimizes-it-asset-management-for-a-global-manufacturing-leader/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Portfolios",
+                "item": "https://www.sumasoft.com/portfolios/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Case Studies",
+                "item": "https://www.sumasoft.com/case-studies/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "Suma Soft Optimizes IT Asset Management for a Global Manufacturing Leader"
+              }
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://www.sumasoft.com/#website",
+            "url": "https://www.sumasoft.com/",
+            "name": "Suma Soft",
+            "description": "Reimagining Digital Prosperity",
+            "publisher": {
+              "@id": "https://www.sumasoft.com/#organization"
+            },
+            "potentialAction": [
+              {
+                "@type": "SearchAction",
+                "target": {
+                  "@type": "EntryPoint",
+                  "urlTemplate": "https://www.sumasoft.com/?s={search_term_string}"
+                },
+                "query-input": {
+                  "@type": "PropertyValueSpecification",
+                  "valueRequired": true,
+                  "valueName": "search_term_string"
+                }
+              }
+            ],
+            "inLanguage": "en-US"
+          },
+          {
+            "@type": "Organization",
+            "@id": "https://www.sumasoft.com/#organization",
+            "name": "Suma Soft",
+            "url": "https://www.sumasoft.com/",
+            "logo": {
+              "@type": "ImageObject",
+              "inLanguage": "en-US",
+              "@id": "https://www.sumasoft.com/#/schema/logo/image/",
+              "url": "https://www.sumasoft.com/wp-content/uploads/2021/02/suma-soft-logo-1.png",
+              "contentUrl": "https://www.sumasoft.com/wp-content/uploads/2021/02/suma-soft-logo-1.png",
+              "width": 842,
+              "height": 446,
+              "caption": "Suma Soft"
+            },
+            "image": {
+              "@id": "https://www.sumasoft.com/#/schema/logo/image/"
+            },
+            "sameAs": [
+              "https://www.facebook.com/SumaSoftPvtLtd/",
+              "https://x.com/SumaSoftPvtLtd",
+              "https://www.instagram.com/sumasoftpvtlimited/",
+              "https://www.linkedin.com/company/suma-soft-pvt-ltd/",
+              "https://www.youtube.com/c/SumaSoft1"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "metadata": {
+    "fetch_method": "requests",
+    "http_status": 200,
+    "scraped_at": "2026-12-02T06:23:05.015113",
+    "fallback_reason": null,
+    "response_length": 420696,
+    "extracted_text_length": 2904,
+    "content_selection_strategy": "page_elementor"
+  }
+}

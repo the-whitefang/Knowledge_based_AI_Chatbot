@@ -1,0 +1,248 @@
+{
+  "aliases": [],
+  "site": {
+    "name": "Suma Soft",
+    "homepage_url": "https://www.sumasoft.com/"
+  },
+  "navigation_path": [],
+  "navigation_paths": [],
+  "navigation_status": "not_derived",
+  "page": {
+    "url": "https://www.sumasoft.com/case-studies/learn-how-suma-soft-helped-a-hedge-fund-advisory-group-with-python-services",
+    "canonical_url": "https://www.sumasoft.com/case-studies/learn-how-suma-soft-helped-a-hedge-fund-advisory-group-with-python-services",
+    "canonical_url_source": "html",
+    "title": "Case Study | Suma Soft | Open Source Mobile App Development Services",
+    "description": "Here is a case study on how Suma Soft Open Source Mobile App Development Services And Python services helped a hedge-fund advisory group to develop a scalable solution",
+    "category": "Case Studies",
+    "subcategory": "Learn How Suma Soft Helped A Hedge Fund Advisory Group With Python Services",
+    "content": {
+      "sections": [
+        {
+          "heading": "Financial Investment",
+          "level": 1,
+          "content": "Learn how Suma Soft helped a hedge-fund advisory group with Python services.",
+          "subsections": [
+            {
+              "heading": "Client’s Background",
+              "level": 4,
+              "content": "Client is a well-known Financial Investment consulting group formed in 1996, which invests in emerging markets with a strong focus on USA.",
+              "subsections": []
+            },
+            {
+              "heading": "Project Requirements",
+              "level": 4,
+              "content": "With a growing customer base, the client was facing the following challenges and looking for a partner who can help them develop a scalable solution to overcome the obstacles\n\nManually producing one page fund report was getting difficult\n\nNeeded a service providing scalability\n\nAlong with a user-friendly content management system",
+              "subsections": []
+            },
+            {
+              "heading": "Solution",
+              "level": 4,
+              "content": "Suma Soft’s Python experts understood the client's business requirement that helped design and develop an enterprise level CMS for their in-house fund management processes. The Portal included..\n\nSuccessfully converted HTML documents into PDF format​\n\nDatabase report generation​\n\nBarcode generation for transactions​\n\nA printout structure was produced that could be saved in a file and/or rendered by one of the front-end drivers to screen, printer, HTML, PDF etc.​\n\nPerform search operations using product catalogues​",
+              "subsections": []
+            },
+            {
+              "heading": "Our Other Case Studies",
+              "level": 3,
+              "content": "",
+              "subsections": []
+            },
+            {
+              "heading": "Let's Create Prosperity For Us And Brighter Future Together",
+              "level": 2,
+              "content": "We focus on the IT solutions, so you can focus on your business. See what we can do for you today!\n\nLet's Connect !",
+              "subsections": []
+            }
+          ]
+        }
+      ]
+    },
+    "links": [
+      {
+        "text": "Let's Connect !",
+        "url": "https://www.sumasoft.com/contact-us"
+      }
+    ],
+    "images": [
+      {
+        "url": "https://www.sumasoft.com/wp-content/uploads/2020/12/Client-background-2.webp",
+        "alt": "Client-background-2",
+        "title": null
+      },
+      {
+        "url": "https://www.sumasoft.com/wp-content/uploads/2020/12/project-requirement-1-3.webp",
+        "alt": "project-requirement-1-3",
+        "title": null
+      },
+      {
+        "url": "https://www.sumasoft.com/wp-content/uploads/2020/12/project-requirement-2-2.webp",
+        "alt": "project-requirement-2-2",
+        "title": null
+      },
+      {
+        "url": "https://www.sumasoft.com/wp-content/uploads/2020/12/Solution-large-image-4.webp",
+        "alt": "Solution-large-image-4",
+        "title": null
+      },
+      {
+        "url": "https://www.sumasoft.com/wp-content/uploads/2020/12/Solution-Small-Size1-1.webp",
+        "alt": "Solution-Small-Size1-1",
+        "title": null
+      },
+      {
+        "url": "https://www.sumasoft.com/wp-content/uploads/2020/12/Solution-Small-Size2-1.webp",
+        "alt": "Solution-Small-Size2-1",
+        "title": null
+      }
+    ],
+    "tables": [],
+    "relationships": {
+      "related_content": []
+    },
+    "structured_metadata": {
+      "json_ld": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "WebPage",
+              "@id": "https://www.sumasoft.com/case-studies/learn-how-suma-soft-helped-a-hedge-fund-advisory-group-with-python-services/",
+              "url": "https://www.sumasoft.com/case-studies/learn-how-suma-soft-helped-a-hedge-fund-advisory-group-with-python-services/",
+              "name": "Case Study | Suma Soft | Open Source Mobile App Development Services",
+              "isPartOf": {
+                "@id": "https://www.sumasoft.com/#website"
+              },
+              "primaryImageOfPage": {
+                "@id": "https://www.sumasoft.com/case-studies/learn-how-suma-soft-helped-a-hedge-fund-advisory-group-with-python-services/#primaryimage"
+              },
+              "image": {
+                "@id": "https://www.sumasoft.com/case-studies/learn-how-suma-soft-helped-a-hedge-fund-advisory-group-with-python-services/#primaryimage"
+              },
+              "thumbnailUrl": "https://www.sumasoft.com/wp-content/uploads/2020/12/businessman-using-tablet-online-banking-exchange-currency-payment-digital-marketing-finance_adobe_express-300x157-1.webp",
+              "datePublished": "2020-12-17T04:26:59+00:00",
+              "dateModified": "2024-05-16T11:35:29+00:00",
+              "description": "Here is a case study on how Suma Soft Open Source Mobile App Development Services And Python services helped a hedge-fund advisory group to develop a scalable solution",
+              "breadcrumb": {
+                "@id": "https://www.sumasoft.com/case-studies/learn-how-suma-soft-helped-a-hedge-fund-advisory-group-with-python-services/#breadcrumb"
+              },
+              "inLanguage": "en-US",
+              "potentialAction": [
+                {
+                  "@type": "ReadAction",
+                  "target": [
+                    "https://www.sumasoft.com/case-studies/learn-how-suma-soft-helped-a-hedge-fund-advisory-group-with-python-services/"
+                  ]
+                }
+              ]
+            },
+            {
+              "@type": "ImageObject",
+              "inLanguage": "en-US",
+              "@id": "https://www.sumasoft.com/case-studies/learn-how-suma-soft-helped-a-hedge-fund-advisory-group-with-python-services/#primaryimage",
+              "url": "https://www.sumasoft.com/wp-content/uploads/2020/12/businessman-using-tablet-online-banking-exchange-currency-payment-digital-marketing-finance_adobe_express-300x157-1.webp",
+              "contentUrl": "https://www.sumasoft.com/wp-content/uploads/2020/12/businessman-using-tablet-online-banking-exchange-currency-payment-digital-marketing-finance_adobe_express-300x157-1.webp",
+              "width": 300,
+              "height": 157,
+              "caption": "businessman-using-tablet-online-banking-exchange-currency-payment-digital-marketing-finance_adobe_express"
+            },
+            {
+              "@type": "BreadcrumbList",
+              "@id": "https://www.sumasoft.com/case-studies/learn-how-suma-soft-helped-a-hedge-fund-advisory-group-with-python-services/#breadcrumb",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Portfolios",
+                  "item": "https://www.sumasoft.com/portfolios/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "Case Studies",
+                  "item": "https://www.sumasoft.com/case-studies/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 3,
+                  "name": "Learn How Suma Soft Helped a Hedge-fund Advisory Group With Python Services"
+                }
+              ]
+            },
+            {
+              "@type": "WebSite",
+              "@id": "https://www.sumasoft.com/#website",
+              "url": "https://www.sumasoft.com/",
+              "name": "Suma Soft",
+              "description": "Reimagining Digital Prosperity",
+              "publisher": {
+                "@id": "https://www.sumasoft.com/#organization"
+              },
+              "potentialAction": [
+                {
+                  "@type": "SearchAction",
+                  "target": {
+                    "@type": "EntryPoint",
+                    "urlTemplate": "https://www.sumasoft.com/?s={search_term_string}"
+                  },
+                  "query-input": {
+                    "@type": "PropertyValueSpecification",
+                    "valueRequired": true,
+                    "valueName": "search_term_string"
+                  }
+                }
+              ],
+              "inLanguage": "en-US"
+            },
+            {
+              "@type": "Organization",
+              "@id": "https://www.sumasoft.com/#organization",
+              "name": "Suma Soft",
+              "url": "https://www.sumasoft.com/",
+              "logo": {
+                "@type": "ImageObject",
+                "inLanguage": "en-US",
+                "@id": "https://www.sumasoft.com/#/schema/logo/image/",
+                "url": "https://www.sumasoft.com/wp-content/uploads/2021/02/suma-soft-logo-1.png",
+                "contentUrl": "https://www.sumasoft.com/wp-content/uploads/2021/02/suma-soft-logo-1.png",
+                "width": 842,
+                "height": 446,
+                "caption": "Suma Soft"
+              },
+              "image": {
+                "@id": "https://www.sumasoft.com/#/schema/logo/image/"
+              },
+              "sameAs": [
+                "https://www.facebook.com/SumaSoftPvtLtd/",
+                "https://x.com/SumaSoftPvtLtd",
+                "https://www.instagram.com/sumasoftpvtlimited/",
+                "https://www.linkedin.com/company/suma-soft-pvt-ltd/",
+                "https://www.youtube.com/c/SumaSoft1"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "extraction_metadata": {
+      "fetch_method": "requests",
+      "http_status": 200,
+      "scraped_at": "2026-12-02T07:17:03.654483",
+      "fallback_reason": null,
+      "response_length": 406105,
+      "extracted_text_length": 1179,
+      "content_selection_strategy": "page_elementor",
+      "heading_source": "dom",
+      "description_source": "meta_description"
+    }
+  },
+  "preferred_url": "https://www.sumasoft.com/case-studies/learn-how-suma-soft-helped-a-hedge-fund-advisory-group-with-python-services",
+  "schema_version": "2.0",
+  "page_id": "1ef3265d496e0fb5",
+  "resolution_status": "unique",
+  "provenance": {
+    "source_files": [
+      "f9131e60bf6a8572f0e51665328ae5fd.json"
+    ],
+    "record_count": 1,
+    "minimum_content_similarity": 1.0
+  }
+}

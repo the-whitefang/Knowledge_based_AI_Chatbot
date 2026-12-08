@@ -1,0 +1,11 @@
+[
+  {
+    "title": "Mars Exploration Program",
+    "source_url": "https://en.wikipedia.org/wiki/Mars_Exploration_Program",
+    "retrieved_at": "YYYY-MM-DD",
+    "license": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "attribution": "Wikipedia contributors; see the article history for authorship",
+    "text": "Paste the article text here, or use --fetch to retrieve it from the Wikipedia API."
+  }
+]

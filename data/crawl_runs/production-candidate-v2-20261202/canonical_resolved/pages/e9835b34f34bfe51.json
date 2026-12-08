@@ -1,0 +1,383 @@
+{
+  "aliases": [],
+  "site": {
+    "name": "Suma Soft",
+    "homepage_url": "https://www.sumasoft.com/"
+  },
+  "navigation_path": [],
+  "navigation_paths": [],
+  "navigation_status": "not_derived",
+  "page": {
+    "url": "https://www.sumasoft.com/case-studies/scaling-it-project-portfolio-management-across-a-growing-business",
+    "canonical_url": "https://www.sumasoft.com/case-studies/scaling-it-project-portfolio-management-across-a-growing-business",
+    "canonical_url_source": "html",
+    "title": "ServiceNow ITBM | Scaling & Prioritizing Project Portfolio Management",
+    "description": "Accelerate project delivery and improve collaboration with Suma Soft's ServiceNow ITBM solutions. Scale project management, improve resource utilization, and enhance strategic alignment.",
+    "category": "Case Studies",
+    "subcategory": "Scaling It Project Portfolio Management Across A Growing Business",
+    "content": {
+      "sections": [
+        {
+          "heading": "Scaling IT Project Portfolio Management Across a Growing Business",
+          "level": 1,
+          "content": "",
+          "subsections": [
+            {
+              "heading": "Client's Background",
+              "level": 2,
+              "content": "A leading retail organization maintains a significant presence across diverse geographical markets and strategically focuses on continuous growth and innovation. To achieve this, they actively pursue numerous IT projects to support and drive new business initiatives. These projects are integral to the company's expansion and modernization efforts, reflecting a commitment to leveraging technology for competitive advantage.",
+              "subsections": []
+            },
+            {
+              "heading": "Challenges",
+              "level": 2,
+              "content": "Lack of Streamlined Processes: Project workflows lacked streamlined processes, resulting in inefficiencies and potential delays.",
+              "subsections": [
+                {
+                  "heading": "Lack of Streamlined Processes:",
+                  "level": 3,
+                  "content": "Absence of Optimized Resource Management: Resource management was not optimized, leading to potential resource constraints and increased costs.",
+                  "subsections": []
+                },
+                {
+                  "heading": "Absence of Optimized Resource Management:",
+                  "level": 3,
+                  "content": "Scalability Challenges: The growing portfolio of IT projects strained the current project management capabilities.",
+                  "subsections": []
+                },
+                {
+                  "heading": "Scalability Challenges:",
+                  "level": 3,
+                  "content": "No Real-Time Insights: The lack of real-time insights made the organization unsure whether each project effectively contributed to its strategic objectives.",
+                  "subsections": []
+                },
+                {
+                  "heading": "No Real-Time Insights:",
+                  "level": 3,
+                  "content": "",
+                  "subsections": []
+                }
+              ]
+            },
+            {
+              "heading": "Project Requirements",
+              "level": 2,
+              "content": "Scaling IT Project Management: The organization sought agile methodologies aiming to accelerate project delivery by 30%, improve collaboration by 25%, deliver high-quality results, and adopt a scalable approach to manage complex projects effectively.",
+              "subsections": [
+                {
+                  "heading": "Scaling IT Project Management:",
+                  "level": 3,
+                  "content": "Project & Portfolio Management: With numerous concurrent projects, the company needed assistance in prioritizing projects effectively to ensure successful delivery. They targeted a 20% increase in projects completed on time and within budget.",
+                  "subsections": []
+                },
+                {
+                  "heading": "Project & Portfolio Management:",
+                  "level": 3,
+                  "content": "Lack of Visibility and Reporting: A complete overview of the Software Development Lifecycle (SDLC) that identifies bottlenecks and optimizes processes for peak performance, tracks progress, manages risks, and reports to stakeholders, aiming for a 15% reduction in project management overhead.",
+                  "subsections": []
+                },
+                {
+                  "heading": "Lack of Visibility and Reporting:",
+                  "level": 3,
+                  "content": "",
+                  "subsections": []
+                }
+              ]
+            },
+            {
+              "heading": "The Suma Soft Approach",
+              "level": 2,
+              "content": "We helped the retail organization implement ServiceNow ITBM , focusing on Project Portfolio Management (PPM), Demand Management, and Resource Management. The goal was to enable the company to manage a growing IT project portfolio more efficiently and provide better visibility and reporting for IT and business stakeholders.",
+              "subsections": []
+            },
+            {
+              "heading": "ServiceNow Solution",
+              "level": 2,
+              "content": "After thoroughly investigating the organization’s project management needs, we designed a solution that integrated ServiceNow ITBM with existing business systems. The team implemented key modules such as PPM and Demand Management, empowering the organization to achieve optimized workflows. We also created custom dashboards to provide leadership with real-time performance insights.\n\nEfficient Project Portfolio Management: The company improved its IT projects with Performance Analytics by tracking real-time project progress and improving processes with automated workflows. This provided end-to-end visibility across all initiatives, leading to a 25% improvement in on-time project delivery.",
+              "subsections": [
+                {
+                  "heading": "Efficient Project Portfolio Management:",
+                  "level": 3,
+                  "content": "Better Prioritization: With Demand Management, the company prioritized projects based on strategic value, ensuring that resources were focused on the most critical initiatives and that every demand request was addressed promptly and efficiently. This resulted in a 20% increase in the number of strategically aligned projects.",
+                  "subsections": []
+                },
+                {
+                  "heading": "Better Prioritization:",
+                  "level": 3,
+                  "content": "Improved Reporting and Insights: Real-time dashboards and reports, leveraging robust reporting and analytics, provided the leadership team with better insights into project performance, enabling faster, more informed decisions and a 15% reduction in project management overhead",
+                  "subsections": []
+                },
+                {
+                  "heading": "Improved Reporting and Insights:",
+                  "level": 3,
+                  "content": "",
+                  "subsections": []
+                },
+                {
+                  "heading": "Business Outcome",
+                  "level": 3,
+                  "content": "Implementing ServiceNow ITBM helped the retail organization achieve the following:\n\nScaled Project Portfolio Management",
+                  "subsections": [
+                    {
+                      "heading": "Scaled Project Portfolio Management",
+                      "level": 4,
+                      "content": "30% reduction in resource conflicts",
+                      "subsections": []
+                    },
+                    {
+                      "heading": "30% reduction in resource conflicts",
+                      "level": 4,
+                      "content": "25% improvement in resource utilization",
+                      "subsections": []
+                    },
+                    {
+                      "heading": "25% improvement in resource utilization",
+                      "level": 4,
+                      "content": "20% improvement in project tracking accuracy",
+                      "subsections": []
+                    },
+                    {
+                      "heading": "20% improvement in project tracking accuracy",
+                      "level": 4,
+                      "content": "35% increase in the successful delivery of IT initiatives",
+                      "subsections": []
+                    },
+                    {
+                      "heading": "35% increase in the successful delivery of IT initiatives",
+                      "level": 4,
+                      "content": "15% increase in revenue",
+                      "subsections": []
+                    },
+                    {
+                      "heading": "15% increase in revenue",
+                      "level": 4,
+                      "content": "Enhanced Competitive Position",
+                      "subsections": []
+                    },
+                    {
+                      "heading": "Enhanced Competitive Position",
+                      "level": 4,
+                      "content": "",
+                      "subsections": []
+                    }
+                  ]
+                },
+                {
+                  "heading": "Our Other Case Studies",
+                  "level": 3,
+                  "content": "",
+                  "subsections": [
+                    {
+                      "heading": "Let's Create Prosperity For Us And Brighter Future Together",
+                      "level": 5,
+                      "content": "",
+                      "subsections": [
+                        {
+                          "heading": "We focus on the IT solutions, so you can focus on your business. See what we can do for you today!",
+                          "level": 6,
+                          "content": "Let's Connect !",
+                          "subsections": []
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "links": [
+      {
+        "text": "ServiceNow ITBM",
+        "url": "https://www.sumasoft.com/business-services/servicenow-itbm-implementation-services"
+      },
+      {
+        "text": "Let's Connect !",
+        "url": "https://www.sumasoft.com/contact-us"
+      }
+    ],
+    "images": [
+      {
+        "url": "https://www.sumasoft.com/wp-content/uploads/2025/05/mobile-business-location-online-presence.webp",
+        "alt": "Clients-Background",
+        "title": null
+      },
+      {
+        "url": "https://www.sumasoft.com/wp-content/uploads/2025/05/Untitled-380-x-256-px-3.webp",
+        "alt": "Project-Requirements",
+        "title": null
+      },
+      {
+        "url": "https://www.sumasoft.com/wp-content/uploads/2025/05/business-analyzeclose-up-business-people-meeting-discuss-situation-market-business-financial-concept.webp",
+        "alt": "Project-Requirements",
+        "title": null
+      },
+      {
+        "url": "https://www.sumasoft.com/wp-content/uploads/2025/05/project-management-tool-work-schedule-concept-planning-software-businesswoman-use-laptop-manager-working-projects-update-task-with-gantt-chart-schedule-business-plan-progress.webp",
+        "alt": "Solution",
+        "title": null
+      },
+      {
+        "url": "https://www.sumasoft.com/wp-content/uploads/2025/05/analyzing-financial-charts-tablet-business-meeting.webp",
+        "alt": "solutions",
+        "title": null
+      },
+      {
+        "url": "https://www.sumasoft.com/wp-content/uploads/2025/05/young-woman-works-laptop-check-project-schedules-milestones-planning-progress-match-predetermined-schedule.webp",
+        "alt": "Solution",
+        "title": null
+      }
+    ],
+    "tables": [],
+    "relationships": {
+      "related_content": []
+    },
+    "structured_metadata": {
+      "json_ld": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "WebPage",
+              "@id": "https://www.sumasoft.com/case-studies/scaling-it-project-portfolio-management-across-a-growing-business/",
+              "url": "https://www.sumasoft.com/case-studies/scaling-it-project-portfolio-management-across-a-growing-business/",
+              "name": "ServiceNow ITBM | Scaling & Prioritizing Project Portfolio Management",
+              "isPartOf": {
+                "@id": "https://www.sumasoft.com/#website"
+              },
+              "primaryImageOfPage": {
+                "@id": "https://www.sumasoft.com/case-studies/scaling-it-project-portfolio-management-across-a-growing-business/#primaryimage"
+              },
+              "image": {
+                "@id": "https://www.sumasoft.com/case-studies/scaling-it-project-portfolio-management-across-a-growing-business/#primaryimage"
+              },
+              "thumbnailUrl": "https://www.sumasoft.com/wp-content/uploads/2025/05/accounting-company-provide-finance-taxation-planning-profitable-cash-flow-auditor-accountant-team-working-office-analyze-financial-data-accounting-record-with-calculatorinsight.webp",
+              "datePublished": "2025-05-02T07:29:32+00:00",
+              "dateModified": "2026-09-29T05:19:56+00:00",
+              "description": "Accelerate project delivery and improve collaboration with Suma Soft's ServiceNow ITBM solutions. Scale project management, improve resource utilization, and enhance strategic alignment.",
+              "breadcrumb": {
+                "@id": "https://www.sumasoft.com/case-studies/scaling-it-project-portfolio-management-across-a-growing-business/#breadcrumb"
+              },
+              "inLanguage": "en-US",
+              "potentialAction": [
+                {
+                  "@type": "ReadAction",
+                  "target": [
+                    "https://www.sumasoft.com/case-studies/scaling-it-project-portfolio-management-across-a-growing-business/"
+                  ]
+                }
+              ]
+            },
+            {
+              "@type": "ImageObject",
+              "inLanguage": "en-US",
+              "@id": "https://www.sumasoft.com/case-studies/scaling-it-project-portfolio-management-across-a-growing-business/#primaryimage",
+              "url": "https://www.sumasoft.com/wp-content/uploads/2025/05/accounting-company-provide-finance-taxation-planning-profitable-cash-flow-auditor-accountant-team-working-office-analyze-financial-data-accounting-record-with-calculatorinsight.webp",
+              "contentUrl": "https://www.sumasoft.com/wp-content/uploads/2025/05/accounting-company-provide-finance-taxation-planning-profitable-cash-flow-auditor-accountant-team-working-office-analyze-financial-data-accounting-record-with-calculatorinsight.webp",
+              "width": 746,
+              "height": 497
+            },
+            {
+              "@type": "BreadcrumbList",
+              "@id": "https://www.sumasoft.com/case-studies/scaling-it-project-portfolio-management-across-a-growing-business/#breadcrumb",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Portfolios",
+                  "item": "https://www.sumasoft.com/portfolios/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "Case Studies",
+                  "item": "https://www.sumasoft.com/case-studies/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 3,
+                  "name": "Scaling IT Project Portfolio Management Across a Growing Business"
+                }
+              ]
+            },
+            {
+              "@type": "WebSite",
+              "@id": "https://www.sumasoft.com/#website",
+              "url": "https://www.sumasoft.com/",
+              "name": "Suma Soft",
+              "description": "Reimagining Digital Prosperity",
+              "publisher": {
+                "@id": "https://www.sumasoft.com/#organization"
+              },
+              "potentialAction": [
+                {
+                  "@type": "SearchAction",
+                  "target": {
+                    "@type": "EntryPoint",
+                    "urlTemplate": "https://www.sumasoft.com/?s={search_term_string}"
+                  },
+                  "query-input": {
+                    "@type": "PropertyValueSpecification",
+                    "valueRequired": true,
+                    "valueName": "search_term_string"
+                  }
+                }
+              ],
+              "inLanguage": "en-US"
+            },
+            {
+              "@type": "Organization",
+              "@id": "https://www.sumasoft.com/#organization",
+              "name": "Suma Soft",
+              "url": "https://www.sumasoft.com/",
+              "logo": {
+                "@type": "ImageObject",
+                "inLanguage": "en-US",
+                "@id": "https://www.sumasoft.com/#/schema/logo/image/",
+                "url": "https://www.sumasoft.com/wp-content/uploads/2021/02/suma-soft-logo-1.png",
+                "contentUrl": "https://www.sumasoft.com/wp-content/uploads/2021/02/suma-soft-logo-1.png",
+                "width": 842,
+                "height": 446,
+                "caption": "Suma Soft"
+              },
+              "image": {
+                "@id": "https://www.sumasoft.com/#/schema/logo/image/"
+              },
+              "sameAs": [
+                "https://www.facebook.com/SumaSoftPvtLtd/",
+                "https://x.com/SumaSoftPvtLtd",
+                "https://www.instagram.com/sumasoftpvtlimited/",
+                "https://www.linkedin.com/company/suma-soft-pvt-ltd/",
+                "https://www.youtube.com/c/SumaSoft1"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "extraction_metadata": {
+      "fetch_method": "requests",
+      "http_status": 200,
+      "scraped_at": "2026-12-02T07:10:19.318724",
+      "fallback_reason": null,
+      "response_length": 420462,
+      "extracted_text_length": 3733,
+      "content_selection_strategy": "page_elementor",
+      "heading_source": "dom",
+      "description_source": "meta_description"
+    }
+  },
+  "preferred_url": "https://www.sumasoft.com/case-studies/scaling-it-project-portfolio-management-across-a-growing-business",
+  "schema_version": "2.0",
+  "page_id": "e9835b34f34bfe51",
+  "resolution_status": "unique",
+  "provenance": {
+    "source_files": [
+      "d3acb21464c6a28956001d636f03f5c0.json"
+    ],
+    "record_count": 1,
+    "minimum_content_similarity": 1.0
+  }
+}

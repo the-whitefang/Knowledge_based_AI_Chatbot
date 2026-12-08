@@ -1,0 +1,15 @@
+{
+  "status": "validated",
+  "created_at": "2026-12-02T12:29:27.014064+00:00",
+  "source_pages_directory": "/home/abhilash.venugopal/Desktop/GENERIC_CHAT-BOT_1/data/crawl_runs/production-candidate-v2-20261202/canonical_resolved/pages",
+  "reconciliation_file": "/home/abhilash.venugopal/Desktop/GENERIC_CHAT-BOT_1/data/crawl_runs/production-candidate-v2-20261202/reports/url_reconciliation.json",
+  "output_pages": 464,
+  "verified_redirect_mappings": 35,
+  "aliases_added": 35,
+  "quality_summary": {
+    "status": "pass",
+    "errors": 0,
+    "warnings": 4
+  },
+  "database_mutated": false
+}

@@ -1,0 +1,529 @@
+{
+  "url": "https://www.sumasoft.com/sitemap",
+  "title": "Suma Website Sitemap",
+  "canonical_url": "https://www.sumasoft.com/sitemap",
+  "canonical_url_source": "html",
+  "meta_description": "Suma Website Sitemap",
+  "category": "Sitemap",
+  "subcategory": null,
+  "sections": [
+    {
+      "heading": "Sitemap",
+      "level": 1,
+      "content": "",
+      "subsections": [
+        {
+          "heading": "Application Services",
+          "level": 5,
+          "content": "Next-Gen App Development\n\nMicrosoft Technologies\n\nOpen Source Development\n\nAndroid\n\niOS\n\nIntegration services\n\nCross Platforms\n\nLegacy Application Maintenance\n\nApplication Enhancement\n\nConsulting\n\nImplementation\n\nCI/CD\n\nAI Enabled Testing\n\nFunctional Testing\n\nSTQC Certification\n\nPerformance Testing\n\nScriptless Automation Solutions\n\nDevops Testing",
+          "subsections": []
+        },
+        {
+          "heading": "About Us",
+          "level": 5,
+          "content": "History\n\nLeadership\n\nCertifications\n\nOur Partners",
+          "subsections": []
+        },
+        {
+          "heading": "Careers",
+          "level": 5,
+          "content": "Careers",
+          "subsections": []
+        },
+        {
+          "heading": "Business Services",
+          "level": 5,
+          "content": "Business Process Management\n\nLogistics & Supply Chain\n\nAI Driven AP/AR\n\nUnderwriting\n\nData Entry Services\n\nMortgage Services\n\nClaims Management\n\nCredit Risk & Compliance\n\nCustomer Service\n\nInvestor Processing For REITs\n\nE-commerce\n\nException Handling Services For OCR Projects\n\nDesktop Support\n\nNetwork Support\n\nActive Directory Support\n\nMicrosoft Exchange Support\n\nL1 & L2 Support\n\nRemote Monitoring\n\nNOC\n\nServiceNow Managed Services\n\nRPA\n\nAI\n\nNLP\n\nUnstructured Data\n\nImplementation & Support\n\nAssessment\n\nCloud Security\n\nManaged Security\n\nDigital Forensics\n\nGoverance & Compliance\n\nEnterprise Security Solution\n\nCERT-IN Certification",
+          "subsections": []
+        },
+        {
+          "heading": "Insights",
+          "level": 5,
+          "content": "Blogs\n\nCase Studies",
+          "subsections": []
+        },
+        {
+          "heading": "Digital",
+          "level": 5,
+          "content": "Cloud\n\nAWS\n\nMicrosoft Azure\n\nGoogle Cloud Platform\n\nCustom Cloud Applications\n\nCloud Testing\n\nMulti-Platform Support\n\nData security\n\nTesting & Maintenance\n\nMS Dynamics CRM\n\nCustom Built CRM\n\nE-Learning App Development Services\n\nMoodle Customization\n\nSingle Sign-On\n\nEnterprise Conference Solutions\n\nCloud Integration\n\nDusmile Platform",
+          "subsections": []
+        },
+        {
+          "heading": "Industries",
+          "level": 5,
+          "content": "Banking and Finance Logistics & Distribution Government Automotive E-commerce Healthcare Education Manufacturing",
+          "subsections": []
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "text": "Application Services",
+      "url": "https://www.sumasoft.com/application-services"
+    },
+    {
+      "text": "Microsoft Technologies",
+      "url": "https://www.sumasoft.com/application-services/microsoft-technologies-services"
+    },
+    {
+      "text": "Open Source Development",
+      "url": "https://www.sumasoft.com/application-services/open-source-development"
+    },
+    {
+      "text": "Android",
+      "url": "https://www.sumasoft.com/application-services/android-app-development-services"
+    },
+    {
+      "text": "iOS",
+      "url": "https://www.sumasoft.com/application-services/ios-app-development-services"
+    },
+    {
+      "text": "Integration services",
+      "url": "https://www.sumasoft.com/application-services/open-source-integration-services"
+    },
+    {
+      "text": "Cross Platforms",
+      "url": "https://www.sumasoft.com/application-services/cross-platform-app-development-services"
+    },
+    {
+      "text": "Legacy Application Maintenance",
+      "url": "https://www.sumasoft.com/application-services/legacy-application-maintenance-services"
+    },
+    {
+      "text": "Application Enhancement",
+      "url": "https://www.sumasoft.com/application-services/application-enhancement-services"
+    },
+    {
+      "text": "Consulting",
+      "url": "https://www.sumasoft.com/application-services/devops-consulting-services"
+    },
+    {
+      "text": "Implementation",
+      "url": "https://www.sumasoft.com/application-services/devops-implementation-services"
+    },
+    {
+      "text": "CI/CD",
+      "url": "https://www.sumasoft.com/application-services/devops-ci-cd-services"
+    },
+    {
+      "text": "AI Enabled Testing",
+      "url": "https://www.sumasoft.com/application-services/ai-based-testing-services"
+    },
+    {
+      "text": "Functional Testing",
+      "url": "https://www.sumasoft.com/application-services/functional-testing-services"
+    },
+    {
+      "text": "STQC Certification",
+      "url": "https://www.sumasoft.com/application-services/stqc-security-certification"
+    },
+    {
+      "text": "Performance Testing",
+      "url": "https://www.sumasoft.com/application-services/performance-testing-services"
+    },
+    {
+      "text": "Scriptless Automation Solutions",
+      "url": "https://www.sumasoft.com/application-services/automation-testing-services"
+    },
+    {
+      "text": "Devops Testing",
+      "url": "https://www.sumasoft.com/application-services/devops-testing-services"
+    },
+    {
+      "text": "About Us",
+      "url": "https://www.sumasoft.com/about-us"
+    },
+    {
+      "text": "History",
+      "url": "https://www.sumasoft.com/history"
+    },
+    {
+      "text": "Leadership",
+      "url": "https://www.sumasoft.com/leadership"
+    },
+    {
+      "text": "Certifications",
+      "url": "https://www.sumasoft.com/certifications"
+    },
+    {
+      "text": "Our Partners",
+      "url": "https://www.sumasoft.com/our-partners"
+    },
+    {
+      "text": "Careers",
+      "url": "https://www.sumasoft.com/careers"
+    },
+    {
+      "text": "Business Services",
+      "url": "https://www.sumasoft.com/business-services"
+    },
+    {
+      "text": "Logistics & Supply Chain",
+      "url": "https://www.sumasoft.com/business-services/logistics-and-supply-chain-management-services"
+    },
+    {
+      "text": "AI Driven AP/AR",
+      "url": "https://www.sumasoft.com/business-services/finance-and-accounting-management-services"
+    },
+    {
+      "text": "Underwriting",
+      "url": "https://www.sumasoft.com/business-services/mortgage-underwriting-support-services"
+    },
+    {
+      "text": "Data Entry Services",
+      "url": "https://www.sumasoft.com/business-services/emr-data-entry-services"
+    },
+    {
+      "text": "Mortgage Services",
+      "url": "https://www.sumasoft.com/business-services/mortgage-processing-services"
+    },
+    {
+      "text": "Claims Management",
+      "url": "https://www.sumasoft.com/business-services/claims-management-services"
+    },
+    {
+      "text": "Credit Risk & Compliance",
+      "url": "https://www.sumasoft.com/business-services/credit-risk-management-solutions"
+    },
+    {
+      "text": "Customer Service",
+      "url": "https://www.sumasoft.com/business-services/customer-support-outsourcing-services"
+    },
+    {
+      "text": "Investor Processing For REITs",
+      "url": "https://www.sumasoft.com/business-services/investor-onboarding-and-post-close-audit-services-for-reits"
+    },
+    {
+      "text": "E-commerce",
+      "url": "https://www.sumasoft.com/business-services/e-commerce"
+    },
+    {
+      "text": "Exception Handling Services For OCR Projects",
+      "url": "https://www.sumasoft.com/business-services/exception-handling-services-for-ocr-projects"
+    },
+    {
+      "text": "Desktop Support",
+      "url": "https://www.sumasoft.com/business-services/desktop-support-services"
+    },
+    {
+      "text": "Network Support",
+      "url": "https://www.sumasoft.com/business-services/network-support-services"
+    },
+    {
+      "text": "Active Directory Support",
+      "url": "https://www.sumasoft.com/business-services/active-directory-support-services"
+    },
+    {
+      "text": "Microsoft Exchange Support",
+      "url": "https://www.sumasoft.com/business-services/microsoft-exchange-support-services"
+    },
+    {
+      "text": "L1 & L2 Support",
+      "url": "https://www.sumasoft.com/business-services/technical-support-services"
+    },
+    {
+      "text": "Remote Monitoring",
+      "url": "https://www.sumasoft.com/business-services/remote-monitoring-services"
+    },
+    {
+      "text": "NOC",
+      "url": "https://www.sumasoft.com/business-services/noc-services"
+    },
+    {
+      "text": "ServiceNow Managed Services",
+      "url": "https://www.sumasoft.com/business-services/servicenow-managed-services"
+    },
+    {
+      "text": "RPA",
+      "url": "https://www.sumasoft.com/business-services/rpa-services"
+    },
+    {
+      "text": "AI",
+      "url": "https://www.sumasoft.com/business-services/ai-services"
+    },
+    {
+      "text": "NLP",
+      "url": "https://www.sumasoft.com/business-services/nlp-services"
+    },
+    {
+      "text": "Unstructured Data",
+      "url": "https://www.sumasoft.com/business-services/unstructured-data-services"
+    },
+    {
+      "text": "Implementation & Support",
+      "url": "https://www.sumasoft.com/business-services/implementation-and-support-services"
+    },
+    {
+      "text": "Assessment",
+      "url": "https://www.sumasoft.com/business-services/vapt-services"
+    },
+    {
+      "text": "Cloud Security",
+      "url": "https://www.sumasoft.com/business-services/cloud-security-services"
+    },
+    {
+      "text": "Managed Security",
+      "url": "https://www.sumasoft.com/business-services/managed-security-services"
+    },
+    {
+      "text": "Digital Forensics",
+      "url": "https://www.sumasoft.com/business-services/digital-forensic-services"
+    },
+    {
+      "text": "Goverance & Compliance",
+      "url": "https://www.sumasoft.com/business-services/data-governance-and-compliance-services"
+    },
+    {
+      "text": "Enterprise Security Solution",
+      "url": "https://www.sumasoft.com/business-services/enterprise-it-security-solutions"
+    },
+    {
+      "text": "CERT-IN Certification",
+      "url": "https://www.sumasoft.com/business-services/cert-in-certification"
+    },
+    {
+      "text": "Blogs",
+      "url": "https://www.sumasoft.com/blogs"
+    },
+    {
+      "text": "Case Studies",
+      "url": "https://www.sumasoft.com/case-studies"
+    },
+    {
+      "text": "Digital",
+      "url": "https://www.sumasoft.com/digital"
+    },
+    {
+      "text": "AWS",
+      "url": "https://www.sumasoft.com/digital/amazon-cloud-services"
+    },
+    {
+      "text": "Microsoft Azure",
+      "url": "https://www.sumasoft.com/digital/microsoft-azure-services"
+    },
+    {
+      "text": "Google Cloud Platform",
+      "url": "https://www.sumasoft.com/digital/google-cloud-platform-services"
+    },
+    {
+      "text": "Custom Cloud Applications",
+      "url": "https://www.sumasoft.com/digital/cloud-app-development-services"
+    },
+    {
+      "text": "Cloud Testing",
+      "url": "https://www.sumasoft.com/digital/cloud-testing-services"
+    },
+    {
+      "text": "Multi-Platform Support",
+      "url": "https://www.sumasoft.com/digital/multi-platform-support-services"
+    },
+    {
+      "text": "Data security",
+      "url": "https://www.sumasoft.com/digital/data-security-services"
+    },
+    {
+      "text": "Testing & Maintenance",
+      "url": "https://www.sumasoft.com/digital/mobility-testing-services"
+    },
+    {
+      "text": "MS Dynamics CRM",
+      "url": "https://www.sumasoft.com/digital/microsoft-dynamics-365-services"
+    },
+    {
+      "text": "Custom Built CRM",
+      "url": "https://www.sumasoft.com/digital/custom-crm-development-services"
+    },
+    {
+      "text": "E-Learning App Development Services",
+      "url": "https://www.sumasoft.com/digital/e-learning-app-development-company"
+    },
+    {
+      "text": "Moodle Customization",
+      "url": "https://www.sumasoft.com/digital/e-learning-app-development-company"
+    },
+    {
+      "text": "Single Sign-On",
+      "url": "https://www.sumasoft.com/digital/single-sign-on-solution"
+    },
+    {
+      "text": "Enterprise Conference Solutions",
+      "url": "https://www.sumasoft.com/digital/enterprise-conferencing-solutions"
+    },
+    {
+      "text": "Dusmile Platform",
+      "url": "https://www.sumasoft.com/digital/dusmile-platform"
+    },
+    {
+      "text": "Industries",
+      "url": "https://www.sumasoft.com/industries"
+    }
+  ],
+  "images": [
+    {
+      "url": "https://www.sumasoft.com/wp-content/uploads/2024/05/Application-Services-300x78-1.webp",
+      "alt": "Application-Services-300×78",
+      "title": null
+    },
+    {
+      "url": "https://www.sumasoft.com/wp-content/uploads/2024/05/About-Us-300x78-1.webp",
+      "alt": "About-Us-300×78",
+      "title": null
+    },
+    {
+      "url": "https://www.sumasoft.com/wp-content/uploads/2024/05/careers.webp",
+      "alt": "careers",
+      "title": null
+    },
+    {
+      "url": "https://www.sumasoft.com/wp-content/uploads/2024/05/Business-Services-300x78-1.webp",
+      "alt": "Business-Services-300×78",
+      "title": null
+    },
+    {
+      "url": "https://www.sumasoft.com/wp-content/uploads/2024/05/insights-300x78-1.webp",
+      "alt": "insights-300×78",
+      "title": null
+    },
+    {
+      "url": "https://www.sumasoft.com/wp-content/uploads/2024/05/Digital-300x78-1.webp",
+      "alt": "Digital-300×78",
+      "title": null
+    },
+    {
+      "url": "https://www.sumasoft.com/wp-content/uploads/2024/05/ind-300x78-1.webp",
+      "alt": "ind-300×78",
+      "title": null
+    }
+  ],
+  "tables": [],
+  "relationships": {
+    "related_content": []
+  },
+  "structured_metadata": {
+    "json_ld": [
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebPage",
+            "@id": "https://www.sumasoft.com/sitemap/",
+            "url": "https://www.sumasoft.com/sitemap/",
+            "name": "Suma Website Sitemap",
+            "isPartOf": {
+              "@id": "https://www.sumasoft.com/#website"
+            },
+            "primaryImageOfPage": {
+              "@id": "https://www.sumasoft.com/sitemap/#primaryimage"
+            },
+            "image": {
+              "@id": "https://www.sumasoft.com/sitemap/#primaryimage"
+            },
+            "thumbnailUrl": "https://www.sumasoft.com/wp-content/uploads/2024/05/Application-Services-300x78-1.webp",
+            "datePublished": "2021-01-06T12:00:28+00:00",
+            "dateModified": "2026-05-25T09:58:21+00:00",
+            "description": "Suma Website Sitemap",
+            "breadcrumb": {
+              "@id": "https://www.sumasoft.com/sitemap/#breadcrumb"
+            },
+            "inLanguage": "en-US",
+            "potentialAction": [
+              {
+                "@type": "ReadAction",
+                "target": [
+                  "https://www.sumasoft.com/sitemap/"
+                ]
+              }
+            ]
+          },
+          {
+            "@type": "ImageObject",
+            "inLanguage": "en-US",
+            "@id": "https://www.sumasoft.com/sitemap/#primaryimage",
+            "url": "https://www.sumasoft.com/wp-content/uploads/2024/05/Application-Services-300x78-1.webp",
+            "contentUrl": "https://www.sumasoft.com/wp-content/uploads/2024/05/Application-Services-300x78-1.webp",
+            "width": 300,
+            "height": 78
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://www.sumasoft.com/sitemap/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Sitemap",
+                "item": "https://www.sumasoft.com/sitemap/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Sitemap"
+              }
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://www.sumasoft.com/#website",
+            "url": "https://www.sumasoft.com/",
+            "name": "Suma Soft",
+            "description": "Reimagining Digital Prosperity",
+            "publisher": {
+              "@id": "https://www.sumasoft.com/#organization"
+            },
+            "potentialAction": [
+              {
+                "@type": "SearchAction",
+                "target": {
+                  "@type": "EntryPoint",
+                  "urlTemplate": "https://www.sumasoft.com/?s={search_term_string}"
+                },
+                "query-input": {
+                  "@type": "PropertyValueSpecification",
+                  "valueRequired": true,
+                  "valueName": "search_term_string"
+                }
+              }
+            ],
+            "inLanguage": "en-US"
+          },
+          {
+            "@type": "Organization",
+            "@id": "https://www.sumasoft.com/#organization",
+            "name": "Suma Soft",
+            "url": "https://www.sumasoft.com/",
+            "logo": {
+              "@type": "ImageObject",
+              "inLanguage": "en-US",
+              "@id": "https://www.sumasoft.com/#/schema/logo/image/",
+              "url": "https://www.sumasoft.com/wp-content/uploads/2021/02/suma-soft-logo-1.png",
+              "contentUrl": "https://www.sumasoft.com/wp-content/uploads/2021/02/suma-soft-logo-1.png",
+              "width": 842,
+              "height": 446,
+              "caption": "Suma Soft"
+            },
+            "image": {
+              "@id": "https://www.sumasoft.com/#/schema/logo/image/"
+            },
+            "sameAs": [
+              "https://www.facebook.com/SumaSoftPvtLtd/",
+              "https://x.com/SumaSoftPvtLtd",
+              "https://www.instagram.com/sumasoftpvtlimited/",
+              "https://www.linkedin.com/company/suma-soft-pvt-ltd/",
+              "https://www.youtube.com/c/SumaSoft1"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "metadata": {
+    "fetch_method": "requests",
+    "http_status": 200,
+    "scraped_at": "2026-12-02T06:28:58.904787",
+    "fallback_reason": null,
+    "response_length": 388286,
+    "extracted_text_length": 1504,
+    "content_selection_strategy": "page_elementor"
+  }
+}

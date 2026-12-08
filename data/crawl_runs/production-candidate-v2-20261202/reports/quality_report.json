@@ -1,0 +1,39 @@
+{
+  "status": "pass",
+  "pages_directory": "/home/abhilash.venugopal/Desktop/GENERIC_CHAT-BOT_1/data/crawl_runs/production-candidate-v2-20261202/canonical_resolved/pages",
+  "metrics": {
+    "files": 464,
+    "valid_pages": 464,
+    "sections": 10118,
+    "characters": 2973119,
+    "missing_descriptions": 0,
+    "request_url_canonicals": 0,
+    "related_content_relationships": 290,
+    "unresolved_related_content": 92
+  },
+  "error_count": 0,
+  "warning_count": 4,
+  "errors": [],
+  "warnings": [
+    {
+      "file": "40 page(s)",
+      "code": "unresolved_relationship",
+      "message": "case_study: Software Testing"
+    },
+    {
+      "file": "40 page(s)",
+      "code": "unresolved_relationship",
+      "message": "case_study: Built a responsive customer care service structure for a leading Indian food delivery portal."
+    },
+    {
+      "file": "6 page(s)",
+      "code": "unresolved_relationship",
+      "message": "case_study: Suma Soft Elevates HR Efficiency for a Multinational Manufacturing Company"
+    },
+    {
+      "file": "6 page(s)",
+      "code": "unresolved_relationship",
+      "message": "case_study: Suma Soft Streamlines HR Operations for a Global Technology Firm"
+    }
+  ]
+}

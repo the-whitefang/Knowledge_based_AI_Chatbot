@@ -1,0 +1,536 @@
+{
+  "url": "https://www.sumasoft.com/blogs/what-is-servicenow-agentic-ai-how-digital-coworkers-are-changing-enterprise-automation",
+  "title": "ServiceNow Agentic AI as Digital Coworkers for Enterprises",
+  "canonical_url": "https://www.sumasoft.com/blogs/what-is-servicenow-agentic-ai-how-digital-coworkers-are-changing-enterprise-automation",
+  "canonical_url_source": "html",
+  "meta_description": "Discover how ServiceNow agentic AI acts as digital coworkers to execute complex workflows and scale enterprise operations securely.",
+  "category": "Blogs",
+  "subcategory": "What Is Servicenow Agentic Ai How Digital Coworkers Are Changing Enterprise Automation",
+  "sections": [
+    {
+      "heading": "What is ServiceNow Agentic AI? How Digital Coworkers Are Changing Enterprise Automation",
+      "level": 1,
+      "content": "ServiceNow agentic AI is redefining business automation, helping enterprises reduce costs, increase operational efficiency, and achieve revenue growth. Moving beyond simple conversational interfaces, autonomous agents have redefined the ‘human-AI’ relationship as ‘digital coworkers.’\n\nAccording to IDC , “ 70% of organizations expect agentic AI to disrupt business models, ’’ changing the ways work is delivered and governed. By reasoning, planning, and executing multi-step workflows, ServiceNow AI agents transform static processes into adaptive, resilient business operations.",
+      "subsections": [
+        {
+          "heading": "ServiceNow Journey: From Just Tools to Digital Co-workers",
+          "level": 2,
+          "content": "The following stages illustrate the enterprise journey—from traditional automation to fully autonomous digital coworkers:",
+          "subsections": [
+            {
+              "heading": "Rule-based Automation",
+              "level": 3,
+              "content": "Predefined rules and robotic process automation (RPA) execute manual and repetitive tasks.\n\nE.g., Auto-assigning tickets based on priority or categories",
+              "subsections": []
+            },
+            {
+              "heading": "Pre-defined Workflows",
+              "level": 3,
+              "content": "Structured ServiceNow workflows automate known processes, but within rigid and predefined boundaries.\n\nE.g., Change management workflows stop when risk or dependency data changes",
+              "subsections": []
+            },
+            {
+              "heading": "Partially Autonomous AI",
+              "level": 3,
+              "content": "AI analyzes patterns, predicts results, and optimizes processes with machine learning algorithms, under human oversight\n\nE.g., Prioritizing incidents using AI with manual remediation planning",
+              "subsections": []
+            },
+            {
+              "heading": "Fully Autonomous Agentic AI",
+              "level": 3,
+              "content": "ServiceNow agentic AI interprets, reasons, and acts to execute multi-step workflows independently, operating within enterprise policies and guardrails.\n\nE.g., Autonomous resolution of a critical incident by coordinating IT operations, risk teams, and compliance",
+              "subsections": []
+            }
+          ]
+        },
+        {
+          "heading": "How ServiceNow Agentic AI Transforms Workflows across Enterprises",
+          "level": 2,
+          "content": "Agentic AI in ServiceNow becomes digital coworkers for enterprises when it acts as an operational contributor, rather than a supporting tool.",
+          "subsections": [
+            {
+              "heading": "Autonomous Multi-step Process Execution",
+              "level": 3,
+              "content": "ServiceNow AI agents plan and execute workflows across third-party systems via IntegrationHub, adjusting their approach dynamically as conditions change.",
+              "subsections": [
+                {
+                  "heading": "Use Case: IT Incident",
+                  "level": 4,
+                  "content": "During a critical system outage, an incident record is created in ITSM.\n\nServiceNow agentic AI analyzes incident context, evaluates dependencies in the CMDB, and initiates the correct workflows.\n\nThis results in:\n\nFaster incident resolution\n\nReduced manual triages\n\nLower Mean Time to Resolve (MTTR) through accurate execution",
+                  "subsections": []
+                }
+              ]
+            },
+            {
+              "heading": "Intent-aware Decision-making",
+              "level": 3,
+              "content": "ServiceNow agentic AI utilizes natural language processing (NLP) and machine learning to understand the underlying context of user queries.\n\nIt enables intelligent actions and adapts decisions according to real-time conditions.",
+              "subsections": [
+                {
+                  "heading": "Use Case: Finance Services",
+                  "level": 4,
+                  "content": "A change request related to a banking application progresses through various approval stages.\n\nWhen data in CMDB changes, agentic AI in ServiceNow re-evaluates the real-time risk profiles and routes them through necessary compliance checks.\n\nReduced change-related requests\n\nFaster approvals\n\nImproved change success rates",
+                  "subsections": []
+                }
+              ]
+            },
+            {
+              "heading": "Cross-department Collaboration",
+              "level": 3,
+              "content": "ServiceNow agentic AI coordinates actions across workflows and teams without manual intervention.\n\nIt exchanges information across multiple platforms for integrated data flow and streamlines workflows.",
+              "subsections": [
+                {
+                  "heading": "Use Case: Healthcare Systems",
+                  "level": 4,
+                  "content": "In a healthcare system, the digital coworkers coordinate incident management and request management for a clinical support system in ServiceNow.\n\nThey ensure compliance is followed and send updates to clinical and administrative teams.\n\nReduction in system downtime\n\nSpeeds up issue resolution\n\nImproves regulatory compliance",
+                  "subsections": []
+                }
+              ]
+            },
+            {
+              "heading": "Risk and Exception Handling",
+              "level": 3,
+              "content": "Agentic AI handles routine execution in ServiceNow ITSM with approval workflows.\n\nIt then escalates decisions to the right teams when risks increase using ServiceNow GRC.",
+              "subsections": [
+                {
+                  "heading": "Use Case: Financial Services",
+                  "level": 4,
+                  "content": "If a service request in a financial service organization reaches its risk threshold, ServiceNow GRC requires additional approval.\n\nServiceNow Agentic AI routes this request through the appropriate workflows and continues the execution once the approval is granted.\n\nStrong compliance\n\nHigher trust in autonomous execution\n\nFaster decision-making",
+                  "subsections": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Why Should Businesses Consider Adopting ServiceNow Agentic AI as a Digital Coworker?",
+          "level": 2,
+          "content": "As per Gartner’s Hype Cycle for Artificial Intelligence, AI agents and AI-ready data are the two fastest-growing technologies. The core benefits enterprises get when they adopt ServiceNow agentic AI:",
+          "subsections": [
+            {
+              "heading": "Boosting Operational Efficiency and Productivity",
+              "level": 3,
+              "content": "ServiceNow Agentic AI services eliminate manual effort between teams and departments, creating seamless workflows.\n\nEnterprises report a significant increase in productivity with agentic systems as digital coworkers.",
+              "subsections": []
+            },
+            {
+              "heading": "Cost Reduction and Optimization",
+              "level": 3,
+              "content": "ServiceNow Agentic AI reduces rework and overtime, lowering the cost per transaction and optimizing resource utilization.\n\nThis reduces operational costs across various enterprise functions.",
+              "subsections": []
+            },
+            {
+              "heading": "Faster Resolution and Decision-making",
+              "level": 3,
+              "content": "﻿ With up-to-date database and AI agents for 24/7 support, ServiceNow agentic AI enhances query resolution.\n\nServiceNow studies reveal that enterprises report 50% faster issue resolution with intelligent self-service.\n\nApart from this, the following comparison shows how agentic AI as digital coworkers can benefit enterprises:\n\nCategory | Rule-based Automation | Agentic AI in ServiceNow\nWork Execution | Human-led, disconnected tools | AI-led, autonomous execution\nTask Handling | Only repetitive tasks with manual handling | Repetitive tasks and multi-step workflows with automation\nDecision-making | Slower, inconsistent, human-driven | Real-time and context-aware decisions\nAvailability | Limited due to manual intervention | 24/7 availability due to agentic AI automation\nCost Structure | Increasing cost with scale | Lower cost-to-serve through automation\nRole in Enterprise | Support function | Strategic digital coworker",
+              "subsections": []
+            }
+          ]
+        },
+        {
+          "heading": "New Organizational Roles using ServiceNow Agentic AI",
+          "level": 2,
+          "content": "With the emergence of agentic AI as digital coworkers, enterprises see growth in governance and orchestration roles:",
+          "subsections": [
+            {
+              "heading": "Agentic Workforce Manager",
+              "level": 3,
+              "content": "Allows people to oversee, coach, and teach the intelligent workforce of virtual members within ServiceNow",
+              "subsections": []
+            },
+            {
+              "heading": "AI Agent Orchestrator",
+              "level": 3,
+              "content": "Helps enterprises coordinate with specialized agents to create a goal-oriented agentic workforce across departments",
+              "subsections": []
+            },
+            {
+              "heading": "AI Governance and Risk Owner",
+              "level": 3,
+              "content": "Assists in governing autonomous decisions made by agentic AI in ServiceNow to reduce regulatory risk and enhance compliance.",
+              "subsections": []
+            }
+          ]
+        },
+        {
+          "heading": "Overcoming the Challenges with Digital Coworkers",
+          "level": 2,
+          "content": "Though ServiceNow agentic AI brings several benefits, this shift towards autonomy also poses risks to enterprises:",
+          "subsections": [
+            {
+              "heading": "Accountability and Explainability",
+              "level": 3,
+              "content": "Challenge: Without proper governance, autonomous decisions by ServiceNow agentic AI create issues such as bias, lack of explainability, and accountability that affect business outcomes.\n\nSolution: ServiceNow GRC provides built-in AI Governance and Risk Management tools to audit and oversee autonomous decision-making.",
+              "subsections": []
+            },
+            {
+              "heading": "Disconnected Data and Tools",
+              "level": 3,
+              "content": "Challenge: Unstructured and poor data quality lead to unreliable AI results, questioning the trustworthiness of automated decisions.\n\nSolution: ServiceNow unifies data across ITSM, HR, CMDB, and security, enabling context-aware AI execution.",
+              "subsections": []
+            },
+            {
+              "heading": "Workforce Readiness",
+              "level": 3,
+              "content": "Challenge: Internal resistance by employees and management to adopt ServiceNow agentic AI as digital coworkers due to the fear of job replacement or unclear ROI metrics.\n\nSolution: ServiceNow provides upskilling opportunities through guided AI execution and proactive self-service support from the agentic AI workforce management.",
+              "subsections": []
+            }
+          ]
+        },
+        {
+          "heading": "Leadership Imperatives: Strategic Adoption of Agentic AI as Digital Coworkers",
+          "level": 2,
+          "content": "For the successful implementation of ServiceNow agentic AI chatbots as a virtual teammate, enterprises need to rethink their adoption strategy.\n\nKey actions enterprises must take to maximize the use of agentic AI:",
+          "subsections": [
+            {
+              "heading": "Create A Strategic Plan for Agentic AI Execution",
+              "level": 3,
+              "content": "Start with basic automation with non-critical workflows. Progressively adapt automation across high-volume and more complex processes.",
+              "subsections": []
+            },
+            {
+              "heading": "Collaborate AI Agents with Humans",
+              "level": 3,
+              "content": "Focus on integrating ServiceNow agentic AI as teammates rather than just supporting tools, providing necessary reskilling opportunities for employee training.\n\nGartner experts add, “ Deploy AI agents for decisions, automation for workflows, and assistants for information retrieval. ”",
+              "subsections": []
+            },
+            {
+              "heading": "Establish Security and Governance",
+              "level": 3,
+              "content": "Implement strong governance checks, define approval limits, and review AI agent decisions consistently to avoid risk and transparency issues.",
+              "subsections": []
+            },
+            {
+              "heading": "Measure and Optimize Outcomes",
+              "level": 3,
+              "content": "Track performance of AI agents, such as cost reduction, MTTR, ROI, and risk reduction. Continuously optimize their autonomy using insights from execution data.\n\nMoving beyond the experimental phase, adopting ServiceNow agentic AI is now a strategic imperative for modern enterprises. Just like team colleagues, these digital coworkers have proved themselves to be excellent partners for enterprises for enhanced productivity and revenue growth with autonomy, goal-oriented decisions, and self-learning techniques.\n\nScale and optimize your digital workforce with Suma Soft’s ServiceNow consultancy services.",
+              "subsections": []
+            }
+          ]
+        },
+        {
+          "heading": "FAQs",
+          "level": 2,
+          "content": "",
+          "subsections": [
+            {
+              "heading": "How is ServiceNow Agentic AI different from traditional automation?",
+              "level": 3,
+              "content": "",
+              "subsections": []
+            },
+            {
+              "heading": "How is ServiceNow Agentic AI different from traditional automation?",
+              "level": 3,
+              "content": "ServiceNow agentic AI executes multi-step and complex workflows autonomously, unlike rule-based traditional automation that requires manual intervention.",
+              "subsections": [
+                {
+                  "heading": "How does ServiceNow Agentic AI coexist with human teams?",
+                  "level": 4,
+                  "content": "",
+                  "subsections": []
+                }
+              ]
+            },
+            {
+              "heading": "How does ServiceNow Agentic AI coexist with human teams?",
+              "level": 3,
+              "content": "ServiceNow agentic AI as digital coworkers handles the execution of complex workflows, while human teams focus on approvals, escalations, and governance.",
+              "subsections": [
+                {
+                  "heading": "How can enterprises measure ROI from ServiceNow Agentic AI?",
+                  "level": 4,
+                  "content": "",
+                  "subsections": []
+                }
+              ]
+            },
+            {
+              "heading": "How can enterprises measure ROI from ServiceNow Agentic AI?",
+              "level": 3,
+              "content": "Enterprises can measure ROI through:\n\nReduced Mean Time to Resolve (MTTR)\n\nLower operational costs\n\nHigher employee productivity\n\nReduced compliance risk",
+              "subsections": [
+                {
+                  "heading": "How can virtual AI team members improve over time?",
+                  "level": 4,
+                  "content": "",
+                  "subsections": []
+                }
+              ]
+            },
+            {
+              "heading": "How can virtual AI team members improve over time?",
+              "level": 3,
+              "content": "AI coworkers can learn and adapt continuously to execution outcomes, feedback loops, and data changes within ServiceNow.",
+              "subsections": [
+                {
+                  "heading": "What should enterprises check before implementing agentic AI as a virtual coworker?",
+                  "level": 4,
+                  "content": "",
+                  "subsections": []
+                }
+              ]
+            },
+            {
+              "heading": "What should enterprises check before implementing agentic AI as a virtual coworker?",
+              "level": 3,
+              "content": "Key considerations for enterprises before implementing agentic AI:\n\nStandardized workflows\n\nAccurate and reliable data and CMDB\n\nEstablished governance\n\nTrained teams",
+              "subsections": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "text": "According to IDC",
+      "url": "https://my.idc.com/getdoc.jsp?containerId=prAP53273825"
+    },
+    {
+      "text": "As per Gartner’s",
+      "url": "https://www.gartner.com/en/newsroom/press-releases/2025-08-05-gartner-hype-cycle-identifies-top-ai-innovations-in-2025"
+    },
+    {
+      "text": "ServiceNow Agentic AI services",
+      "url": "https://www.sumasoft.com/business-services/servicenow-agentic-ai-services"
+    },
+    {
+      "text": "ServiceNow studies",
+      "url": "https://newsroom.servicenow.com/press-releases/details/2025/ServiceNow-Extends-End-to-End-AI-Agent-Orchestration-With-Agentic-Workforce-Management/default.aspx"
+    },
+    {
+      "text": "proactive self-service support",
+      "url": "https://www.sumasoft.com/blogs/how-servicenow-agentic-ai-chatbots-deliver-smarter-user-experience"
+    },
+    {
+      "text": "ServiceNow agentic AI chatbots",
+      "url": "https://www.sumasoft.com/blogs/why-enterprises-are-moving-from-chatbots-to-servicenow-agentic-ai"
+    },
+    {
+      "text": "Gartner",
+      "url": "https://www.gartner.com/en/newsroom/press-releases/2025-06-25-gartner-predicts-over-40-percent-of-agentic-ai-projects-will-be-canceled-by-end-of-2027"
+    }
+  ],
+  "images": [
+    {
+      "url": "https://www.sumasoft.com/wp-content/uploads/2026/04/How-ServiceNow-Agentic-AI-Transforms-Workflows-across-Enterprises.webp",
+      "alt": "How ServiceNow Agentic AI Transforms Workflows across Enterprises",
+      "title": null
+    }
+  ],
+  "tables": [
+    [
+      [
+        "Category",
+        "Rule-based Automation",
+        "Agentic AI in ServiceNow"
+      ],
+      [
+        "Work Execution",
+        "Human-led, disconnected tools",
+        "AI-led, autonomous execution"
+      ],
+      [
+        "Task Handling",
+        "Only repetitive tasks with manual handling",
+        "Repetitive tasks and multi-step workflows with automation"
+      ],
+      [
+        "Decision-making",
+        "Slower, inconsistent, human-driven",
+        "Real-time and context-aware decisions"
+      ],
+      [
+        "Availability",
+        "Limited due to manual intervention",
+        "24/7 availability due to agentic AI automation"
+      ],
+      [
+        "Cost Structure",
+        "Increasing cost with scale",
+        "Lower cost-to-serve through automation"
+      ],
+      [
+        "Role in Enterprise",
+        "Support function",
+        "Strategic digital coworker"
+      ]
+    ]
+  ],
+  "relationships": {
+    "related_content": []
+  },
+  "structured_metadata": {
+    "json_ld": [
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "BlogPosting",
+            "@id": "https://www.sumasoft.com/blogs/what-is-servicenow-agentic-ai-how-digital-coworkers-are-changing-enterprise-automation/#blogposting",
+            "mainEntityOfPage": {
+              "@id": "https://www.sumasoft.com/blogs/what-is-servicenow-agentic-ai-how-digital-coworkers-are-changing-enterprise-automation/#webpage"
+            },
+            "headline": "What is ServiceNow Agentic AI? How Digital Coworkers Are Changing Enterprise Automation",
+            "description": "Discover how ServiceNow agentic AI acts as digital coworkers to execute complex workflows and scale enterprise operations securely.",
+            "image": {
+              "@type": "ImageObject",
+              "url": "https://www.sumasoft.com/wp-content/uploads/2026/04/Blog-3-1-300x168.webp",
+              "width": 1200,
+              "height": 630
+            },
+            "datePublished": "2026-04-22T10:34:43+00:00",
+            "dateModified": "2026-08-14T07:20:15+00:00",
+            "inLanguage": "en",
+            "articleSection": "ServiceNow",
+            "keywords": [
+              "ServiceNow agentic AI",
+              "Digital coworkers"
+            ],
+            "author": {
+              "@type": "Organization",
+              "@id": "https://www.sumasoft.com/#organization",
+              "name": "Suma Soft"
+            },
+            "publisher": {
+              "@id": "https://www.sumasoft.com/#organization"
+            },
+            "isPartOf": {
+              "@id": "https://www.sumasoft.com/blogs/what-is-servicenow-agentic-ai-how-digital-coworkers-are-changing-enterprise-automation/#webpage"
+            }
+          },
+          {
+            "@type": "WebPage",
+            "@id": "https://www.sumasoft.com/blogs/what-is-servicenow-agentic-ai-how-digital-coworkers-are-changing-enterprise-automation/#webpage",
+            "url": "https://www.sumasoft.com/blogs/what-is-servicenow-agentic-ai-how-digital-coworkers-are-changing-enterprise-automation/",
+            "name": "What is ServiceNow Agentic AI? How Digital Coworkers Are Changing Enterprise Automation",
+            "isPartOf": {
+              "@id": "https://www.sumasoft.com/#website"
+            },
+            "breadcrumb": {
+              "@id": "https://www.sumasoft.com/blogs/what-is-servicenow-agentic-ai-how-digital-coworkers-are-changing-enterprise-automation/#breadcrumb"
+            }
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://www.sumasoft.com/blogs/what-is-servicenow-agentic-ai-how-digital-coworkers-are-changing-enterprise-automation/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://www.sumasoft.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Blogs",
+                "item": "https://www.sumasoft.com/blogs/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "ServiceNow",
+                "item": "https://www.sumasoft.com/blogs/servicenow/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 4,
+                "name": "What is ServiceNow Agentic AI? How Digital Coworkers Are Changing Enterprise Automation",
+                "item": "https://www.sumasoft.com/blogs/what-is-servicenow-agentic-ai-how-digital-coworkers-are-changing-enterprise-automation/"
+              }
+            ]
+          },
+          {
+            "@type": "FAQPage",
+            "@id": "https://www.sumasoft.com/blogs/what-is-servicenow-agentic-ai-how-digital-coworkers-are-changing-enterprise-automation/#faq",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "How is ServiceNow Agentic AI different from traditional automation?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "ServiceNow agentic AI executes multi-step and complex workflows autonomously, unlike rule-based traditional automation that requires manual intervention."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "How does ServiceNow Agentic AI coexist with human teams?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "ServiceNow agentic AI as digital coworkers handles the execution of complex workflows, while human teams focus on approvals, escalations, and governance."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "How can enterprises measure ROI from ServiceNow Agentic AI?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Enterprises can measure ROI from ServiceNow Agentic AI through reduced Mean Time to Resolve (MTTR), lower operational costs, improved employee productivity, and minimized compliance risks across business operations."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "How can virtual AI team members improve over time?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "AI coworkers can learn and adapt continuously to execution outcomes, feedback loops, and data changes within ServiceNow."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "What should enterprises check before implementing agentic AI as a virtual coworker?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Before implementing agentic AI, enterprises should ensure they have standardized workflows, accurate and reliable data with a well-maintained CMDB, established governance frameworks, and properly trained teams to support successful adoption and execution."
+                }
+              }
+            ]
+          },
+          {
+            "@type": "Organization",
+            "@id": "https://www.sumasoft.com/#organization",
+            "name": "Suma Soft",
+            "url": "https://www.sumasoft.com/",
+            "logo": {
+              "@type": "ImageObject",
+              "url": "https://www.sumasoft.com/wp-content/uploads/2021/02/suma-soft-logo-1-218x116.png",
+              "width": 218,
+              "height": 116
+            },
+            "sameAs": [
+              "https://www.facebook.com/SumaSoftPvtLtd/",
+              "https://x.com/SumaSoftPvtLtd",
+              "https://www.linkedin.com/company/suma-soft-pvt-ltd",
+              "https://www.youtube.com/c/SumaSoft1",
+              "https://www.instagram.com/sumasoftpvtlimited/"
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://www.sumasoft.com/#website",
+            "url": "https://www.sumasoft.com/",
+            "name": "Suma Soft",
+            "description": "Suma Soft delivers end-to-end digital transformation for global enterprises through Software Development, Support, Cybersecurity, AI, Cloud Services, ServiceNow, Salesforce, Microsoft Fabric, and BPM.",
+            "inLanguage": "en",
+            "potentialAction": {
+              "@type": "SearchAction",
+              "target": "https://www.sumasoft.com/?s={search_term_string}",
+              "query-input": "required name=search_term_string"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "metadata": {
+    "fetch_method": "requests",
+    "http_status": 200,
+    "scraped_at": "2026-12-02T06:34:13.461163",
+    "fallback_reason": null,
+    "response_length": 428684,
+    "extracted_text_length": 8813,
+    "content_selection_strategy": "page_elementor"
+  }
+}

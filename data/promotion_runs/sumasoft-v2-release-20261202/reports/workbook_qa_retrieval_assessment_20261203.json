@@ -1,0 +1,126 @@
+{
+  "assessment_date": "2026-12-03",
+  "status": "completed_with_follow_up_required",
+  "promotion_decision": "not_promoted",
+  "active_retrieval_mode_changed": false,
+  "workbook": {
+    "path": "Sumasoft_Knowledge_based_AI_Chatbot_Testing_Results.xlsx",
+    "sheets": [
+      "QA Result",
+      "Retesting QA Result "
+    ],
+    "rows_per_sheet": 192,
+    "unique_cases_after_deduplication": 192,
+    "sheet_comparison": "Content-equivalent across A:K after trimming whitespace; not byte-exact because of trailing whitespace in some cells.",
+    "historical_status_counts": {
+      "PASS": 119,
+      "FAIL": 73
+    },
+    "historical_status_usage": "Context only; prior status was not treated as a current retrieval result."
+  },
+  "environment": {
+    "status": "repaired_and_verified",
+    "project_virtual_environment": "chatbot/.venv",
+    "root_virtual_environment": ".venv -> chatbot/.venv",
+    "preserved_backups": [
+      ".venv.corrupt-20261203",
+      "chatbot/.venv.corrupt-20261203"
+    ],
+    "qa_requirements": "requirements-qa.txt",
+    "pip_check": "passed",
+    "pipeline_cli_bootstrap": "passed",
+    "cuda": "unavailable; tested CPU fallback",
+    "local_postgresql": "verified through retrieval evaluations",
+    "local_ollama": "verified through end-to-end generation",
+    "unit_tests": {
+      "passed": 35,
+      "failed": 0
+    }
+  },
+  "evaluation_scope": {
+    "total_unique_cases": 192,
+    "exact_source_retrieval_cases": 138,
+    "separate_conversation_generation_security_or_missing_reference_cases": 54,
+    "metric_definition": "Exact match of the workbook expected URL after preferred/alias URL normalization. This is a strict source-ranking metric, not answer correctness."
+  },
+  "v2_semantic": {
+    "collection": "Suma Soft v2 2026-12-02",
+    "expected_source_coverage": 0.8841,
+    "expected_source_present_cases": 122,
+    "expected_source_absent_cases": 16,
+    "present_source_metrics": {
+      "recall_at_1": 0.5,
+      "recall_at_3": 0.6311,
+      "recall_at_5": 0.6967,
+      "recall_at_20": 0.8361,
+      "mrr_at_20": 0.5854
+    }
+  },
+  "legacy_vs_v2_common_122_case_cohort": {
+    "legacy": {
+      "recall_at_1": 0.4672,
+      "recall_at_3": 0.5738,
+      "recall_at_5": 0.6557,
+      "recall_at_20": 0.8279,
+      "mrr_at_20": 0.5566
+    },
+    "v2": {
+      "recall_at_1": 0.5,
+      "recall_at_3": 0.6311,
+      "recall_at_5": 0.6967,
+      "recall_at_20": 0.8361,
+      "mrr_at_20": 0.5854
+    },
+    "verdict": "V2 is better on every aggregate metric on the fair common cohort, although 32 individual ranks worsened and 7 previously top-20 cases regressed outside top 20."
+  },
+  "semantic_vs_hybrid_common_122_case_cohort": {
+    "semantic": {
+      "recall_at_1": 0.5,
+      "recall_at_3": 0.6311,
+      "recall_at_5": 0.6967,
+      "recall_at_20": 0.8361,
+      "mrr_at_20": 0.5854
+    },
+    "hybrid": {
+      "recall_at_1": 0.5082,
+      "recall_at_3": 0.6557,
+      "recall_at_5": 0.6967,
+      "recall_at_20": 0.8197,
+      "mrr_at_20": 0.5987
+    },
+    "verdict": "Do not enable current hybrid mode: top-3 and MRR improve slightly, but top-20 recall regresses, 34 ranks worsen versus 18 improvements, and five semantic top-20 hits are lost while only three are recovered."
+  },
+  "end_to_end_smoke_tests": [
+    {
+      "question": "Where is Suma Soft's India HQ?",
+      "source": "QA Result / Retesting QA Result, LOC-001",
+      "result": "passed",
+      "answer_behavior": "Returned the Pune India HQ address.",
+      "citation_behavior": "Cited https://www.sumasoft.com/contact-us at rank 1 with the India HQ heading."
+    },
+    {
+      "question": "Where is Suma Soft headquartered in India?",
+      "source": "generated paraphrase of LOC-001",
+      "result": "safe_failure",
+      "answer_behavior": "Returned the insufficient-evidence response instead of fabricating.",
+      "citation_behavior": "No citation emitted because the relevant contact chunk was not in the top five.",
+      "diagnosis": "The environment and grounding guard worked; semantic retrieval is insufficiently robust to this paraphrase."
+    }
+  ],
+  "next_phase": [
+    "Review the 16 absent workbook URLs and classify each as obsolete historical expectation, valid alias to a current page, or genuine corpus gap.",
+    "Triage the 20 v2 semantic misses with present sources and the seven common-cohort top-20 regressions.",
+    "Add paraphrase variants and general retrieval regression tests without hard-coding answer rules for individual questions.",
+    "Improve retrieval generically using page/heading-aware scoring or a calibrated reranker, then rerun semantic and hybrid benchmarks on the same fixed cohort.",
+    "Build separate answer, citation, conversation-context, hallucination, negative, security, and response-format evaluators for the 54 cases that exact-source retrieval metrics cannot judge."
+  ],
+  "artifacts": [
+    "scripts/evaluate_retrieval_from_workbook.py",
+    "scripts/compare_retrieval_evaluations.py",
+    "workbook_retrieval_v2_evaluation.json",
+    "workbook_retrieval_legacy_evaluation.json",
+    "workbook_retrieval_v2_hybrid_evaluation.json",
+    "workbook_retrieval_legacy_vs_v2_common_cohort.json",
+    "workbook_retrieval_v2_semantic_vs_hybrid.json"
+  ]
+}

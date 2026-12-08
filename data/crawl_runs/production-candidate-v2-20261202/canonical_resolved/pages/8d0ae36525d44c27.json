@@ -1,0 +1,370 @@
+{
+  "aliases": [],
+  "site": {
+    "name": "Suma Soft",
+    "homepage_url": "https://www.sumasoft.com/"
+  },
+  "navigation_path": [],
+  "navigation_paths": [],
+  "navigation_status": "not_derived",
+  "page": {
+    "url": "https://www.sumasoft.com/case-studies/enterprise-salesforce-transformation-for-an-insurance-company",
+    "canonical_url": "https://www.sumasoft.com/case-studies/enterprise-salesforce-transformation-for-an-insurance-company",
+    "canonical_url_source": "html",
+    "title": "Strategic Salesforce Solutions for Insurance | Suma Soft",
+    "description": "Maximize agent productivity across your network. Our consultants deploy custom Lightning interfaces and role-based dashboards for clear pipeline tracking.",
+    "category": "Case Studies",
+    "subcategory": "Enterprise Salesforce Transformation For An Insurance Company",
+    "content": {
+      "sections": [
+        {
+          "heading": "Enterprise Salesforce Transformation for an Insurance Company",
+          "level": 1,
+          "content": "",
+          "subsections": [
+            {
+              "heading": "Client",
+              "level": 2,
+              "content": "The Client is a large insurance company operating across multiple regions, offering life, health, and general insurance products with a wide network of agents and partners. To modernize its CRM ecosystem and streamline business operations, the Client partnered with Suma Soft’s Salesforce Professional Services team to design and implement a scalable enterprise transformation strategy.",
+              "subsections": []
+            },
+            {
+              "heading": "Challenges",
+              "level": 2,
+              "content": "The Client was operating with multiple disconnected systems for managing sales, customer service, and policy processing. This created significant inefficiencies across business operations.\n\nLack of a unified customer view across departments\n\nManual and time-consuming policy issuance processes\n\nLow visibility into sales pipeline and agent performance\n\nDisconnected communication between sales, underwriting, and support teams\n\nHigh dependency on legacy systems limiting scalability\n\nDelays in customer support response due to fragmented systems\n\nAs a result, the Client struggled with low operational efficiency, delayed decision-making, and inconsistent customer experience .",
+              "subsections": []
+            },
+            {
+              "heading": "Solution",
+              "level": 2,
+              "content": "Through Suma Soft’s Salesforce Professional Services, the Client’s business processes, operational challenges, and technology landscape were evaluated to design a comprehensive Salesforce implementation roadmap aligned with business objectives.",
+              "subsections": [
+                {
+                  "heading": "1. End-to-End Salesforce Implementation",
+                  "level": 3,
+                  "content": "A centralized CRM system was implemented using Salesforce to unify customer data, sales operations, and service workflows.",
+                  "subsections": []
+                },
+                {
+                  "heading": "2. Sales Process Automation",
+                  "level": 3,
+                  "content": "Salesforce Sales Cloud helped with automated lead and opportunity management workflows\n\nReal-time pipeline visibility was enabled\n\nAgent performance tracking dashboards were implemented",
+                  "subsections": []
+                },
+                {
+                  "heading": "3. Service Cloud Deployment",
+                  "level": 3,
+                  "content": "Case management system introduced for customer support\n\nSLA-based workflows automated\n\nOmni-channel support enabled for faster resolution",
+                  "subsections": []
+                },
+                {
+                  "heading": "4. System Integration",
+                  "level": 3,
+                  "content": "As part of the Salesforce Integration strategy , a robust integration framework connected Salesforce with policy administration systems, third-party verification platforms, and internal databases to enable secure, real-time data exchange.\n\nPolicy administration systems\n\nThird-party verification systems\n\nInternal databases\n\nThis ensured seamless data flow across all business functions. Similar to how integrated systems enable real-time data access and improved collaboration , the solution eliminated the need to switch between platforms.",
+                  "subsections": []
+                },
+                {
+                  "heading": "5. Data Migration & Consolidation",
+                  "level": 3,
+                  "content": "Legacy customer and policy data migrated to Salesforce\n\nData cleansing and structuring ensured high-quality insights",
+                  "subsections": []
+                },
+                {
+                  "heading": "6. Customization & UI Optimization",
+                  "level": 3,
+                  "content": "Custom workflows for underwriting and claims\n\nUser-friendly Lightning interface for higher adoption\n\nRole-based dashboards for executives and operational teams",
+                  "subsections": []
+                }
+              ]
+            },
+            {
+              "heading": "Result",
+              "level": 2,
+              "content": "The Salesforce transformation enabled the Client to streamline operations, improve decision-making, and deliver a consistent customer experience. By combining Salesforce Professional Services , enterprise implementation expertise, cloud-specific capabilities, and seamless integrations, the organization established a scalable CRM foundation that continues to support business expansion and digital innovation.\n\n35% faster policy issuance process\n\n28% increase in agent productivity\n\nSingle unified customer view across departments\n\n40% reduction in manual tasks\n\nImproved customer response time and satisfaction\n\nReal-time business insights for leadership decision-making\n\nThe Client achieved a future-ready CRM ecosystem through Suma Soft’s Salesforce Professional Services , supported by a structured Salesforce Implementation , advanced Salesforce Sales Cloud and Salesforce Service Cloud capabilities, and seamless Salesforce Integration with core business systems. The modernized platform continues to improve operational efficiency, customer engagement, and long-term business scalability.",
+              "subsections": []
+            },
+            {
+              "heading": "Technology",
+              "level": 2,
+              "content": "",
+              "subsections": [
+                {
+                  "heading": "Salesforce Sales Cloud",
+                  "level": 3,
+                  "content": "",
+                  "subsections": []
+                },
+                {
+                  "heading": "Salesforce Service Cloud",
+                  "level": 3,
+                  "content": "",
+                  "subsections": []
+                },
+                {
+                  "heading": "Salesforce Platform (Lightning)",
+                  "level": 3,
+                  "content": "",
+                  "subsections": []
+                },
+                {
+                  "heading": "REST APIs",
+                  "level": 3,
+                  "content": "",
+                  "subsections": []
+                },
+                {
+                  "heading": "Middleware for Integration",
+                  "level": 3,
+                  "content": "",
+                  "subsections": []
+                },
+                {
+                  "heading": "Data Migration Tools",
+                  "level": 3,
+                  "content": "",
+                  "subsections": []
+                },
+                {
+                  "heading": "Our Other Case Studies",
+                  "level": 3,
+                  "content": "",
+                  "subsections": [
+                    {
+                      "heading": "Let's Create Prosperity For Us And Brighter Future Together",
+                      "level": 5,
+                      "content": "",
+                      "subsections": [
+                        {
+                          "heading": "We focus on the IT solutions, so you can focus on your business. See what we can do for you today!",
+                          "level": 6,
+                          "content": "Let's Connect !",
+                          "subsections": []
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "links": [
+      {
+        "text": "Salesforce Professional Services",
+        "url": "https://www.sumasoft.com/digital/salesforce-professional-services"
+      },
+      {
+        "text": "Salesforce implementation",
+        "url": "https://www.sumasoft.com/digital/salesforce-implementation-services"
+      },
+      {
+        "text": "Salesforce Sales Cloud",
+        "url": "https://www.sumasoft.com/digital/salesforce-sales-cloud"
+      },
+      {
+        "text": "Salesforce Integration strategy",
+        "url": "https://www.sumasoft.com/digital/salesforce-integration-services"
+      },
+      {
+        "text": "Salesforce Implementation",
+        "url": "https://www.sumasoft.com/digital/salesforce-implementation-services"
+      },
+      {
+        "text": "Salesforce Service Cloud",
+        "url": "https://www.sumasoft.com/digital/salesforce-service-cloud"
+      },
+      {
+        "text": "Salesforce Integration",
+        "url": "https://www.sumasoft.com/digital/salesforce-integration-services"
+      },
+      {
+        "text": "Let's Connect !",
+        "url": "https://www.sumasoft.com/contact-us"
+      }
+    ],
+    "images": [
+      {
+        "url": "https://www.sumasoft.com/wp-content/uploads/2026/06/Enterprise-Salesforce-Transformation-Client-Section.webp",
+        "alt": "Enterprise Salesforce Transformation Client Section",
+        "title": null
+      },
+      {
+        "url": "https://www.sumasoft.com/wp-content/uploads/2026/06/Enterprise-Salesforce-Transformation-Chal-Challenge_1.webp",
+        "alt": "Enterprise Salesforce Transformation Chal Challenge_1",
+        "title": null
+      },
+      {
+        "url": "https://www.sumasoft.com/wp-content/uploads/2026/06/Enterprise-Salesforce-Transformation-Chal-Challenge_2.webp",
+        "alt": "Enterprise Salesforce Transformation Chal Challenge_2",
+        "title": null
+      },
+      {
+        "url": "https://www.sumasoft.com/wp-content/uploads/2026/06/Enterprise-Salesforce-Transformation-Solution-Section_1.webp",
+        "alt": "Enterprise Salesforce Transformation Solution Section_1",
+        "title": null
+      },
+      {
+        "url": "https://www.sumasoft.com/wp-content/uploads/2026/06/Enterprise-Salesforce-Transformation-Solution-Section_2.webp",
+        "alt": "Enterprise Salesforce Transformation Solution Section_2",
+        "title": null
+      },
+      {
+        "url": "https://www.sumasoft.com/wp-content/uploads/2026/06/Enterprise-Salesforce-Transformation-Solution-Section_3.webp",
+        "alt": "Enterprise Salesforce Transformation Solution Section_3",
+        "title": null
+      }
+    ],
+    "tables": [],
+    "relationships": {
+      "related_content": []
+    },
+    "structured_metadata": {
+      "json_ld": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "WebPage",
+              "@id": "https://www.sumasoft.com/case-studies/enterprise-salesforce-transformation-for-an-insurance-company/",
+              "url": "https://www.sumasoft.com/case-studies/enterprise-salesforce-transformation-for-an-insurance-company/",
+              "name": "Strategic Salesforce Solutions for Insurance | Suma Soft",
+              "isPartOf": {
+                "@id": "https://www.sumasoft.com/#website"
+              },
+              "primaryImageOfPage": {
+                "@id": "https://www.sumasoft.com/case-studies/enterprise-salesforce-transformation-for-an-insurance-company/#primaryimage"
+              },
+              "image": {
+                "@id": "https://www.sumasoft.com/case-studies/enterprise-salesforce-transformation-for-an-insurance-company/#primaryimage"
+              },
+              "thumbnailUrl": "https://www.sumasoft.com/wp-content/uploads/2026/06/Enterprise-Salesforce-Transformation-for-an-Insurance-Company.webp",
+              "datePublished": "2026-06-04T09:04:25+00:00",
+              "dateModified": "2026-08-25T10:21:05+00:00",
+              "description": "Maximize agent productivity across your network. Our consultants deploy custom Lightning interfaces and role-based dashboards for clear pipeline tracking.",
+              "breadcrumb": {
+                "@id": "https://www.sumasoft.com/case-studies/enterprise-salesforce-transformation-for-an-insurance-company/#breadcrumb"
+              },
+              "inLanguage": "en-US",
+              "potentialAction": [
+                {
+                  "@type": "ReadAction",
+                  "target": [
+                    "https://www.sumasoft.com/case-studies/enterprise-salesforce-transformation-for-an-insurance-company/"
+                  ]
+                }
+              ]
+            },
+            {
+              "@type": "ImageObject",
+              "inLanguage": "en-US",
+              "@id": "https://www.sumasoft.com/case-studies/enterprise-salesforce-transformation-for-an-insurance-company/#primaryimage",
+              "url": "https://www.sumasoft.com/wp-content/uploads/2026/06/Enterprise-Salesforce-Transformation-for-an-Insurance-Company.webp",
+              "contentUrl": "https://www.sumasoft.com/wp-content/uploads/2026/06/Enterprise-Salesforce-Transformation-for-an-Insurance-Company.webp",
+              "width": 1440,
+              "height": 321,
+              "caption": "Enterprise Salesforce Transformation for an Insurance Company"
+            },
+            {
+              "@type": "BreadcrumbList",
+              "@id": "https://www.sumasoft.com/case-studies/enterprise-salesforce-transformation-for-an-insurance-company/#breadcrumb",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Portfolios",
+                  "item": "https://www.sumasoft.com/portfolios/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "Case Studies",
+                  "item": "https://www.sumasoft.com/case-studies/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 3,
+                  "name": "Enterprise Salesforce Transformation for an Insurance Company"
+                }
+              ]
+            },
+            {
+              "@type": "WebSite",
+              "@id": "https://www.sumasoft.com/#website",
+              "url": "https://www.sumasoft.com/",
+              "name": "Suma Soft",
+              "description": "Reimagining Digital Prosperity",
+              "publisher": {
+                "@id": "https://www.sumasoft.com/#organization"
+              },
+              "potentialAction": [
+                {
+                  "@type": "SearchAction",
+                  "target": {
+                    "@type": "EntryPoint",
+                    "urlTemplate": "https://www.sumasoft.com/?s={search_term_string}"
+                  },
+                  "query-input": {
+                    "@type": "PropertyValueSpecification",
+                    "valueRequired": true,
+                    "valueName": "search_term_string"
+                  }
+                }
+              ],
+              "inLanguage": "en-US"
+            },
+            {
+              "@type": "Organization",
+              "@id": "https://www.sumasoft.com/#organization",
+              "name": "Suma Soft",
+              "url": "https://www.sumasoft.com/",
+              "logo": {
+                "@type": "ImageObject",
+                "inLanguage": "en-US",
+                "@id": "https://www.sumasoft.com/#/schema/logo/image/",
+                "url": "https://www.sumasoft.com/wp-content/uploads/2021/02/suma-soft-logo-1.png",
+                "contentUrl": "https://www.sumasoft.com/wp-content/uploads/2021/02/suma-soft-logo-1.png",
+                "width": 842,
+                "height": 446,
+                "caption": "Suma Soft"
+              },
+              "image": {
+                "@id": "https://www.sumasoft.com/#/schema/logo/image/"
+              },
+              "sameAs": [
+                "https://www.facebook.com/SumaSoftPvtLtd/",
+                "https://x.com/SumaSoftPvtLtd",
+                "https://www.instagram.com/sumasoftpvtlimited/",
+                "https://www.linkedin.com/company/suma-soft-pvt-ltd/",
+                "https://www.youtube.com/c/SumaSoft1"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "extraction_metadata": {
+      "fetch_method": "requests",
+      "http_status": 200,
+      "scraped_at": "2026-12-02T07:22:03.178662",
+      "fallback_reason": null,
+      "response_length": 415780,
+      "extracted_text_length": 3678,
+      "content_selection_strategy": "page_elementor",
+      "heading_source": "dom",
+      "description_source": "meta_description"
+    }
+  },
+  "preferred_url": "https://www.sumasoft.com/case-studies/enterprise-salesforce-transformation-for-an-insurance-company",
+  "schema_version": "2.0",
+  "page_id": "8d0ae36525d44c27",
+  "resolution_status": "unique",
+  "provenance": {
+    "source_files": [
+      "16b83a0eb96f5e4b97ca9d73661e9589.json"
+    ],
+    "record_count": 1,
+    "minimum_content_similarity": 1.0
+  }
+}

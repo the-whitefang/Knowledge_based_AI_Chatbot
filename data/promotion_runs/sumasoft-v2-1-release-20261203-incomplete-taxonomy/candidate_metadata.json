@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0",
+  "status": "validated",
+  "started_at": "2026-12-03T09:48:28.612476+00:00",
+  "source_pages": "/home/abhilash.venugopal/Desktop/GENERIC_CHAT-BOT_1/data/promotion_runs/sumasoft-v2-release-20261202/pages",
+  "archive_url": "https://www.sumasoft.com/case-studies",
+  "taxonomy_url": "https://www.sumasoft.com/",
+  "database_mutated": false,
+  "finished_at": "2026-12-03T09:48:43.812339+00:00",
+  "source_page_count": 464,
+  "candidate_page_count": 465,
+  "case_study_relationships": 84,
+  "service_taxonomy_nodes": 81,
+  "qa_expectations_manifest": "/home/abhilash.venugopal/Desktop/GENERIC_CHAT-BOT_1/data/promotion_runs/sumasoft-v2-1-release-20261203/qa/sumasoft-v2.1-20261203.json",
+  "quality_summary": {
+    "errors": 0,
+    "warnings": 4
+  }
+}

@@ -1,0 +1,160 @@
+{
+  "aliases": [],
+  "site": {
+    "name": "Suma Soft",
+    "homepage_url": "https://www.sumasoft.com/"
+  },
+  "navigation_path": [],
+  "navigation_paths": [],
+  "navigation_status": "not_derived",
+  "page": {
+    "url": "https://www.sumasoft.com/apparel-garment-industry",
+    "canonical_url": "https://www.sumasoft.com/apparel-garment-industry",
+    "canonical_url_source": "html",
+    "title": "Apparel & Garment Industry - Suma Soft",
+    "description": "It appears you don’t have a PDF plugin for this browser. You can click heretodownload the PDF file.",
+    "category": "Apparel Garment Industry",
+    "subcategory": null,
+    "content": {
+      "sections": [
+        {
+          "heading": "Root",
+          "level": 0,
+          "content": "It appears you don't have a PDF plugin for this browser. You can click here\n to\n download the PDF file.",
+          "subsections": []
+        }
+      ]
+    },
+    "links": [
+      {
+        "text": "click here\n                to\n                download the PDF file.",
+        "url": "https://www.sumasoft.com/wp-content/uploads/2023/09/Apparel-Garment-Industry.pdf"
+      }
+    ],
+    "images": [],
+    "tables": [],
+    "relationships": {
+      "related_content": []
+    },
+    "structured_metadata": {
+      "json_ld": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "WebPage",
+              "@id": "https://www.sumasoft.com/apparel-garment-industry/",
+              "url": "https://www.sumasoft.com/apparel-garment-industry/",
+              "name": "Apparel &amp; Garment Industry - Suma Soft",
+              "isPartOf": {
+                "@id": "https://www.sumasoft.com/#website"
+              },
+              "datePublished": "2023-09-01T09:59:05+00:00",
+              "dateModified": "2024-03-03T17:34:20+00:00",
+              "breadcrumb": {
+                "@id": "https://www.sumasoft.com/apparel-garment-industry/#breadcrumb"
+              },
+              "inLanguage": "en-US",
+              "potentialAction": [
+                {
+                  "@type": "ReadAction",
+                  "target": [
+                    "https://www.sumasoft.com/apparel-garment-industry/"
+                  ]
+                }
+              ]
+            },
+            {
+              "@type": "BreadcrumbList",
+              "@id": "https://www.sumasoft.com/apparel-garment-industry/#breadcrumb",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Apparel &amp; Garment Industry",
+                  "item": "https://www.sumasoft.com/apparel-garment-industry/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "Apparel &amp; Garment Industry"
+                }
+              ]
+            },
+            {
+              "@type": "WebSite",
+              "@id": "https://www.sumasoft.com/#website",
+              "url": "https://www.sumasoft.com/",
+              "name": "Suma Soft",
+              "description": "Reimagining Digital Prosperity",
+              "publisher": {
+                "@id": "https://www.sumasoft.com/#organization"
+              },
+              "potentialAction": [
+                {
+                  "@type": "SearchAction",
+                  "target": {
+                    "@type": "EntryPoint",
+                    "urlTemplate": "https://www.sumasoft.com/?s={search_term_string}"
+                  },
+                  "query-input": {
+                    "@type": "PropertyValueSpecification",
+                    "valueRequired": true,
+                    "valueName": "search_term_string"
+                  }
+                }
+              ],
+              "inLanguage": "en-US"
+            },
+            {
+              "@type": "Organization",
+              "@id": "https://www.sumasoft.com/#organization",
+              "name": "Suma Soft",
+              "url": "https://www.sumasoft.com/",
+              "logo": {
+                "@type": "ImageObject",
+                "inLanguage": "en-US",
+                "@id": "https://www.sumasoft.com/#/schema/logo/image/",
+                "url": "https://www.sumasoft.com/wp-content/uploads/2021/02/suma-soft-logo-1.png",
+                "contentUrl": "https://www.sumasoft.com/wp-content/uploads/2021/02/suma-soft-logo-1.png",
+                "width": 842,
+                "height": 446,
+                "caption": "Suma Soft"
+              },
+              "image": {
+                "@id": "https://www.sumasoft.com/#/schema/logo/image/"
+              },
+              "sameAs": [
+                "https://www.facebook.com/SumaSoftPvtLtd/",
+                "https://x.com/SumaSoftPvtLtd",
+                "https://www.instagram.com/sumasoftpvtlimited/",
+                "https://www.linkedin.com/company/suma-soft-pvt-ltd/",
+                "https://www.youtube.com/c/SumaSoft1"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "extraction_metadata": {
+      "fetch_method": "selenium",
+      "http_status": 200,
+      "scraped_at": "2026-12-02T06:40:19.809778",
+      "fallback_reason": "Content appears to be an unrendered client-side shell",
+      "response_length": 377466,
+      "extracted_text_length": 103,
+      "content_selection_strategy": "page_elementor"
+    }
+  },
+  "preferred_url": "https://www.sumasoft.com/apparel-garment-industry",
+  "schema_version": "2.0",
+  "page_id": "af4e8fddeed75151",
+  "resolution_status": "unique",
+  "provenance": {
+    "source_files": [
+      "266475672d9ffa94a99a15f278d24347.json"
+    ],
+    "record_count": 1,
+    "minimum_content_similarity": 1.0
+  }
+}

@@ -1,0 +1,189 @@
+{
+  "url": "https://www.sumasoft.com/careers/customer_service_executive_us_voice_process",
+  "title": "Customer Service Executive – US Voice Process - Suma Soft",
+  "canonical_url": "https://www.sumasoft.com/careers/customer_service_executive_us_voice_process",
+  "canonical_url_source": "html",
+  "meta_description": "Customer Service Executive – US Voice Process Full TimeCompany Overview Suma Soft Inc, a US subsidiary of Suma Soft Private Limited, is a leading provider of IT services & consulting company delivering deep domain expertise, digital expertise, and innovation to help enterprises leverage digital processes and excel in their business. For more information please visit www.sumasoft.com ...",
+  "category": "Careers",
+  "subcategory": "Customer_Service_Executive_Us_Voice_Process",
+  "sections": [
+    {
+      "heading": "Customer Service Executive – US Voice Process",
+      "level": 1,
+      "content": "Full Time",
+      "subsections": [
+        {
+          "heading": "Company Overview",
+          "level": 4,
+          "content": "Suma Soft Inc, a US subsidiary of Suma Soft Private Limited, is a leading provider of IT services & consulting company delivering deep domain expertise, digital expertise, and innovation to help enterprises leverage digital processes and excel in their business. For more information please visit www.sumasoft.com\n\nFor over 20 years, we have built lasting relationships that have kept us on the cutting edge of innovation. We will endeavour to continue to inspire, transform, and create synergies that shape the digital world and ensure shared prosperity for all.",
+          "subsections": []
+        },
+        {
+          "heading": "Job Summary",
+          "level": 4,
+          "content": "We are looking for dynamic and customer focused professionals to join our US Voice Process team. The ideal candidate should possess excellent communication skills, a strong service mindset, and prior experience handling US-based customers.",
+          "subsections": []
+        },
+        {
+          "heading": "Key Responsibilities",
+          "level": 4,
+          "content": "Handle inbound and outbound calls for US customers\n\nMaintain accurate documentation and follow process guidelines\n\nEnsure customer satisfaction through effective communication",
+          "subsections": []
+        },
+        {
+          "heading": "Requirements and Qualifications",
+          "level": 4,
+          "content": "",
+          "subsections": [
+            {
+              "heading": "Education and Experience",
+              "level": 6,
+              "content": "Graduation in any stream\n\nMinimum 1 year of experience in US Voice Process\n\nExcellent verbal and written English communication skills\n\nStrong customer handling and problem-solving abilities Male candidates only",
+              "subsections": []
+            }
+          ]
+        },
+        {
+          "heading": "What We Offer",
+          "level": 4,
+          "content": "Competitive salary and bonus structure.\n\nComprehensive benefits package, including health insurance and paid time off.\n\nOpportunity to work with a leading IT services company and contribute to its growth and expansion in the US market.\n\nCollaborative and dynamic work environment with a team of experienced professionals.",
+          "subsections": []
+        },
+        {
+          "heading": "Want to Join Our Successful Team ?",
+          "level": 2,
+          "content": "We are always interested to meet potential team members to join our fast-growing, dynamic team of professionals.\n\nGet in Touch Now!",
+          "subsections": []
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "text": "Get in Touch Now!",
+      "url": "https://www.sumasoft.com"
+    }
+  ],
+  "images": [],
+  "tables": [],
+  "relationships": {
+    "related_content": []
+  },
+  "structured_metadata": {
+    "json_ld": [
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebPage",
+            "@id": "https://www.sumasoft.com/careers/customer_service_executive_us_voice_process/",
+            "url": "https://www.sumasoft.com/careers/customer_service_executive_us_voice_process/",
+            "name": "Customer Service Executive – US Voice Process - Suma Soft %",
+            "isPartOf": {
+              "@id": "https://www.sumasoft.com/#website"
+            },
+            "datePublished": "2026-01-23T15:16:10+00:00",
+            "dateModified": "2026-01-23T15:22:33+00:00",
+            "breadcrumb": {
+              "@id": "https://www.sumasoft.com/careers/customer_service_executive_us_voice_process/#breadcrumb"
+            },
+            "inLanguage": "en-US",
+            "potentialAction": [
+              {
+                "@type": "ReadAction",
+                "target": [
+                  "https://www.sumasoft.com/careers/customer_service_executive_us_voice_process/"
+                ]
+              }
+            ]
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://www.sumasoft.com/careers/customer_service_executive_us_voice_process/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Careers",
+                "item": "https://www.sumasoft.com/careers/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Careers",
+                "item": "https://www.sumasoft.com/careers/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "Customer Service Executive – US Voice Process"
+              }
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://www.sumasoft.com/#website",
+            "url": "https://www.sumasoft.com/",
+            "name": "Suma Soft",
+            "description": "Reimagining Digital Prosperity",
+            "publisher": {
+              "@id": "https://www.sumasoft.com/#organization"
+            },
+            "potentialAction": [
+              {
+                "@type": "SearchAction",
+                "target": {
+                  "@type": "EntryPoint",
+                  "urlTemplate": "https://www.sumasoft.com/?s={search_term_string}"
+                },
+                "query-input": {
+                  "@type": "PropertyValueSpecification",
+                  "valueRequired": true,
+                  "valueName": "search_term_string"
+                }
+              }
+            ],
+            "inLanguage": "en-US"
+          },
+          {
+            "@type": "Organization",
+            "@id": "https://www.sumasoft.com/#organization",
+            "name": "Suma Soft",
+            "url": "https://www.sumasoft.com/",
+            "logo": {
+              "@type": "ImageObject",
+              "inLanguage": "en-US",
+              "@id": "https://www.sumasoft.com/#/schema/logo/image/",
+              "url": "https://www.sumasoft.com/wp-content/uploads/2021/02/suma-soft-logo-1.png",
+              "contentUrl": "https://www.sumasoft.com/wp-content/uploads/2021/02/suma-soft-logo-1.png",
+              "width": 842,
+              "height": 446,
+              "caption": "Suma Soft"
+            },
+            "image": {
+              "@id": "https://www.sumasoft.com/#/schema/logo/image/"
+            },
+            "sameAs": [
+              "https://www.facebook.com/SumaSoftPvtLtd/",
+              "https://x.com/SumaSoftPvtLtd",
+              "https://www.instagram.com/sumasoftpvtlimited/",
+              "https://www.linkedin.com/company/suma-soft-pvt-ltd/",
+              "https://www.youtube.com/c/SumaSoft1"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "metadata": {
+    "fetch_method": "requests",
+    "http_status": 200,
+    "scraped_at": "2026-12-02T07:27:54.873522",
+    "fallback_reason": null,
+    "response_length": 391290,
+    "extracted_text_length": 1648,
+    "content_selection_strategy": "page_elementor",
+    "heading_source": "dom",
+    "description_source": "open_graph"
+  }
+}

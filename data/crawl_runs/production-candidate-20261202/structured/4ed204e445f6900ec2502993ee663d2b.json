@@ -1,0 +1,235 @@
+{
+  "url": "https://www.sumasoft.com/case-studies/suma-softs-help-desk-support-service-for-uks-leading-property-management-company",
+  "title": "Suma Soft| Case Study| Desktop Support Services",
+  "canonical_url": "https://www.sumasoft.com/case-studies/suma-softs-help-desk-support-service-for-uks-leading-property-management-company",
+  "canonical_url_source": "html",
+  "meta_description": "Case study on Suma Soft helping a leading property management company from the UK with store planning, Desktop Support Services, and more",
+  "category": "Case Studies",
+  "subcategory": "Suma Softs Help Desk Support Service For Uks Leading Property Management Company",
+  "sections": [
+    {
+      "heading": "Help Desk Support Service",
+      "level": 1,
+      "content": "Suma Soft’s Help Desk Support Service for Uk’s Leading Property Management Company",
+      "subsections": [
+        {
+          "heading": "Client’s Background",
+          "level": 4,
+          "content": "The client is one of the leading property management company based out of UK with its oces spread across UK and Middle East. The client provides integrated services in the areas of Store Planning, Store Fit-out, Store Maintenance and Inventory Management.",
+          "subsections": []
+        },
+        {
+          "heading": "Project Requirements",
+          "level": 4,
+          "content": "The client wanted a single-point-of-contact support organization that guaranteed problem ownership from initiation to resolution. The client was interested in finding a trusted support partner with consistent service delivery capabilities to meet their unique needs.",
+          "subsections": [
+            {
+              "heading": "Business Areas of Concern",
+              "level": 5,
+              "content": "Increased retail sites and users resulted in an increased workload for the UK support team.\n\nNeed for improvement of the support Turn-Around-Time (TAT) for all its users\n\nUser satisfaction\n\nReduction in support cost",
+              "subsections": []
+            }
+          ]
+        },
+        {
+          "heading": "Solution",
+          "level": 4,
+          "content": "Suma Soft established a dedicated team of support engineers with expertise in Windows Desktop, Active Directory, Citrix, Network Monitoring and Microsoft Oce. A dedicated and secure support operations center was established with voice and internet infrastructure.\n\nThe support desk team supported more than 1,300 people at multiple locations in UK and across the globe. Troubleshooting included hardware issues, servers, network equipment, and hand-held devices. Support desk team was made accountable for overall service delivery and customer satisfaction, managing each incident from the initial request for assistance to final resolution. When an issue required 3rd party software or hardware service, Suma Soft team followed up with the service provider to ensure timely resolution.\n\nStarted with basic desktop support and then moved to more involved activities related to Active Directory, Citrix and Network Monitoring\n\nImplementing resolution process for users as per the client priority/severity levels\n\nEnabling escalation process for critical defects to the UK-based engineering team\n\nAccurate capturing of all call-related activities in tracking database\n\nEstablishing weekly reporting system and MIS for clients\n\nCreating a formal training program for support operations\n\nThe voice Infrastructure deployed was on top of hosted call center platform. This provided the flexibility to ramp-up or down the call center seats to handle peak volumes, even at a short notice.\n\nAdvantages of Suma Soft’s System\n\nEasily configurable IVR\n\n100% call recording\n\nIn-built ACD and MIS with detailed call statistics\n\nDetailed MIS and reporting system implemented with critical SLAs\n\nElective call-handling processes and scripting",
+          "subsections": []
+        },
+        {
+          "heading": "Business Outcome",
+          "level": 4,
+          "content": "Suma Soft’s call-handling processes and scripting enabled the client to increase its first-call resolution rate to over 75% and reduced cost by 50%.",
+          "subsections": []
+        },
+        {
+          "heading": "Our Other Case Studies",
+          "level": 3,
+          "content": "",
+          "subsections": []
+        },
+        {
+          "heading": "Let's Create Prosperity For Us And Brighter Future Together",
+          "level": 2,
+          "content": "We focus on the IT solutions, so you can focus on your business. See what we can do for you today!\n\nLet's Connect !",
+          "subsections": []
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "text": "Let's Connect !",
+      "url": "https://www.sumasoft.com/contact-us"
+    }
+  ],
+  "images": [
+    {
+      "url": "https://www.sumasoft.com/wp-content/uploads/2020/12/man-giving-some-keys-woman.webp",
+      "alt": "Clients-Background",
+      "title": null
+    },
+    {
+      "url": "https://www.sumasoft.com/wp-content/uploads/2020/12/business-executives-with-headsets-using-computers-desk-office-1-1.webp",
+      "alt": "Project Requirements",
+      "title": null
+    },
+    {
+      "url": "https://www.sumasoft.com/wp-content/uploads/2020/12/modern-equipped-computer-lab.webp",
+      "alt": "Project-Requirements",
+      "title": null
+    },
+    {
+      "url": "https://www.sumasoft.com/wp-content/uploads/2020/12/close-up-asian-woman-with-headphones-talking-phone-call-people-customer-service-consultant-using-headset-microphone-working-call-center-computer-support-chat.webp",
+      "alt": "Solution",
+      "title": null
+    },
+    {
+      "url": "https://www.sumasoft.com/wp-content/uploads/2020/12/man-working-call-center-with-headphones-computer.webp",
+      "alt": "Solution",
+      "title": null
+    },
+    {
+      "url": "https://www.sumasoft.com/wp-content/uploads/2020/12/colleagues-working-together-call-center-office.webp",
+      "alt": "Solution",
+      "title": null
+    }
+  ],
+  "tables": [],
+  "relationships": {
+    "related_content": []
+  },
+  "structured_metadata": {
+    "json_ld": [
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebPage",
+            "@id": "https://www.sumasoft.com/case-studies/suma-softs-help-desk-support-service-for-uks-leading-property-management-company/",
+            "url": "https://www.sumasoft.com/case-studies/suma-softs-help-desk-support-service-for-uks-leading-property-management-company/",
+            "name": "Suma Soft| Case Study| Desktop Support Services",
+            "isPartOf": {
+              "@id": "https://www.sumasoft.com/#website"
+            },
+            "primaryImageOfPage": {
+              "@id": "https://www.sumasoft.com/case-studies/suma-softs-help-desk-support-service-for-uks-leading-property-management-company/#primaryimage"
+            },
+            "image": {
+              "@id": "https://www.sumasoft.com/case-studies/suma-softs-help-desk-support-service-for-uks-leading-property-management-company/#primaryimage"
+            },
+            "thumbnailUrl": "https://www.sumasoft.com/wp-content/uploads/2020/12/Suma-Soft-Provides-Advanced-Security-Risk-_-Management-Solutions-for-Cloud-based-Platform-made-by-Indias-Leading-HR-Consulting-Firm-min-300x217-1.webp",
+            "datePublished": "2020-12-16T12:16:04+00:00",
+            "dateModified": "2025-04-07T09:16:59+00:00",
+            "description": "Case study on Suma Soft helping a leading property management company from the UK with store planning, Desktop Support Services, and more",
+            "breadcrumb": {
+              "@id": "https://www.sumasoft.com/case-studies/suma-softs-help-desk-support-service-for-uks-leading-property-management-company/#breadcrumb"
+            },
+            "inLanguage": "en-US",
+            "potentialAction": [
+              {
+                "@type": "ReadAction",
+                "target": [
+                  "https://www.sumasoft.com/case-studies/suma-softs-help-desk-support-service-for-uks-leading-property-management-company/"
+                ]
+              }
+            ]
+          },
+          {
+            "@type": "ImageObject",
+            "inLanguage": "en-US",
+            "@id": "https://www.sumasoft.com/case-studies/suma-softs-help-desk-support-service-for-uks-leading-property-management-company/#primaryimage",
+            "url": "https://www.sumasoft.com/wp-content/uploads/2020/12/Suma-Soft-Provides-Advanced-Security-Risk-_-Management-Solutions-for-Cloud-based-Platform-made-by-Indias-Leading-HR-Consulting-Firm-min-300x217-1.webp",
+            "contentUrl": "https://www.sumasoft.com/wp-content/uploads/2020/12/Suma-Soft-Provides-Advanced-Security-Risk-_-Management-Solutions-for-Cloud-based-Platform-made-by-Indias-Leading-HR-Consulting-Firm-min-300x217-1.webp",
+            "width": 300,
+            "height": 217
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://www.sumasoft.com/case-studies/suma-softs-help-desk-support-service-for-uks-leading-property-management-company/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Portfolios",
+                "item": "https://www.sumasoft.com/portfolios/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Case Studies",
+                "item": "https://www.sumasoft.com/case-studies/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "Suma Soft’s Help Desk Support Service for Uk’s Leading Property Management Company"
+              }
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://www.sumasoft.com/#website",
+            "url": "https://www.sumasoft.com/",
+            "name": "Suma Soft",
+            "description": "Reimagining Digital Prosperity",
+            "publisher": {
+              "@id": "https://www.sumasoft.com/#organization"
+            },
+            "potentialAction": [
+              {
+                "@type": "SearchAction",
+                "target": {
+                  "@type": "EntryPoint",
+                  "urlTemplate": "https://www.sumasoft.com/?s={search_term_string}"
+                },
+                "query-input": {
+                  "@type": "PropertyValueSpecification",
+                  "valueRequired": true,
+                  "valueName": "search_term_string"
+                }
+              }
+            ],
+            "inLanguage": "en-US"
+          },
+          {
+            "@type": "Organization",
+            "@id": "https://www.sumasoft.com/#organization",
+            "name": "Suma Soft",
+            "url": "https://www.sumasoft.com/",
+            "logo": {
+              "@type": "ImageObject",
+              "inLanguage": "en-US",
+              "@id": "https://www.sumasoft.com/#/schema/logo/image/",
+              "url": "https://www.sumasoft.com/wp-content/uploads/2021/02/suma-soft-logo-1.png",
+              "contentUrl": "https://www.sumasoft.com/wp-content/uploads/2021/02/suma-soft-logo-1.png",
+              "width": 842,
+              "height": 446,
+              "caption": "Suma Soft"
+            },
+            "image": {
+              "@id": "https://www.sumasoft.com/#/schema/logo/image/"
+            },
+            "sameAs": [
+              "https://www.facebook.com/SumaSoftPvtLtd/",
+              "https://x.com/SumaSoftPvtLtd",
+              "https://www.instagram.com/sumasoftpvtlimited/",
+              "https://www.linkedin.com/company/suma-soft-pvt-ltd/",
+              "https://www.youtube.com/c/SumaSoft1"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "metadata": {
+    "fetch_method": "requests",
+    "http_status": 200,
+    "scraped_at": "2026-12-02T06:31:35.117632",
+    "fallback_reason": null,
+    "response_length": 415602,
+    "extracted_text_length": 2806,
+    "content_selection_strategy": "page_elementor"
+  }
+}

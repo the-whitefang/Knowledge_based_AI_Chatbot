@@ -1,0 +1,257 @@
+{
+  "url": "https://www.sumasoft.com/case-studies/suma-softs-end-to-end-testing-solution-for-a-saas-product-developed-by-an-indian-it-firm-for-a-japan-based-client",
+  "title": "Suma Soft Case Studies Devops Testing Services",
+  "canonical_url": "https://www.sumasoft.com/case-studies/suma-softs-end-to-end-testing-solution-for-a-saas-product-developed-by-an-indian-it-firm-for-a-japan-based-client",
+  "canonical_url_source": "html",
+  "meta_description": "Case study shows how Suma Soft delivered successful end-to-end DevOps Testing Services for a SaaS product of an Indian IT firm for a Japan-based client.",
+  "category": "Case Studies",
+  "subcategory": "Suma Softs End To End Testing Solution For A Saas Product Developed By An Indian It Firm For A Japan Based Client",
+  "sections": [
+    {
+      "heading": "End-to-End Testing Solution",
+      "level": 1,
+      "content": "Suma Soft's End-to-end Testing Solution for a Saas Product Developed by an Indian IT Firm for a Japan-based Client",
+      "subsections": [
+        {
+          "heading": "Client’s Background",
+          "level": 4,
+          "content": "The client is one of the top IT consulting firms in India providing IT services to a company from Japan. They required a SAAS based Accounting product made specifically for Chartered Accountants (CA) and CA Firms based out of Japan.\n\nAbout the Product:\n\nClient-Server Application\n\nInvolved Japanese Taxation Acts, Rules & Regulations\n\nCompliance to Income Tax, Corporate Tax, Local Tax, Consumption Tax, Inheritance Tax, Depreciation Tax, Etc\n\nThe technology used was Java & Mongo DB",
+          "subsections": []
+        },
+        {
+          "heading": "Project Requirements",
+          "level": 4,
+          "content": "With the advancing technologies, Accounting softwares have become a complex compilation of large number of modules and data integration. In particular, in any finance software application, the data extends over a number of pages. Also, finance application development and testing come with tight deadlines and require strict compliance with financial regulatory requirements of any particular country. Slightest of the mistakes within the software framework can alter major business profits.\nSince the product being developed was very complex and strictly in Japanese, the client faced a huge challenge of getting it thoroughly tested for any development and testing errors.",
+          "subsections": [
+            {
+              "heading": "Business Areas of Concerns",
+              "level": 6,
+              "content": "End-to-end testing of product manually\n\nAutomation testing to reduce testing time and early release",
+              "subsections": []
+            },
+            {
+              "heading": "Manual Testing Challenges:",
+              "level": 6,
+              "content": "The product was in the Japanese Language\n\nFrequent Releases\n\nChanges in the environment during execution\n\nFrequent changes in specification during the testing life cycle",
+              "subsections": []
+            },
+            {
+              "heading": "Automation Testing Challenges:",
+              "level": 6,
+              "content": "Change in CSV file format\n\nProblem in storing flex locators and test data together in CSV files\n\nSVN structure and Restructure",
+              "subsections": []
+            }
+          ]
+        },
+        {
+          "heading": "Solution",
+          "level": 4,
+          "content": "Suma Soft put in place a skilled testing team with manual as well as automation testing experience. We hired a Japanese translator for liasoning with the client team and understanding their exact requirements. Regular calls with Specification team were set to understand the application thoroughly. The detailed methodology of testing adopted at Suma Soft included....",
+          "subsections": [
+            {
+              "heading": "(A) Manual Testing:",
+              "level": 5,
+              "content": "1 Thorough understanding of Specifications\n\n2 Proper scheduling of work\n\n3 Continuous R&D\n\n4 Meetings with Specification team to understand changes\n\n5 Scheduling releases",
+              "subsections": []
+            },
+            {
+              "heading": "(B) Automation Testing:",
+              "level": 5,
+              "content": "1 Selection of appropriate Automation tool\n\n2 Continuous R&D on challenges\n\n3 Finding out root cause of the problems\n\n4 Discussion with Specifications and Development team\n\nBusiness Outcome\n\nSuma Soft’s thorough process-led testing approach, along with quality systems implemented, resulted in meeting the client’s SLAs for better turn-around time and quality.\n\nQuality product delivered\n\nUnbiased testing done\n\nImproved processes\n\nImproved tracking of Quality, Schedules, and Functionality\n\nLower defect/bug density\n\nRepetitive business",
+              "subsections": []
+            }
+          ]
+        },
+        {
+          "heading": "Our Other Case Studies",
+          "level": 3,
+          "content": "",
+          "subsections": []
+        },
+        {
+          "heading": "Let's Create Prosperity For Us And Brighter Future Together",
+          "level": 2,
+          "content": "We focus on the IT solutions, so you can focus on your business. See what we can do for you today!\n\nLet's Connect !",
+          "subsections": []
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "text": "Let's Connect !",
+      "url": "https://www.sumasoft.com/contact-us"
+    }
+  ],
+  "images": [
+    {
+      "url": "https://www.sumasoft.com/wp-content/uploads/2020/12/Clients-Background-6.webp",
+      "alt": "Clients-Background-6",
+      "title": null
+    },
+    {
+      "url": "https://www.sumasoft.com/wp-content/uploads/2020/12/Project-Requirements-1-6.webp",
+      "alt": "Project-Requirements-1-6",
+      "title": null
+    },
+    {
+      "url": "https://www.sumasoft.com/wp-content/uploads/2020/12/Project-Requirements-2-6.webp",
+      "alt": "Project-Requirements-2-6",
+      "title": null
+    },
+    {
+      "url": "https://www.sumasoft.com/wp-content/uploads/2020/12/Solution-1-6.webp",
+      "alt": "Solution-1-6",
+      "title": null
+    },
+    {
+      "url": "https://www.sumasoft.com/wp-content/uploads/2020/12/Solution-2-9.webp",
+      "alt": "Solution-2-9",
+      "title": null
+    },
+    {
+      "url": "https://www.sumasoft.com/wp-content/uploads/2020/12/Solution-3-6.webp",
+      "alt": "Solution-3-6",
+      "title": null
+    }
+  ],
+  "tables": [],
+  "relationships": {
+    "related_content": []
+  },
+  "structured_metadata": {
+    "json_ld": [
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebPage",
+            "@id": "https://www.sumasoft.com/case-studies/suma-softs-end-to-end-testing-solution-for-a-saas-product-developed-by-an-indian-it-firm-for-a-japan-based-client/",
+            "url": "https://www.sumasoft.com/case-studies/suma-softs-end-to-end-testing-solution-for-a-saas-product-developed-by-an-indian-it-firm-for-a-japan-based-client/",
+            "name": "Suma Soft Case Studies Devops Testing Services",
+            "isPartOf": {
+              "@id": "https://www.sumasoft.com/#website"
+            },
+            "primaryImageOfPage": {
+              "@id": "https://www.sumasoft.com/case-studies/suma-softs-end-to-end-testing-solution-for-a-saas-product-developed-by-an-indian-it-firm-for-a-japan-based-client/#primaryimage"
+            },
+            "image": {
+              "@id": "https://www.sumasoft.com/case-studies/suma-softs-end-to-end-testing-solution-for-a-saas-product-developed-by-an-indian-it-firm-for-a-japan-based-client/#primaryimage"
+            },
+            "thumbnailUrl": "https://www.sumasoft.com/wp-content/uploads/2020/12/Suma-Soft_s-End-to-end-Testing-Solution-for-a-Saas-Product-Developed-by-an-Indian-IT-Firm-for-a-Japan-based-Client-min-300x217-1.webp",
+            "datePublished": "2020-12-16T11:26:34+00:00",
+            "dateModified": "2024-05-21T05:00:16+00:00",
+            "description": "Case study shows how Suma Soft delivered successful end-to-end DevOps Testing Services for a SaaS product of an Indian IT firm for a Japan-based client.",
+            "breadcrumb": {
+              "@id": "https://www.sumasoft.com/case-studies/suma-softs-end-to-end-testing-solution-for-a-saas-product-developed-by-an-indian-it-firm-for-a-japan-based-client/#breadcrumb"
+            },
+            "inLanguage": "en-US",
+            "potentialAction": [
+              {
+                "@type": "ReadAction",
+                "target": [
+                  "https://www.sumasoft.com/case-studies/suma-softs-end-to-end-testing-solution-for-a-saas-product-developed-by-an-indian-it-firm-for-a-japan-based-client/"
+                ]
+              }
+            ]
+          },
+          {
+            "@type": "ImageObject",
+            "inLanguage": "en-US",
+            "@id": "https://www.sumasoft.com/case-studies/suma-softs-end-to-end-testing-solution-for-a-saas-product-developed-by-an-indian-it-firm-for-a-japan-based-client/#primaryimage",
+            "url": "https://www.sumasoft.com/wp-content/uploads/2020/12/Suma-Soft_s-End-to-end-Testing-Solution-for-a-Saas-Product-Developed-by-an-Indian-IT-Firm-for-a-Japan-based-Client-min-300x217-1.webp",
+            "contentUrl": "https://www.sumasoft.com/wp-content/uploads/2020/12/Suma-Soft_s-End-to-end-Testing-Solution-for-a-Saas-Product-Developed-by-an-Indian-IT-Firm-for-a-Japan-based-Client-min-300x217-1.webp",
+            "width": 300,
+            "height": 217,
+            "caption": "Suma-Soft_s-End-to-end-Testing-Solution-for-a-Saas-Product-Developed-by-an-Indian-IT-Firm-for-a-Japan-based-Client-min-300x217"
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://www.sumasoft.com/case-studies/suma-softs-end-to-end-testing-solution-for-a-saas-product-developed-by-an-indian-it-firm-for-a-japan-based-client/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Portfolios",
+                "item": "https://www.sumasoft.com/portfolios/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Case Studies",
+                "item": "https://www.sumasoft.com/case-studies/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "Suma Soft’s end-to-end Testing Solution for a SaaS Product developed by an Indian IT Firm for a Japan-based Client"
+              }
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://www.sumasoft.com/#website",
+            "url": "https://www.sumasoft.com/",
+            "name": "Suma Soft",
+            "description": "Reimagining Digital Prosperity",
+            "publisher": {
+              "@id": "https://www.sumasoft.com/#organization"
+            },
+            "potentialAction": [
+              {
+                "@type": "SearchAction",
+                "target": {
+                  "@type": "EntryPoint",
+                  "urlTemplate": "https://www.sumasoft.com/?s={search_term_string}"
+                },
+                "query-input": {
+                  "@type": "PropertyValueSpecification",
+                  "valueRequired": true,
+                  "valueName": "search_term_string"
+                }
+              }
+            ],
+            "inLanguage": "en-US"
+          },
+          {
+            "@type": "Organization",
+            "@id": "https://www.sumasoft.com/#organization",
+            "name": "Suma Soft",
+            "url": "https://www.sumasoft.com/",
+            "logo": {
+              "@type": "ImageObject",
+              "inLanguage": "en-US",
+              "@id": "https://www.sumasoft.com/#/schema/logo/image/",
+              "url": "https://www.sumasoft.com/wp-content/uploads/2021/02/suma-soft-logo-1.png",
+              "contentUrl": "https://www.sumasoft.com/wp-content/uploads/2021/02/suma-soft-logo-1.png",
+              "width": 842,
+              "height": 446,
+              "caption": "Suma Soft"
+            },
+            "image": {
+              "@id": "https://www.sumasoft.com/#/schema/logo/image/"
+            },
+            "sameAs": [
+              "https://www.facebook.com/SumaSoftPvtLtd/",
+              "https://x.com/SumaSoftPvtLtd",
+              "https://www.instagram.com/sumasoftpvtlimited/",
+              "https://www.linkedin.com/company/suma-soft-pvt-ltd/",
+              "https://www.youtube.com/c/SumaSoft1"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "metadata": {
+    "fetch_method": "requests",
+    "http_status": 200,
+    "scraped_at": "2026-12-02T07:18:33.850503",
+    "fallback_reason": null,
+    "response_length": 418504,
+    "extracted_text_length": 2855,
+    "content_selection_strategy": "page_elementor",
+    "heading_source": "dom",
+    "description_source": "meta_description"
+  }
+}

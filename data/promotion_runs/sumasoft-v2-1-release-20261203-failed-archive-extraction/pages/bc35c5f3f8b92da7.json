@@ -1,0 +1,290 @@
+{
+  "aliases": [],
+  "site": {
+    "name": "Suma Soft",
+    "homepage_url": "https://www.sumasoft.com/"
+  },
+  "navigation_path": [],
+  "navigation_paths": [],
+  "navigation_status": "not_derived",
+  "page": {
+    "url": "https://www.sumasoft.com/business-services/unstructured-data-services",
+    "canonical_url": "https://www.sumasoft.com/business-services/unstructured-data-services",
+    "canonical_url_source": "html",
+    "title": "Credible Suma Soft Unstructured Data Services",
+    "description": "Our Unstructured Data Services deliver a full range of services, helping you acquire and derive insights from unstructured and semi-structured data.",
+    "category": "Business Services",
+    "subcategory": "Unstructured Data Services",
+    "content": {
+      "sections": [
+        {
+          "heading": "Unstructured Data Services",
+          "level": 1,
+          "content": "",
+          "subsections": [
+            {
+              "heading": "Unleash The Power Of Unstructured Data",
+              "level": 2,
+              "content": "Studies show that 80% of data within the enterprise is unstructured. To gain actionable insights, organizations require confidence in the underlying data and the methods utilized to add structure to that data. Studies show that 80% of data within the enterprise is unstructured. To gain actionable insights, organizations require confidence in the underlying data and the methods utilized to add structure to that data. This is possible with Unstructured Data Services.\n\nAt Suma Soft, we have helped hundreds of clients handle the acquisition, processing, and indexing of unstructured data, enabling better search, analytics, and insight discovery through Unstructured Data Services. We bring deep expertise in search and unstructured content to deliver a full range of services, helping you acquire and derive insights from unstructured and semi-structured data.\n\nOur Unstructured Data Services experts discuss the latest trends and best practices for using AI-powered search and analytics to unlock more insights and achieve the best outcomes. Furthermore, we help you reduce your costs for delivering rich media on a global scale.\n\nWhether you need to feed RPA tools, and analytics engines, provide more rapid insight for business decisions/intelligence, eliminate manual workflows, or bring new innovations to market, we’ve been there before and have the extensive experience you need to do amazing work.",
+              "subsections": []
+            },
+            {
+              "heading": "Suma Soft Expertise In Unstructured Data",
+              "level": 2,
+              "content": "With Suma Soft as your ServiceNow Managed Service Provider, you need not hire additional resources to take care of the ServiceNow Instance. Our experienced team of engineers is available on demand all the time.\n\nData Preparation Data Quality Data Acquisition Text Processing Data Preparation Data formatting, cleansing, enrichment, and indexing for search and analytics Data Quality Data quality analysis for personalized search relevancy and analytics Data Acquisition Harmonization of data from various enterprise sources Text Processing Text extraction, text mining, and text analytics\n\nData Preparation Data Quality Data Acquisition Text Processing",
+              "subsections": [
+                {
+                  "heading": "Data Preparation",
+                  "level": 3,
+                  "content": "",
+                  "subsections": [
+                    {
+                      "heading": "Data Quality",
+                      "level": 4,
+                      "content": "",
+                      "subsections": [
+                        {
+                          "heading": "Data Acquisition",
+                          "level": 5,
+                          "content": "",
+                          "subsections": [
+                            {
+                              "heading": "Text Processing",
+                              "level": 6,
+                              "content": "Data Preparation Data formatting, cleansing, enrichment, and indexing for search and analytics Data Quality Data quality analysis for personalized search relevancy and analytics Data Acquisition Harmonization of data from various enterprise sources Text Processing Text extraction, text mining, and text analytics",
+                              "subsections": []
+                            },
+                            {
+                              "heading": "Data Preparation",
+                              "level": 6,
+                              "content": "Data formatting, cleansing, enrichment, and indexing for search and analytics",
+                              "subsections": []
+                            },
+                            {
+                              "heading": "Data Quality",
+                              "level": 6,
+                              "content": "Data quality analysis for personalized search relevancy and analytics",
+                              "subsections": []
+                            },
+                            {
+                              "heading": "Data Acquisition",
+                              "level": 6,
+                              "content": "Harmonization of data from various enterprise sources",
+                              "subsections": []
+                            },
+                            {
+                              "heading": "Text Processing",
+                              "level": 6,
+                              "content": "Text extraction, text mining, and text analytics",
+                              "subsections": []
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "All Hyperautomation Services",
+              "level": 2,
+              "content": "RPA Services\n\nAI Services\n\nImplementation And Support Services\n\nNLP Services",
+              "subsections": []
+            },
+            {
+              "heading": "Here to Help with Your Every Business Need",
+              "level": 2,
+              "content": "Transform your data chaos into clarity with Suma Soft’s Unstructured Data Expertise. Conquer Complexity, Drive Results!\n\nLet's Connect!",
+              "subsections": []
+            }
+          ]
+        }
+      ]
+    },
+    "links": [
+      {
+        "text": "RPA Services",
+        "url": "https://www.sumasoft.com/business-services/rpa-services"
+      },
+      {
+        "text": "AI Services",
+        "url": "https://www.sumasoft.com/business-services/ai-services"
+      },
+      {
+        "text": "Implementation And Support Services",
+        "url": "https://www.sumasoft.com/business-services/implementation-and-support-services"
+      },
+      {
+        "text": "NLP Services",
+        "url": "https://www.sumasoft.com/business-services/nlp-services"
+      },
+      {
+        "text": "Let's Connect!",
+        "url": "https://www.sumasoft.com/contact-us"
+      }
+    ],
+    "images": [
+      {
+        "url": "https://www.sumasoft.com/wp-content/uploads/2023/11/Benefits-Of-Google-Cloud-Platform-For-Your-Business-e1791974112594.webp",
+        "alt": "Benefits Of Google Cloud Platform For Your Business",
+        "title": null
+      }
+    ],
+    "tables": [],
+    "relationships": {
+      "related_content": []
+    },
+    "structured_metadata": {
+      "json_ld": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "WebPage",
+              "@id": "https://www.sumasoft.com/business-services/unstructured-data-services/",
+              "url": "https://www.sumasoft.com/business-services/unstructured-data-services/",
+              "name": "Credible Suma Soft Unstructured Data Services",
+              "isPartOf": {
+                "@id": "https://www.sumasoft.com/#website"
+              },
+              "primaryImageOfPage": {
+                "@id": "https://www.sumasoft.com/business-services/unstructured-data-services/#primaryimage"
+              },
+              "image": {
+                "@id": "https://www.sumasoft.com/business-services/unstructured-data-services/#primaryimage"
+              },
+              "thumbnailUrl": "https://www.sumasoft.com/wp-content/uploads/2023/10/Hyperautomation-e1792564137784.webp",
+              "datePublished": "2020-12-18T11:47:42+00:00",
+              "dateModified": "2023-12-12T05:45:30+00:00",
+              "description": "Our Unstructured Data Services deliver a full range of services, helping you acquire and derive insights from unstructured and semi-structured data.",
+              "breadcrumb": {
+                "@id": "https://www.sumasoft.com/business-services/unstructured-data-services/#breadcrumb"
+              },
+              "inLanguage": "en-US",
+              "potentialAction": [
+                {
+                  "@type": "ReadAction",
+                  "target": [
+                    "https://www.sumasoft.com/business-services/unstructured-data-services/"
+                  ]
+                }
+              ]
+            },
+            {
+              "@type": "ImageObject",
+              "inLanguage": "en-US",
+              "@id": "https://www.sumasoft.com/business-services/unstructured-data-services/#primaryimage",
+              "url": "https://www.sumasoft.com/wp-content/uploads/2023/10/Hyperautomation-e1792564137784.webp",
+              "contentUrl": "https://www.sumasoft.com/wp-content/uploads/2023/10/Hyperautomation-e1792564137784.webp",
+              "width": 1350,
+              "height": 333,
+              "caption": "Hyperautomation"
+            },
+            {
+              "@type": "BreadcrumbList",
+              "@id": "https://www.sumasoft.com/business-services/unstructured-data-services/#breadcrumb",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Business Services",
+                  "item": "https://www.sumasoft.com/business-services/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "Business Services",
+                  "item": "https://www.sumasoft.com/business-services/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 3,
+                  "name": "Unstructured Data Services"
+                }
+              ]
+            },
+            {
+              "@type": "WebSite",
+              "@id": "https://www.sumasoft.com/#website",
+              "url": "https://www.sumasoft.com/",
+              "name": "Suma Soft",
+              "description": "Reimagining Digital Prosperity",
+              "publisher": {
+                "@id": "https://www.sumasoft.com/#organization"
+              },
+              "potentialAction": [
+                {
+                  "@type": "SearchAction",
+                  "target": {
+                    "@type": "EntryPoint",
+                    "urlTemplate": "https://www.sumasoft.com/?s={search_term_string}"
+                  },
+                  "query-input": {
+                    "@type": "PropertyValueSpecification",
+                    "valueRequired": true,
+                    "valueName": "search_term_string"
+                  }
+                }
+              ],
+              "inLanguage": "en-US"
+            },
+            {
+              "@type": "Organization",
+              "@id": "https://www.sumasoft.com/#organization",
+              "name": "Suma Soft",
+              "url": "https://www.sumasoft.com/",
+              "logo": {
+                "@type": "ImageObject",
+                "inLanguage": "en-US",
+                "@id": "https://www.sumasoft.com/#/schema/logo/image/",
+                "url": "https://www.sumasoft.com/wp-content/uploads/2021/02/suma-soft-logo-1.png",
+                "contentUrl": "https://www.sumasoft.com/wp-content/uploads/2021/02/suma-soft-logo-1.png",
+                "width": 842,
+                "height": 446,
+                "caption": "Suma Soft"
+              },
+              "image": {
+                "@id": "https://www.sumasoft.com/#/schema/logo/image/"
+              },
+              "sameAs": [
+                "https://www.facebook.com/SumaSoftPvtLtd/",
+                "https://x.com/SumaSoftPvtLtd",
+                "https://www.instagram.com/sumasoftpvtlimited/",
+                "https://www.linkedin.com/company/suma-soft-pvt-ltd/",
+                "https://www.youtube.com/c/SumaSoft1"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "extraction_metadata": {
+      "fetch_method": "requests",
+      "http_status": 200,
+      "scraped_at": "2026-12-02T07:14:17.198608",
+      "fallback_reason": null,
+      "response_length": 385614,
+      "extracted_text_length": 2831,
+      "content_selection_strategy": "page_elementor",
+      "heading_source": "dom",
+      "description_source": "meta_description"
+    }
+  },
+  "preferred_url": "https://www.sumasoft.com/business-services/unstructured-data-services",
+  "schema_version": "2.0",
+  "page_id": "bc35c5f3f8b92da7",
+  "resolution_status": "unique",
+  "provenance": {
+    "source_files": [
+      "0f8a3cd70a6350bdd88a76e748c08528.json"
+    ],
+    "record_count": 1,
+    "minimum_content_similarity": 1.0,
+    "promotion": {
+      "source_pages_directory": "/home/abhilash.venugopal/Desktop/GENERIC_CHAT-BOT_1/data/crawl_runs/production-candidate-v2-20261202/canonical_resolved/pages",
+      "source_file": "bc35c5f3f8b92da7.json",
+      "legacy_aliases_added": []
+    }
+  }
+}

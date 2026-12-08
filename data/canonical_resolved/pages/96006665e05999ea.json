@@ -1,0 +1,822 @@
+{
+  "page_id": "96006665e05999ea",
+  "preferred_url": "https://www.sumasoft.com/case-studies/suma-soft-helped-a-leading-industrial-automation-company-with-security-forensic-solution-to-protect-their-business-confidential-information",
+  "aliases": [],
+  "resolution_status": "unique",
+  "site": {
+    "name": "Suma Soft",
+    "homepage_url": "https://www.sumasoft.com/"
+  },
+  "navigation_path": [],
+  "navigation_status": "not_found",
+  "navigation_paths": [],
+  "page": {
+    "url": "https://www.sumasoft.com/case-studies/suma-soft-helped-a-leading-industrial-automation-company-with-security-forensic-solution-to-protect-their-business-confidential-information",
+    "canonical_url": "https://www.sumasoft.com/case-studies/suma-soft-helped-a-leading-industrial-automation-company-with-security-forensic-solution-to-protect-their-business-confidential-information/",
+    "title": "Suma Soft Case Study on Digital Forensic Services",
+    "description": "Suma Soft Digital Forensic Services helped a leading industrial automation company to protect their business confidential information. More in this case study.",
+    "category": "Case Studies",
+    "content": {
+      "sections": [
+        {
+          "heading": "Root",
+          "level": 0,
+          "content": "Security & Forensic Solution Suma Soft Helped A Leading Industrial Automation Company with Security & Forensic Solution to Protect Their Business Confidential Information Client\u2019s Background The client is one of the leading Industrial Automation companies having a presence in various cities across the country. The client has a long experience and solid track record in various fields covering factory automation, integration of special machines & production lines. They provide the necessary engineering & value-added services to implement the automation solutions and have several renowned partners from Europe & the USA for automation components. They have successfully installed automation solutions in various sectors including Automotive, Engineering, Heavy Engineering, Aerospace & others. Project Requirements Our client felt that their business confidential information within the organization is getting leaked to external entities. There have been many employee exits in the recent past years, few of them even at senior levels in the organization, and the management suspected that some of the ex-employees who had access to business confidential information have either taken the confidential information along with them or they can still access the same. The client was not only losing the business but their reputation was also at stake since they were business partners to some fortune companies. Thus, the client was looking for a solid Security & Forensics Solution provider who can do a thorough assessment of internal IT controls and perform digital forensics investigations on suspected systems and submit appropriate digital evidence for taking further action. Solution Being the leading security & forensic solution provider, we at Suma Soft started with a thorough Information Security Review to identify the gap in the current IT infrastructure & practices carried out by the client IT team. Various areas were taken into consideration like review and implementation of IT Policies, Email Server and configured Active Directory, and Proxy Server, Firewall & VPN set up along with rule sets and policies for remote access, access to portable devices including laptops, USB drive/disks, internet access policy and collection and analysis of logs from various devices. Based on the inputs gathered from this review, we further carried out a forensics analysis\non some of the suspected machines. We captured RAM and Hard Disk images of some of\nthe suspected systems and subjected them to forensic analysis for analyzing email, chat, and web histories for user activity and communications, detecting data exfiltration traces via the internet & USB, checking system activity for unauthorized logins/sessions, performing a keyword search for checking traces of confidential or restricted information stored/hidden on the system in an unauthorized manner. On completion of work, we submitted our detailed report to the client management for taking appropriate action. Our Other Case Studies Business Services , ServiceNow Integration Service AI-Powered Appointment Management for a Multi-Specialty Healthcare Network Using ServiceNow Agentic AI Business Services , ServiceNow ITBM Implementation Services Aligning IT Projects with Business Objectives for Strategic Growth Business Services , ServiceNow Integration Service Enhancing Pharmacy Inventory Visibility and Stockout Management with ServiceNow Agentic AI Let's Create Prosperity For Us And Brighter Future Together We focus on the IT solutions, so you can focus on your business. See what we can do for you today! Let's Connect !\n\nInput your search keywords and press Enter.",
+          "subsections": []
+        }
+      ]
+    },
+    "links": [
+      {
+        "text": "Microsoft TechnologiesBuild powerful cloud apps with significantly shortened development cycles",
+        "url": "https://www.sumasoft.com/application-services/microsoft-technologies-services"
+      },
+      {
+        "text": "Open Source DevelopmentA Modern Development Approach for Digital Transformation",
+        "url": "https://www.sumasoft.com/application-services/open-source-development"
+      },
+      {
+        "text": "Microsoft Fabric Consulting ServicesBuild advanced data pipelines to optimize Microsoft Fabric environment",
+        "url": "https://www.sumasoft.com/application-services/microsoft-fabric-consulting-services"
+      },
+      {
+        "text": "Microsoft Fabric Implementation ServiceGet powerful insights and simplify your data operations",
+        "url": "https://www.sumasoft.com/application-services/microsoft-fabric-implementation-service"
+      },
+      {
+        "text": "Microsoft BI SolutionsOrganize & analyze data for strategic advantage",
+        "url": "https://www.sumasoft.com/application-services/microsoft-bi-solutions"
+      },
+      {
+        "text": "Real Time Intelligence Microsoft FabricTransform high-velocity data into instant, actionable insights",
+        "url": "https://www.sumasoft.com/application-services/real-time-intelligence-microsoft-fabric"
+      },
+      {
+        "text": "Power BI Consulting ServicesCentralize, analyze, & visualize data for smarter decisions",
+        "url": "https://www.sumasoft.com/application-services/power-bi-consulting-services"
+      },
+      {
+        "text": "Microsoft Fabric Migration ServiceUnifying data for powerful analytics and AI-driven growth",
+        "url": "https://www.sumasoft.com/application-services/microsoft-fabric-migration-service"
+      },
+      {
+        "text": "Microsoft Fabric Data Engineering ServicesEnd-to-end data engineering for large-scale data processing",
+        "url": "https://www.sumasoft.com/application-services/microsoft-fabric-data-engineering-services"
+      },
+      {
+        "text": "Microsoft Fabric Data ScienceExtract deep business insights and anticipate future trends",
+        "url": "https://www.sumasoft.com/application-services/microsoft-fabric-data-science"
+      },
+      {
+        "text": "Fabric Managed Services & SupportAchieve seamless operations, peak performance, and accelerated insights",
+        "url": "https://www.sumasoft.com/application-services/fabric-managed-services-support"
+      },
+      {
+        "text": "AndroidBuild scalable, cloud-ready, and intuitive applications using the best industry practices",
+        "url": "https://www.sumasoft.com/application-services/android-app-development-services"
+      },
+      {
+        "text": "IOSElegant, feature-rich custom iOS apps with interactive and intuitive interfaces for iOS devices",
+        "url": "https://www.sumasoft.com/application-services/ios-app-development-services"
+      },
+      {
+        "text": "Integration ServicesGet seamless integration of various 3rd party services or existing systems for smooth operations of your mobile apps",
+        "url": "https://www.sumasoft.com/application-services/open-source-integration-services"
+      },
+      {
+        "text": "Cross PlatformsExcellent user experience and functionality of native apps with multi-platform compatibility",
+        "url": "https://www.sumasoft.com/application-services/cross-platform-app-development-services"
+      },
+      {
+        "text": "Legacy System Modernization ServicesLegacy system modernization empowers organizations so that they can work more efficiently and intelligently.",
+        "url": "https://www.sumasoft.com/application-services/legacy-system-modernization-services"
+      },
+      {
+        "text": "Legacy Application MaintenanceDeliver a unified customer experience across multiple channels\u2014seamlessly and intelligently",
+        "url": "https://www.sumasoft.com/application-services/legacy-application-maintenance-services"
+      },
+      {
+        "text": "Application EnhancementApp enhancement services to ensure your legacy apps remain competitive, robust, and secure",
+        "url": "https://www.sumasoft.com/application-services/application-enhancement-services"
+      },
+      {
+        "text": "ConsultingAutomate and optimize operations to grow your business faster",
+        "url": "https://www.sumasoft.com/application-services/devops-consulting-services"
+      },
+      {
+        "text": "ImplementationOrchestrate your software integration for smooth, transparent, and efficient workflows",
+        "url": "https://www.sumasoft.com/application-services/devops-implementation-services"
+      },
+      {
+        "text": "CI/CDBridge the Dev-Ops gap through continuous integration and continuous deployment",
+        "url": "https://www.sumasoft.com/application-services/devops-ci-cd-services"
+      },
+      {
+        "text": "AI Enabled TestingLeverage AI for testing the quality of your software products",
+        "url": "https://www.sumasoft.com/application-services/ai-based-testing-services"
+      },
+      {
+        "text": "Functional TestingAutomated Functional Testing for improved quality & faster go-to-market",
+        "url": "https://www.sumasoft.com/application-services/functional-testing-services"
+      },
+      {
+        "text": "STQC CertificationQuality, Excellence, and Innovation \u2013 The Hallmarks of Suma Soft",
+        "url": "https://www.sumasoft.com/application-services/stqc-security-certification"
+      },
+      {
+        "text": "Performance TestingEliminate performance bottlenecks of business-critical apps to run under expected, peak loads",
+        "url": "https://www.sumasoft.com/application-services/performance-testing-services"
+      },
+      {
+        "text": "Scriptless Automation SolutionsFast, reliable, and easy testing with our \u201cReady-to-Deploy\u201d automation framework",
+        "url": "https://www.sumasoft.com/application-services/automation-testing-services"
+      },
+      {
+        "text": "Devops TestingOptimize testing in CI/CD pipelines for greater agility, efficiency, and quality",
+        "url": "https://www.sumasoft.com/application-services/devops-testing-services"
+      },
+      {
+        "text": "AA CertificationEmpaneled Certifier for Account Aggregator (AA) Ecosystem",
+        "url": "https://www.sumasoft.com/application-services/aa-certification"
+      },
+      {
+        "text": "ABDM Ecosystem Sandbox Exit ProcessWe Certify Your API for ABDM Sandbox Integration And Exit Process",
+        "url": "https://www.sumasoft.com/application-services/abdm-ecosystem-sandbox-exit-process"
+      },
+      {
+        "text": "AI/ML ServicesStay ahead of the curve with our advanced AI/ML capabilities",
+        "url": "https://www.sumasoft.com/application-services/ai-ml-services"
+      },
+      {
+        "text": "Data Engineering ServicesDrive data-driven decision-making with our agile and customizable data engineering solutions",
+        "url": "https://www.sumasoft.com/application-services/data-engineering-services"
+      },
+      {
+        "text": "Software Product Engineering ServicesTransform your concepts into market-leading products with our strategic product engineering approach",
+        "url": "https://www.sumasoft.com/application-services/software-product-engineering-services"
+      },
+      {
+        "text": "VaniePartner with Us for Innovative Web App Solutions!",
+        "url": "https://www.sumasoft.com/application-services/vanie-call-audit-solution"
+      },
+      {
+        "text": "Account AggregatorGet certified using Daksh DEPA Validator to go live on the AA network.",
+        "url": "https://www.sumasoft.com/application-services/account-aggregator"
+      },
+      {
+        "text": "Ayushman Bharat Digital Mission (ABDM)Get certified using Daksh DEPA Validator to go live on the ABDM network.",
+        "url": "https://www.sumasoft.com/application-services/ayushman-bharat-digital-mission-abdm"
+      },
+      {
+        "text": "Beckn Protocol ImplementationImplement Beckn protocol to go live on India Stack network.",
+        "url": "https://www.sumasoft.com/application-services/beckn-protocol-implementation"
+      },
+      {
+        "text": "ONDC CertificationGet certified using Daksh DEPA Validator to go live on the ONDC network.",
+        "url": "https://www.sumasoft.com/application-services/ondc-certification"
+      },
+      {
+        "text": "O RickshawPune\u2019s First ONDC Mobility App.",
+        "url": "https://www.sumasoft.com/o-rickshaw"
+      },
+      {
+        "text": "Verifiable Credentials (VC)Securely issue digital credentials for trusted identity and data exchange.",
+        "url": "https://www.sumasoft.com/application-services/verifiable-credentials"
+      },
+      {
+        "text": "Unified QR CodeA single QR code to securely access and share information.",
+        "url": "https://www.sumasoft.com/application-services/unified-qr-code"
+      },
+      {
+        "text": "e-KYC (Electronic Know Your Customer)Digitize and automate identity verification for customer onboarding.",
+        "url": "https://www.sumasoft.com/application-services/e-kyc-electronic-know-your-customer"
+      },
+      {
+        "text": "Data ExchangeSecure, consent-based data sharing between organizations and individuals.",
+        "url": "https://www.sumasoft.com/application-services/data-exchange"
+      },
+      {
+        "text": "Consent ManagerEmpowering organizations to control data consent preferences.",
+        "url": "https://www.sumasoft.com/application-services/consent-manager"
+      },
+      {
+        "text": "Healthcare BPO ServicesRound the clock coverage for most critical industry",
+        "url": "https://www.sumasoft.com/business-services/healthcare-and-hospital-administration"
+      },
+      {
+        "text": "Logistics BPO & Supply Chain ManagementSmarter supply chains Built for today and ready for tomorrow",
+        "url": "https://www.sumasoft.com/business-services/logistics-and-supply-chain-management-services"
+      },
+      {
+        "text": "Data Entry ServicesEnsure the accuracy and security of your data with Suma Soft",
+        "url": "https://www.sumasoft.com/business-services/automated-data-capturing-and-data-processing-services"
+      },
+      {
+        "text": "Underwriting support servicesStreamline underwriting processes , increase accuracy, reduce risk with expert support services.",
+        "url": "https://www.sumasoft.com/business-services/underwriting-support-services"
+      },
+      {
+        "text": "Finance and Accounting ManagementImproving Account Payable and Receivables Through Artificial Intelligence",
+        "url": "https://www.sumasoft.com/business-services/finance-and-accounting-management-services"
+      },
+      {
+        "text": "Logistics BPO ServiceOptimize logistics with efficient operations, reduced costs, and our improved visibility.",
+        "url": "https://www.sumasoft.com/business-services/logistics-bpo-service"
+      },
+      {
+        "text": "Customer Support ServicesSmart use of technology makes all the difference in CX",
+        "url": "https://www.sumasoft.com/business-services/customer-support-outsourcing-services"
+      },
+      {
+        "text": "REIT Management ServicesProductivity for You. Transparency for Your Investor",
+        "url": "https://www.sumasoft.com/business-services/investor-onboarding-and-post-close-audit-services-for-reits"
+      },
+      {
+        "text": "OCR Outsourcing ServicesAchieve faster, accurate and reliable data capture with OCR outsourcing solutions.",
+        "url": "https://www.sumasoft.com/business-services/ocr-outsourcing-services"
+      },
+      {
+        "text": "Claims ManagementState-of-the-art technology to assist in responding to rapidly-evolving claim situations",
+        "url": "https://www.sumasoft.com/business-services/claims-management-services"
+      },
+      {
+        "text": "Desktop SupportResponsive, Day-to-Day Tech Assistance",
+        "url": "https://www.sumasoft.com/business-services/desktop-support-services"
+      },
+      {
+        "text": "Network SupportCreate a comprehensive network security strategy for protecting the enterprise end-to-end",
+        "url": "https://www.sumasoft.com/business-services/network-support-services"
+      },
+      {
+        "text": "Active Directory SupportMinimize the risk of disrupting critical business apps while optimizing the performance of MS infrastructure",
+        "url": "https://www.sumasoft.com/business-services/active-directory-support-services"
+      },
+      {
+        "text": "Microsoft Exchange SupportStay on top of imminent threats to achieve a glitch-free network with rapid Microsoft Exchange support",
+        "url": "https://www.sumasoft.com/business-services/microsoft-exchange-support-services"
+      },
+      {
+        "text": "L1 & L2 SupportOptimize performance with round-the-clock technical support cater to your business goals",
+        "url": "https://www.sumasoft.com/business-services/technical-support-services"
+      },
+      {
+        "text": "Remote MonitoringKeep your IT systems running smoothly and ensure the stability and security of your IT environment for the workforce",
+        "url": "https://www.sumasoft.com/business-services/remote-monitoring-services"
+      },
+      {
+        "text": "NOCGet unrivaled NOC services & scale immediately to enhance your bottom-line profitability with 24*7 services",
+        "url": "https://www.sumasoft.com/business-services/noc-services"
+      },
+      {
+        "text": "RPAChanging the spectrum of business processing with AI-driven RPA tools",
+        "url": "https://www.sumasoft.com/business-services/rpa-services"
+      },
+      {
+        "text": "AIBring your business into the 21st century and beyond with smart AI",
+        "url": "https://www.sumasoft.com/business-services/ai-services"
+      },
+      {
+        "text": "NLPDrive digital transformation with NLP to reach your business goals",
+        "url": "https://www.sumasoft.com/business-services/nlp-services"
+      },
+      {
+        "text": "Unstructured DataAccess the value hidden in your unstructured data with advanced ML models",
+        "url": "https://www.sumasoft.com/business-services/unstructured-data-services"
+      },
+      {
+        "text": "Implementation & SupportEnsure scaling and resiliency irrespective of the underlying tools and deployment model",
+        "url": "https://www.sumasoft.com/business-services/implementation-and-support-services"
+      },
+      {
+        "text": "AssessmentTest your applications and networks to identify & fix vulnerabilities exposing your sensitive assets",
+        "url": "https://www.sumasoft.com/business-services/vapt-services"
+      },
+      {
+        "text": "Cloud SecurityIntelligence and expertise providing a new level of cyber-immunity",
+        "url": "https://www.sumasoft.com/business-services/cloud-security-services"
+      },
+      {
+        "text": "Managed SecurityComprehensive security architecture with flexible enforcement for advanced protection",
+        "url": "https://www.sumasoft.com/business-services/managed-security-services"
+      },
+      {
+        "text": "Digital ForensicsEmpower your organization to access, manage and leverage Digital Data",
+        "url": "https://www.sumasoft.com/business-services/digital-forensic-services"
+      },
+      {
+        "text": "Governance & ComplianceDefine a framework for IT governance with a holistic view while meeting business goals",
+        "url": "https://www.sumasoft.com/business-services/data-governance-and-compliance-services"
+      },
+      {
+        "text": "Enterprise Security SolutionIdentify vulnerabilities in your IT infrastructure to ensure regulatory compliance",
+        "url": "https://www.sumasoft.com/business-services/enterprise-it-security-solutions"
+      },
+      {
+        "text": "CERT-IN CertificationSuma Soft \u2013 A CERT Empanelled Security Auditor",
+        "url": "https://www.sumasoft.com/business-services/cert-in-certification"
+      },
+      {
+        "text": "ServiceNow Change and Release Management ServicesStreamline change and release for faster, reliable deployments.",
+        "url": "https://www.sumasoft.com/business-services/servicenow-change-and-release-management-services"
+      },
+      {
+        "text": "ServiceNow Agentic AI ServicesAutomate complex workflows and enhance decision-making with AI.",
+        "url": "https://www.sumasoft.com/business-services/servicenow-agentic-ai-services"
+      },
+      {
+        "text": "ServiceNow Development ServicesBuild custom applications to enhance your ServiceNow platform.",
+        "url": "https://www.sumasoft.com/business-services/servicenow-development-services"
+      },
+      {
+        "text": "ServiceNow Managed ServicesOngoing ServiceNow support and optimization for peak performance.",
+        "url": "https://www.sumasoft.com/business-services/servicenow-managed-services"
+      },
+      {
+        "text": "ServiceNow Integration ServicesOngoing ServiceNow Integration Services",
+        "url": "https://www.sumasoft.com/business-services/servicenow-integration-services"
+      },
+      {
+        "text": "ServiceNow Implementation ServicesExpert ServiceNow implementation for customizable business solutions.",
+        "url": "https://www.sumasoft.com/business-services/servicenow-implementation-services"
+      },
+      {
+        "text": "ServiceNow Migration ServiceAchieve seamless platform transitions with smooth ServiceNow migration.",
+        "url": "https://www.sumasoft.com/business-services/servicenow-migration"
+      },
+      {
+        "text": "ServiceNow Consulting ServicesStrategic ServiceNow consulting for optimal platform utilization.",
+        "url": "https://www.sumasoft.com/business-services/servicenow-consulting-services"
+      },
+      {
+        "text": "ServiceNow ITBM Implementation ServicesImplement ITBM for strategic IT planning and execution.",
+        "url": "https://www.sumasoft.com/business-services/servicenow-itbm-implementation-services"
+      },
+      {
+        "text": "ServiceNow ITSM Implementation ServicesPlan and streamline IT service management with expert implementation services.",
+        "url": "https://www.sumasoft.com/business-services/servicenow-itsm-implementation-services"
+      },
+      {
+        "text": "ServiceNow Chatbot DevelopmentEnhance user experience with intelligent ServiceNow chatbot solutions.",
+        "url": "https://www.sumasoft.com/business-services/servicenow-chatbot-development"
+      },
+      {
+        "text": "ServiceNow IT Operations Management ServicesOptimize Your IT Operations with automated workflows and efficient service delivery.",
+        "url": "https://www.sumasoft.com/business-services/servicenow-it-operations-management-services"
+      },
+      {
+        "text": "ServiceNow CSM ImplementationImprove customer service with efficient ServiceNow CSM implementation.",
+        "url": "https://www.sumasoft.com/business-services/servicenow-csm-implementation"
+      },
+      {
+        "text": "ServiceNow GRC Implementation ServicesManage governance, risk, and compliance with ServiceNow GRC.",
+        "url": "https://www.sumasoft.com/business-services/servicenow-grc-implementation"
+      },
+      {
+        "text": "ServiceNow Asset Management ServicesControl IT assets, reduce costs, and ensure compliance with ServiceNow Asset Management.",
+        "url": "https://www.sumasoft.com/business-services/servicenow-asset-management-services"
+      },
+      {
+        "text": "ServiceNow Security Operations ServicesStrengthen security posture with ServiceNow security operations management.",
+        "url": "https://www.sumasoft.com/business-services/servicenow-security-operations"
+      },
+      {
+        "text": "ServiceNow HR Service Delivery ServicesEnhance employee experiences with automated HR service management.",
+        "url": "https://www.sumasoft.com/business-services/servicenow-hr-service-delivery"
+      },
+      {
+        "text": "ServiceNow Financial Management ServicesStreamline financial operations and improve decision-making with ServiceNow.",
+        "url": "https://www.sumasoft.com/business-services/servicenow-financial-management"
+      },
+      {
+        "text": "ServiceNow Project Portfolio Management ServicesPrioritize projects and manage resources for successful delivery.",
+        "url": "https://www.sumasoft.com/business-services/project-portfolio-management-servicenow"
+      },
+      {
+        "text": "ServiceNow Resource Management ServicesStreamline resource allocation for project efficiency and success with ServiceNow Resource Management.",
+        "url": "https://www.sumasoft.com/business-services/resource-management-with-servicenow"
+      },
+      {
+        "text": "AWSModernize IT services with AWS and enhance your cloud capabilities",
+        "url": "https://www.sumasoft.com/digital/amazon-cloud-services"
+      },
+      {
+        "text": "Microsoft Azure ServicesUnleash the potential of Azure to develop/deploy apps in a secure cloud",
+        "url": "https://www.sumasoft.com/digital/microsoft-azure-services"
+      },
+      {
+        "text": "Google Cloud Platform ServicesAccelerate speed to market with agile, secure, and scalable solutions on GCP",
+        "url": "https://www.sumasoft.com/digital/google-cloud-platform-services"
+      },
+      {
+        "text": "Cloud App Development ServicesGet high security, efficient performance, and excellent operations with cloud apps",
+        "url": "https://www.sumasoft.com/digital/cloud-app-development-services"
+      },
+      {
+        "text": "Cloud Testing ServicesDelivering highly polished solutions to help you reduce costs and meet deadlines",
+        "url": "https://www.sumasoft.com/digital/cloud-testing-services"
+      },
+      {
+        "text": "Cloud Migration ServicesA secure cloud single sign-on solution that IT, security, and users will surely love",
+        "url": "https://www.sumasoft.com/digital/cloud-migration-services"
+      },
+      {
+        "text": "Multi-Platform Support ServicesEliminate manual, error-prone processes for on-prem, cloud, and mainframe apps",
+        "url": "https://www.sumasoft.com/digital/multi-platform-support-services"
+      },
+      {
+        "text": "Data Security ServicesKeep your data safe, wherever it goes: local, mobile, cloud, anywhere",
+        "url": "https://www.sumasoft.com/digital/data-security-services"
+      },
+      {
+        "text": "Mobility Testing ServicesBuilding test automation solutions using Selenium, Apache, JMeter, etc.",
+        "url": "https://www.sumasoft.com/digital/mobility-testing-services"
+      },
+      {
+        "text": "Microsoft Dynamics 365 ServicesStreamline business processes with superior BI, automation, and key customer insights",
+        "url": "https://www.sumasoft.com/digital/microsoft-dynamics-365-services"
+      },
+      {
+        "text": "Custom CRM Development ServicesDigitize processes, enhance everyday managerial activities and engage more customers",
+        "url": "https://www.sumasoft.com/digital/custom-crm-development-services"
+      },
+      {
+        "text": "Salesforce testing servicesAchieve end-to-end automation for Salesforce testing",
+        "url": "https://www.sumasoft.com/digital/salesforce-testing-services"
+      },
+      {
+        "text": "Salesforce Consulting ServicesTransform Your Business with Expert Salesforce Guidance \u2013 Elevate Performance and Drive Growth!",
+        "url": "https://www.sumasoft.com/digital/salesforce-consulting-services"
+      },
+      {
+        "text": "Salesforce Professional ServicesExpert Salesforce consulting, customization, and integration for business growth and CRM efficiency.",
+        "url": "https://www.sumasoft.com/digital/salesforce-professional-services"
+      },
+      {
+        "text": "Salesforce Implementation ServicesDelivering technically precise Salesforce deployment to drive operational efficiency.",
+        "url": "https://www.sumasoft.com/digital/salesforce-implementation-services"
+      },
+      {
+        "text": "Salesforce Customization and Configuration ServicesCustomizing Salesforce data models and automated workflows for technical efficiency.",
+        "url": "https://www.sumasoft.com/digital/salesforce-customization-and-configuration-services"
+      },
+      {
+        "text": "Salesforce Application Development ServicesBuilding secure, custom Salesforce applications tailored to specific functional requirements.",
+        "url": "https://www.sumasoft.com/digital/salesforce-application-development-services"
+      },
+      {
+        "text": "Salesforce Integration ServicesBuilding secure, custom Salesforce applications tailored to specific functional requirements.",
+        "url": "https://www.sumasoft.com/digital/salesforce-integration-services"
+      },
+      {
+        "text": "Salesforce Support and Maintenance ServicesProviding continuous technical support, system monitoring, and periodic Salesforce upgrades.",
+        "url": "https://www.sumasoft.com/digital/salesforce-support-and-maintenance-services"
+      },
+      {
+        "text": "Salesforce Managed SupportComprehensive, SLA-driven administration and proactive monitoring of your Salesforce ecosystem.",
+        "url": "https://www.sumasoft.com/digital/salesforce-managed-support"
+      },
+      {
+        "text": "Salesforce Sales CloudDeploying Sales Cloud solutions to streamline pipelines and predict accuracy.",
+        "url": "https://www.sumasoft.com/digital/salesforce-sales-cloud"
+      },
+      {
+        "text": "Salesforce Service CloudConfiguring advanced Service Cloud frameworks to automate enterprise customer support.",
+        "url": "https://www.sumasoft.com/digital/salesforce-service-cloud"
+      },
+      {
+        "text": "Salesforce Marketing Cloud ServicesImplementing complex data-driven automation frameworks across the Marketing Cloud ecosystem.",
+        "url": "https://www.sumasoft.com/digital/salesforce-marketing-cloud-services"
+      },
+      {
+        "text": "Salesforce Migration ServicesExecuting secure legacy data migration and system transition into Salesforce frameworks.",
+        "url": "https://www.sumasoft.com/digital/salesforce-migration-services"
+      },
+      {
+        "text": "E-Learning App DevelopmentSupporting digital transformation initiatives by plugging all learning gaps, not just some.",
+        "url": "https://www.sumasoft.com/digital/e-learning-app-development-company"
+      },
+      {
+        "text": "Moodle Customization ServicesExpand educational applications without any hassle using scalable, secure, and flexible Moodle Platform",
+        "url": "https://www.sumasoft.com/digital/moodle-customization-services"
+      },
+      {
+        "text": "Single Sign-on SolutionEnable your users to log-in quickly, conveniently, and securely using SSO",
+        "url": "https://www.sumasoft.com/digital/single-sign-on-solution"
+      },
+      {
+        "text": "Enterprise Conferencing SolutionsA simple, scalable, and customizable audio/video solution for a highly immersive communication experience",
+        "url": "https://www.sumasoft.com/digital/enterprise-conferencing-solutions"
+      },
+      {
+        "text": "Dusmile PlatformManaging Your Feet On Street Just Got Simpler",
+        "url": "https://www.sumasoft.com/digital/dusmile-platform"
+      },
+      {
+        "text": "Consulting",
+        "url": "https://www.sumasoft.com"
+      },
+      {
+        "text": "Financial Value",
+        "url": "https://www.sumasoft.com"
+      },
+      {
+        "text": "Operating cost reductionDriving cost reduction through diagnostic process re-engineering and targeted automation.",
+        "url": "https://www.sumasoft.com/operating-cost-reduction"
+      },
+      {
+        "text": "Talent Administration & ManagementAligning workforce capabilities and leadership readiness to drive long-term business performance.",
+        "url": "https://www.sumasoft.com/talent-administration-management"
+      },
+      {
+        "text": "Revenue upliftStructuring commercial models and data intelligence to maximize sustainable enterprise growth.",
+        "url": "https://www.sumasoft.com/revenue-uplift"
+      },
+      {
+        "text": "Non-Financial Value",
+        "url": "https://www.sumasoft.com"
+      },
+      {
+        "text": "Intelligent Plant Operations",
+        "url": "https://www.sumasoft.com/intelligent-plant-operations"
+      },
+      {
+        "text": "ESG MonitoringIntegrating data-driven ESG frameworks with core enterprise strategy and regulations.",
+        "url": "https://www.sumasoft.com/esg-monitoring"
+      },
+      {
+        "text": "Restructuring Balance sheetBuilding resilient balance sheets through structured financial diagnostics and governance.",
+        "url": "https://www.sumasoft.com/restructuring-balance-sheet"
+      },
+      {
+        "text": "Employee satisfactionUtilizing structured employee feedback and analytics to optimize workforce engagement.",
+        "url": "https://www.sumasoft.com/employee-satisfaction"
+      },
+      {
+        "text": "BlogsGain insights from employees, industry thought leaders, and more around Digital transformation and the latest trends",
+        "url": "https://www.sumasoft.com/blogs"
+      },
+      {
+        "text": "Case StudiesReal-world examples of how the leading companies use Suma Soft\u2019s expertise to turn challenges into opportunities",
+        "url": "https://www.sumasoft.com/case-studies"
+      },
+      {
+        "text": "WebinarExpert-led webinars exploring finance transformation, revenue cycle optimization, automation strategies, compliance trends, and operational efficiency.",
+        "url": "https://www.sumasoft.com/webinar"
+      },
+      {
+        "text": "Industries",
+        "url": "https://www.sumasoft.com/industries"
+      },
+      {
+        "text": "HistoryDecades of experience and expertise matched with dedicated professionals.",
+        "url": "https://www.sumasoft.com/history"
+      },
+      {
+        "text": "LeadershipA leadership that drives Suma Soft to meet its overall goals.",
+        "url": "https://www.sumasoft.com/leadership"
+      },
+      {
+        "text": "CertificationsOur recognition as a trusted technology company for orchestrating a successful business transformation",
+        "url": "https://www.sumasoft.com/certifications"
+      },
+      {
+        "text": "Our PartnersBringing together the best technologies and practices to offer a prosperous digital future",
+        "url": "https://www.sumasoft.com/our-partners"
+      },
+      {
+        "text": "Annual ReturnSuma Soft\u2019s Yearly Financial Annual Return Report",
+        "url": "https://www.sumasoft.com/annual-return"
+      },
+      {
+        "text": "CareersAdvancing professional capability through structured career growth and high-impact projects.",
+        "url": "https://www.sumasoft.com/careers"
+      },
+      {
+        "text": "Contact Us",
+        "url": "https://www.sumasoft.com/contact-us"
+      },
+      {
+        "text": "Business Services",
+        "url": "https://www.sumasoft.com/portfolio-category/business-services"
+      },
+      {
+        "text": "ServiceNow Integration Service",
+        "url": "https://www.sumasoft.com/portfolio-category/servicenow-integration-service"
+      },
+      {
+        "text": "AI-Powered Appointment Management for a Multi-Specialty Healthcare Network Using ServiceNow Agentic AI",
+        "url": "https://www.sumasoft.com/case-studies/service-now-agentic-ai-appointment-management-healthcare"
+      },
+      {
+        "text": "Business Services",
+        "url": "https://www.sumasoft.com/portfolio-category/business-services"
+      },
+      {
+        "text": "ServiceNow ITBM Implementation Services",
+        "url": "https://www.sumasoft.com/portfolio-category/servicenow-itbm-implementation-services"
+      },
+      {
+        "text": "Aligning IT Projects with Business Objectives for Strategic Growth",
+        "url": "https://www.sumasoft.com/case-studies/aligning-it-projects-with-business-objectives-for-strategic-growth"
+      },
+      {
+        "text": "Business Services",
+        "url": "https://www.sumasoft.com/portfolio-category/business-services"
+      },
+      {
+        "text": "ServiceNow Integration Service",
+        "url": "https://www.sumasoft.com/portfolio-category/servicenow-integration-service"
+      },
+      {
+        "text": "Enhancing Pharmacy Inventory Visibility and Stockout Management with ServiceNow Agentic AI",
+        "url": "https://www.sumasoft.com/case-studies/service-now-agentic-ai-pharmacy-stockout-management"
+      },
+      {
+        "text": "Let's Connect !",
+        "url": "https://www.sumasoft.com/contact-us"
+      },
+      {
+        "text": "Facebook",
+        "url": "https://www.facebook.com/SumaSoftPvtLtd"
+      },
+      {
+        "text": "Linkedin",
+        "url": "https://in.linkedin.com/company/suma-soft-pvt-ltd"
+      },
+      {
+        "text": "Youtube",
+        "url": "https://www.youtube.com/c/SumaSoft1"
+      },
+      {
+        "text": "Privacy Policy",
+        "url": "https://www.sumasoft.com/privacy-policy"
+      },
+      {
+        "text": "Sitemap",
+        "url": "https://www.sumasoft.com/sitemap"
+      }
+    ],
+    "images": [
+      {
+        "url": "https://www.sumasoft.com/wp-content/uploads/2021/04/portrait-engineers-work-hours-job-site.webp",
+        "alt": "Client-Background",
+        "title": null
+      },
+      {
+        "url": "https://www.sumasoft.com/wp-content/uploads/2021/04/cyber-intelligence-team-using-advanced-technology-secure-computer-networks.webp",
+        "alt": "Project-requirement",
+        "title": null
+      },
+      {
+        "url": "https://www.sumasoft.com/wp-content/uploads/2021/04/machine-learning-expert-data-center-implementing-ai-driven-solutions.webp",
+        "alt": "Project-requirement",
+        "title": null
+      },
+      {
+        "url": "https://www.sumasoft.com/wp-content/uploads/2021/04/cyber-security-concept-businesswoman-typing-laptop-working-protect-clients-confidential-information.webp",
+        "alt": "Solution-large-size-1",
+        "title": null
+      },
+      {
+        "url": "https://www.sumasoft.com/wp-content/uploads/2021/04/one-person-typing-computer-keyboard-night-generated-by-ai.webp",
+        "alt": "Solution",
+        "title": null
+      },
+      {
+        "url": "https://www.sumasoft.com/wp-content/uploads/2021/04/cyber-operations-center-with-governmental-hackers-working-digital-security.webp",
+        "alt": "Solution",
+        "title": null
+      },
+      {
+        "url": "https://www.sumasoft.com/wp-content/uploads/2019/08/116X82.2-FT-W.png.webp",
+        "alt": "suma anniversary",
+        "title": null
+      }
+    ],
+    "tables": [],
+    "structured_metadata": {
+      "json_ld": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "WebPage",
+              "@id": "https://www.sumasoft.com/case-studies/suma-soft-helped-a-leading-industrial-automation-company-with-security-forensic-solution-to-protect-their-business-confidential-information/",
+              "url": "https://www.sumasoft.com/case-studies/suma-soft-helped-a-leading-industrial-automation-company-with-security-forensic-solution-to-protect-their-business-confidential-information/",
+              "name": "Suma Soft Case Study on Digital Forensic Services",
+              "isPartOf": {
+                "@id": "https://www.sumasoft.com/#website"
+              },
+              "primaryImageOfPage": {
+                "@id": "https://www.sumasoft.com/case-studies/suma-soft-helped-a-leading-industrial-automation-company-with-security-forensic-solution-to-protect-their-business-confidential-information/#primaryimage"
+              },
+              "image": {
+                "@id": "https://www.sumasoft.com/case-studies/suma-soft-helped-a-leading-industrial-automation-company-with-security-forensic-solution-to-protect-their-business-confidential-information/#primaryimage"
+              },
+              "thumbnailUrl": "https://www.sumasoft.com/wp-content/uploads/2020/12/Client-Background-4.webp",
+              "datePublished": "2021-04-05T06:59:16+00:00",
+              "dateModified": "2025-04-02T13:19:08+00:00",
+              "description": "Suma Soft Digital Forensic Services helped a leading industrial automation company to protect their business confidential information. More in this case study.",
+              "breadcrumb": {
+                "@id": "https://www.sumasoft.com/case-studies/suma-soft-helped-a-leading-industrial-automation-company-with-security-forensic-solution-to-protect-their-business-confidential-information/#breadcrumb"
+              },
+              "inLanguage": "en-US",
+              "potentialAction": [
+                {
+                  "@type": "ReadAction",
+                  "target": [
+                    "https://www.sumasoft.com/case-studies/suma-soft-helped-a-leading-industrial-automation-company-with-security-forensic-solution-to-protect-their-business-confidential-information/"
+                  ]
+                }
+              ]
+            },
+            {
+              "@type": "ImageObject",
+              "inLanguage": "en-US",
+              "@id": "https://www.sumasoft.com/case-studies/suma-soft-helped-a-leading-industrial-automation-company-with-security-forensic-solution-to-protect-their-business-confidential-information/#primaryimage",
+              "url": "https://www.sumasoft.com/wp-content/uploads/2020/12/Client-Background-4.webp",
+              "contentUrl": "https://www.sumasoft.com/wp-content/uploads/2020/12/Client-Background-4.webp",
+              "width": 794,
+              "height": 445
+            },
+            {
+              "@type": "BreadcrumbList",
+              "@id": "https://www.sumasoft.com/case-studies/suma-soft-helped-a-leading-industrial-automation-company-with-security-forensic-solution-to-protect-their-business-confidential-information/#breadcrumb",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Portfolios",
+                  "item": "https://www.sumasoft.com/portfolios/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "Case Studies",
+                  "item": "https://www.sumasoft.com/case-studies/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 3,
+                  "name": "Suma Soft Helped A Leading Industrial Automation Company with Security &#038; Forensic Solution to Protect Their Business Confidential Information"
+                }
+              ]
+            },
+            {
+              "@type": "WebSite",
+              "@id": "https://www.sumasoft.com/#website",
+              "url": "https://www.sumasoft.com/",
+              "name": "Suma Soft",
+              "description": "Reimagining Digital Prosperity",
+              "publisher": {
+                "@id": "https://www.sumasoft.com/#organization"
+              },
+              "potentialAction": [
+                {
+                  "@type": "SearchAction",
+                  "target": {
+                    "@type": "EntryPoint",
+                    "urlTemplate": "https://www.sumasoft.com/?s={search_term_string}"
+                  },
+                  "query-input": {
+                    "@type": "PropertyValueSpecification",
+                    "valueRequired": true,
+                    "valueName": "search_term_string"
+                  }
+                }
+              ],
+              "inLanguage": "en-US"
+            },
+            {
+              "@type": "Organization",
+              "@id": "https://www.sumasoft.com/#organization",
+              "name": "Suma Soft",
+              "url": "https://www.sumasoft.com/",
+              "logo": {
+                "@type": "ImageObject",
+                "inLanguage": "en-US",
+                "@id": "https://www.sumasoft.com/#/schema/logo/image/",
+                "url": "https://www.sumasoft.com/wp-content/uploads/2021/02/suma-soft-logo-1.png",
+                "contentUrl": "https://www.sumasoft.com/wp-content/uploads/2021/02/suma-soft-logo-1.png",
+                "width": 842,
+                "height": 446,
+                "caption": "Suma Soft"
+              },
+              "image": {
+                "@id": "https://www.sumasoft.com/#/schema/logo/image/"
+              },
+              "sameAs": [
+                "https://www.facebook.com/SumaSoftPvtLtd/",
+                "https://x.com/SumaSoftPvtLtd",
+                "https://www.instagram.com/sumasoftpvtlimited/",
+                "https://www.linkedin.com/company/suma-soft-pvt-ltd/",
+                "https://www.youtube.com/c/SumaSoft1"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "subcategory": "Suma Soft Helped A Leading Industrial Automation Company With Security Forensic Solution To Protect Their Business Confidential Information"
+  }
+}

@@ -1,0 +1,247 @@
+{
+  "aliases": [],
+  "site": {
+    "name": "Suma Soft",
+    "homepage_url": "https://www.sumasoft.com/"
+  },
+  "navigation_path": [],
+  "navigation_paths": [],
+  "navigation_status": "not_derived",
+  "page": {
+    "url": "https://www.sumasoft.com/case-studies/suma-softs-loan-origination-process-helped-increase-the-productivity-of-usas-leading-mortgage-provider",
+    "canonical_url": "https://www.sumasoft.com/case-studies/suma-softs-loan-origination-process-helped-increase-the-productivity-of-usas-leading-mortgage-provider",
+    "canonical_url_source": "html",
+    "title": "Suma Soft Delivers Excellence: Enhancing Loan Origination for a US Mortgage Leader",
+    "description": "A case study on Suma Soft Mortgage Processing Services and how they helped to boost the productivity of the USA’s leading mortgage provider.",
+    "category": "Case Studies",
+    "subcategory": "Suma Softs Loan Origination Process Helped Increase The Productivity Of Usas Leading Mortgage Provider",
+    "content": {
+      "sections": [
+        {
+          "heading": "Loan Origination Process",
+          "level": 1,
+          "content": "Suma Soft’s Loan Origination Process Helped Increase the Productivity of USA’s Leading Mortgage Provider",
+          "subsections": [
+            {
+              "heading": "Client’s Background",
+              "level": 4,
+              "content": "The client is a national-level mortgaging firm offering mortgage solutions to customers of varying income and credit type. With a team of dedicated professionals, the firm excels in finding the right loan with the best rates, terms, and costs to meet every customer’s unique needs.",
+              "subsections": []
+            },
+            {
+              "heading": "Project Requirements",
+              "level": 4,
+              "content": "In order to expand its business and broker network, the Mortgage client was looking to improve the Mortgage loan origination process with detailed and streamlined processes. In their previous loan origination model, the loan data input was the primary activity.",
+              "subsections": []
+            },
+            {
+              "heading": "Solution",
+              "level": 4,
+              "content": "We at Suma Soft set up a team of highly-experienced resources, who could understand and identify the improvements in the process to maximize the utilization and achieve high- quality at the same time. We established the key process of identifying parts of the origination process that could be performed from off-shore, set up effective communication channels to ensure smooth communication with various departments, loan officers, etc, created detailed SOPs and process maps along with the checklists, successfully implemented a change-management procedure to ensure the changes in the process were captured and provided training to teams, both onsite and off-shore.\n\nFurthermore, we helped clients to improve turn-around time and quality standards at a reduced cost. As a result,\n\nThe TAT for loans reduced due to the 24/7 operations.\n\nVolumes scaled up by 200% with only 40% addition to staff-strength.\n\nSignificant cost-reduction by using off-shore resources.\n\nMaintenance of pipeline within 12-hours TAT.\n\nRe-designed the follow-up and communication channel, also the same was implemented onsite by the client.",
+              "subsections": []
+            },
+            {
+              "heading": "Our Other Case Studies",
+              "level": 3,
+              "content": "",
+              "subsections": []
+            },
+            {
+              "heading": "Let's Create Prosperity For Us And Brighter Future Together",
+              "level": 2,
+              "content": "We focus on the IT solutions, so you can focus on your business. See what we can do for you today!\n\nLet's Connect !",
+              "subsections": []
+            }
+          ]
+        }
+      ]
+    },
+    "links": [
+      {
+        "text": "Let's Connect !",
+        "url": "https://www.sumasoft.com/contact-us"
+      }
+    ],
+    "images": [
+      {
+        "url": "https://www.sumasoft.com/wp-content/uploads/2021/04/real-estate-agent-work-showing-house-doing-business.webp",
+        "alt": "Client-Background",
+        "title": null
+      },
+      {
+        "url": "https://www.sumasoft.com/wp-content/uploads/2021/04/side-view-buyer-signing-document.webp",
+        "alt": "Project Requirements",
+        "title": null
+      },
+      {
+        "url": "https://www.sumasoft.com/wp-content/uploads/2021/04/istockphoto-1412798093-612x612-1.webp",
+        "alt": "Project-requirement",
+        "title": null
+      },
+      {
+        "url": "https://www.sumasoft.com/wp-content/uploads/2021/04/TOP-Call-Center-Outsourcing-Companies-in-2023.webp",
+        "alt": "Solution",
+        "title": null
+      },
+      {
+        "url": "https://www.sumasoft.com/wp-content/uploads/2021/04/What-Are-the-Advantages-of-Outsourcing-Back-office-Operations.webp",
+        "alt": "Solution",
+        "title": null
+      },
+      {
+        "url": "https://www.sumasoft.com/wp-content/uploads/2021/04/istockphoto-1143463027-612x612-1.webp",
+        "alt": "Solution",
+        "title": null
+      }
+    ],
+    "tables": [],
+    "relationships": {
+      "related_content": []
+    },
+    "structured_metadata": {
+      "json_ld": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "WebPage",
+              "@id": "https://www.sumasoft.com/case-studies/suma-softs-loan-origination-process-helped-increase-the-productivity-of-usas-leading-mortgage-provider/",
+              "url": "https://www.sumasoft.com/case-studies/suma-softs-loan-origination-process-helped-increase-the-productivity-of-usas-leading-mortgage-provider/",
+              "name": "Suma Soft Delivers Excellence: Enhancing Loan Origination for a US Mortgage Leader",
+              "isPartOf": {
+                "@id": "https://www.sumasoft.com/#website"
+              },
+              "primaryImageOfPage": {
+                "@id": "https://www.sumasoft.com/case-studies/suma-softs-loan-origination-process-helped-increase-the-productivity-of-usas-leading-mortgage-provider/#primaryimage"
+              },
+              "image": {
+                "@id": "https://www.sumasoft.com/case-studies/suma-softs-loan-origination-process-helped-increase-the-productivity-of-usas-leading-mortgage-provider/#primaryimage"
+              },
+              "thumbnailUrl": "https://www.sumasoft.com/wp-content/uploads/2021/04/Suma-Soft_s-Loan-Origination-Process-Helped-Increase-Productivity-Of-USA_s-Leading-Mortgage-Provider-min-300x217-1.webp",
+              "datePublished": "2021-04-07T07:34:55+00:00",
+              "dateModified": "2025-04-07T10:43:41+00:00",
+              "description": "A case study on Suma Soft Mortgage Processing Services and how they helped to boost the productivity of the USA’s leading mortgage provider.",
+              "breadcrumb": {
+                "@id": "https://www.sumasoft.com/case-studies/suma-softs-loan-origination-process-helped-increase-the-productivity-of-usas-leading-mortgage-provider/#breadcrumb"
+              },
+              "inLanguage": "en-US",
+              "potentialAction": [
+                {
+                  "@type": "ReadAction",
+                  "target": [
+                    "https://www.sumasoft.com/case-studies/suma-softs-loan-origination-process-helped-increase-the-productivity-of-usas-leading-mortgage-provider/"
+                  ]
+                }
+              ]
+            },
+            {
+              "@type": "ImageObject",
+              "inLanguage": "en-US",
+              "@id": "https://www.sumasoft.com/case-studies/suma-softs-loan-origination-process-helped-increase-the-productivity-of-usas-leading-mortgage-provider/#primaryimage",
+              "url": "https://www.sumasoft.com/wp-content/uploads/2021/04/Suma-Soft_s-Loan-Origination-Process-Helped-Increase-Productivity-Of-USA_s-Leading-Mortgage-Provider-min-300x217-1.webp",
+              "contentUrl": "https://www.sumasoft.com/wp-content/uploads/2021/04/Suma-Soft_s-Loan-Origination-Process-Helped-Increase-Productivity-Of-USA_s-Leading-Mortgage-Provider-min-300x217-1.webp",
+              "width": 300,
+              "height": 217
+            },
+            {
+              "@type": "BreadcrumbList",
+              "@id": "https://www.sumasoft.com/case-studies/suma-softs-loan-origination-process-helped-increase-the-productivity-of-usas-leading-mortgage-provider/#breadcrumb",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Portfolios",
+                  "item": "https://www.sumasoft.com/portfolios/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "Case Studies",
+                  "item": "https://www.sumasoft.com/case-studies/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 3,
+                  "name": "Suma Soft’s Loan Origination Process Helped Increase the Productivity of USA’s Leading Mortgage Provider"
+                }
+              ]
+            },
+            {
+              "@type": "WebSite",
+              "@id": "https://www.sumasoft.com/#website",
+              "url": "https://www.sumasoft.com/",
+              "name": "Suma Soft",
+              "description": "Reimagining Digital Prosperity",
+              "publisher": {
+                "@id": "https://www.sumasoft.com/#organization"
+              },
+              "potentialAction": [
+                {
+                  "@type": "SearchAction",
+                  "target": {
+                    "@type": "EntryPoint",
+                    "urlTemplate": "https://www.sumasoft.com/?s={search_term_string}"
+                  },
+                  "query-input": {
+                    "@type": "PropertyValueSpecification",
+                    "valueRequired": true,
+                    "valueName": "search_term_string"
+                  }
+                }
+              ],
+              "inLanguage": "en-US"
+            },
+            {
+              "@type": "Organization",
+              "@id": "https://www.sumasoft.com/#organization",
+              "name": "Suma Soft",
+              "url": "https://www.sumasoft.com/",
+              "logo": {
+                "@type": "ImageObject",
+                "inLanguage": "en-US",
+                "@id": "https://www.sumasoft.com/#/schema/logo/image/",
+                "url": "https://www.sumasoft.com/wp-content/uploads/2021/02/suma-soft-logo-1.png",
+                "contentUrl": "https://www.sumasoft.com/wp-content/uploads/2021/02/suma-soft-logo-1.png",
+                "width": 842,
+                "height": 446,
+                "caption": "Suma Soft"
+              },
+              "image": {
+                "@id": "https://www.sumasoft.com/#/schema/logo/image/"
+              },
+              "sameAs": [
+                "https://www.facebook.com/SumaSoftPvtLtd/",
+                "https://x.com/SumaSoftPvtLtd",
+                "https://www.instagram.com/sumasoftpvtlimited/",
+                "https://www.linkedin.com/company/suma-soft-pvt-ltd/",
+                "https://www.youtube.com/c/SumaSoft1"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "extraction_metadata": {
+      "fetch_method": "requests",
+      "http_status": 200,
+      "scraped_at": "2026-12-02T07:18:44.837410",
+      "fallback_reason": null,
+      "response_length": 406068,
+      "extracted_text_length": 1876,
+      "content_selection_strategy": "page_elementor",
+      "heading_source": "dom",
+      "description_source": "meta_description"
+    }
+  },
+  "preferred_url": "https://www.sumasoft.com/case-studies/suma-softs-loan-origination-process-helped-increase-the-productivity-of-usas-leading-mortgage-provider",
+  "schema_version": "2.0",
+  "page_id": "4b77007314d9991c",
+  "resolution_status": "unique",
+  "provenance": {
+    "source_files": [
+      "7b71682e6d3d6e0542b5b6ac08335a0c.json"
+    ],
+    "record_count": 1,
+    "minimum_content_similarity": 1.0
+  }
+}

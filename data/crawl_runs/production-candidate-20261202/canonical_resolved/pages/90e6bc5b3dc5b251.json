@@ -1,0 +1,261 @@
+{
+  "aliases": [],
+  "site": {
+    "name": "Suma Soft",
+    "homepage_url": "https://www.sumasoft.com/"
+  },
+  "navigation_path": [],
+  "navigation_paths": [],
+  "navigation_status": "not_derived",
+  "page": {
+    "url": "https://www.sumasoft.com/case-studies/suma-soft-open-network-portfolio",
+    "canonical_url": "https://www.sumasoft.com/case-studies/suma-soft-open-network-portfolio",
+    "canonical_url_source": "html",
+    "title": "Suma Soft Open Network Portfolio",
+    "description": "Suma Soft Open Network PortfolioRe-imagine & Transform Your Digital Future with Open NetworksAbout Digital EcosystemWhat are Digital Ecosystems?Digital ecosystems empower governments and private sector enterprises to design IT systems that enable service delivery on a large scale. They are built on Digital Public Infrastructure (DPI) which includes interoperable digital platforms, open networks, standards and protocols, ...",
+    "category": "Case Studies",
+    "subcategory": "Suma Soft Open Network Portfolio",
+    "content": {
+      "sections": [
+        {
+          "heading": "Suma Soft Open Network Portfolio",
+          "level": 1,
+          "content": "Re-imagine & Transform Your \nDigital Future with Open Networks",
+          "subsections": [
+            {
+              "heading": "About Digital Ecosystem",
+              "level": 4,
+              "content": "What are Digital Ecosystems?\n\nDigital ecosystems empower governments and private sector enterprises to design IT systems that enable service delivery on a large scale. They are built on Digital Public Infrastructure (DPI) which includes interoperable digital platforms, open networks, standards and protocols, and open APIs.\n\nKey Success Factors of Digital Ecosystems\n\nInfrastructure: Technology infrastructure based on DPI that provides solutions to end- users.\n\nEmpowerment: Communities that transact via the digital platform.\n\nGovernance: Compliance and rules that govern the ecosystem.",
+              "subsections": []
+            },
+            {
+              "heading": "About Digital Ecosystem",
+              "level": 4,
+              "content": "Suma Soft’s Role in Digital Ecosystems\n\nTechnical Service Provider: Implementing open digital ecosystems.\n\nCertifier: Designing and implementing Certification frameworks for Open networks\n\nSuma Soft’s Vision\n\nTo support both government and non-government organizations in implementing citizen-centric digital ecosystems.\n\nDigital India Ecosystems\n\nAadhaar: Unique ID for citizens.\n\nDigiLocker: Paperless documents.\n\nUnified Payments Interface (UPI): Real- time mobile payments.\n\nAccount Aggregator (AA): Consent-based financial data sharing.\n\nAyushman Bharat Digital Mission (ABDM): Health data sharing across ecosystem participants.\n\nOpen Network Digital Commerce (ONDC): Digital commerce.",
+              "subsections": []
+            },
+            {
+              "heading": "Our India Stack achievements",
+              "level": 4,
+              "content": "",
+              "subsections": []
+            },
+            {
+              "heading": "Services for Open Network",
+              "level": 4,
+              "content": "Technical Service Provider (TSP)\n\nCertification\n\nPerformance testing & monitoring\n\nQA / Compliance Testing\n\nSecurity Assessment\n\nBusiness Analysis\n\nData Quality Governance",
+              "subsections": []
+            },
+            {
+              "heading": "Products/\nConnectors",
+              "level": 4,
+              "content": "ABDM Connector: Facilitates data sharing between Health Information Providers (HIP) and Health Information Users (HIU) using open protocols based on international health standards.\n\nABDM PHR Connector: Connects personal health record applications.\n\nABDM HCX Connector: Shares data within the health ecosystem for health insurance claim management.\n\nRide Hailing Mobility Connector: Shares interoperable data between passenger and driver applications to complete rides.\n\nIntercity Bus Mobility Connector: Shares interoperable data between passenger and bus operator applications to complete rides.\n\nDaksh Depa Validator\n\nA self-assessment toolkit developed to test technical, policy, and operational compliances in open networks.",
+              "subsections": []
+            },
+            {
+              "heading": "Our Other Case Studies",
+              "level": 3,
+              "content": "",
+              "subsections": []
+            },
+            {
+              "heading": "Let's Create Prosperity For Us And Brighter Future Together",
+              "level": 2,
+              "content": "We focus on the IT solutions, so you can focus on your business. See what we can do for you today!\n\nLet's Connect !",
+              "subsections": []
+            }
+          ]
+        }
+      ]
+    },
+    "links": [
+      {
+        "text": "Let's Connect !",
+        "url": "https://www.sumasoft.com/contact-us"
+      }
+    ],
+    "images": [
+      {
+        "url": "https://www.sumasoft.com/wp-content/uploads/2024/10/Key-Success-Factors-of-Digital-Ecosystems-2.webp",
+        "alt": "Key Success Factors of Digital Ecosystems",
+        "title": null
+      },
+      {
+        "url": "https://www.sumasoft.com/wp-content/uploads/2024/10/About-Digital-Ecosystem-1.webp",
+        "alt": "About Digital Ecosystem",
+        "title": null
+      },
+      {
+        "url": "https://www.sumasoft.com/wp-content/uploads/2024/10/About-Digital-Ecosystem.webp",
+        "alt": "About Digital Ecosystem",
+        "title": null
+      },
+      {
+        "url": "https://www.sumasoft.com/wp-content/uploads/2024/09/Our-India-Stack-achievements-2-1024x720.png.webp",
+        "alt": "Our India Stack achievements",
+        "title": null
+      },
+      {
+        "url": "https://www.sumasoft.com/wp-content/uploads/2024/10/Key-Success-Factors-of-Digital-Ecosystems-1-1.webp",
+        "alt": "Products/Connectors",
+        "title": null
+      },
+      {
+        "url": "https://www.sumasoft.com/wp-content/uploads/2024/10/ProductsConnectors.webp",
+        "alt": "Products/Connectors",
+        "title": null
+      },
+      {
+        "url": "https://www.sumasoft.com/wp-content/uploads/2024/10/ProductsConnectors-1.webp",
+        "alt": "Products/Connectors",
+        "title": null
+      }
+    ],
+    "tables": [],
+    "relationships": {
+      "related_content": []
+    },
+    "structured_metadata": {
+      "json_ld": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "WebPage",
+              "@id": "https://www.sumasoft.com/case-studies/suma-soft-open-network-portfolio/",
+              "url": "https://www.sumasoft.com/case-studies/suma-soft-open-network-portfolio/",
+              "name": "Suma Soft Open Network Portfolio",
+              "isPartOf": {
+                "@id": "https://www.sumasoft.com/#website"
+              },
+              "primaryImageOfPage": {
+                "@id": "https://www.sumasoft.com/case-studies/suma-soft-open-network-portfolio/#primaryimage"
+              },
+              "image": {
+                "@id": "https://www.sumasoft.com/case-studies/suma-soft-open-network-portfolio/#primaryimage"
+              },
+              "thumbnailUrl": "https://www.sumasoft.com/wp-content/uploads/2024/09/Suma-Soft-Open-Network-Portfolio-case-study-scaled.png",
+              "datePublished": "2024-10-03T08:55:49+00:00",
+              "dateModified": "2025-05-16T07:35:17+00:00",
+              "breadcrumb": {
+                "@id": "https://www.sumasoft.com/case-studies/suma-soft-open-network-portfolio/#breadcrumb"
+              },
+              "inLanguage": "en-US",
+              "potentialAction": [
+                {
+                  "@type": "ReadAction",
+                  "target": [
+                    "https://www.sumasoft.com/case-studies/suma-soft-open-network-portfolio/"
+                  ]
+                }
+              ]
+            },
+            {
+              "@type": "ImageObject",
+              "inLanguage": "en-US",
+              "@id": "https://www.sumasoft.com/case-studies/suma-soft-open-network-portfolio/#primaryimage",
+              "url": "https://www.sumasoft.com/wp-content/uploads/2024/09/Suma-Soft-Open-Network-Portfolio-case-study-scaled.png",
+              "contentUrl": "https://www.sumasoft.com/wp-content/uploads/2024/09/Suma-Soft-Open-Network-Portfolio-case-study-scaled.png",
+              "width": 2560,
+              "height": 598
+            },
+            {
+              "@type": "BreadcrumbList",
+              "@id": "https://www.sumasoft.com/case-studies/suma-soft-open-network-portfolio/#breadcrumb",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Portfolios",
+                  "item": "https://www.sumasoft.com/portfolios/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "Case Studies",
+                  "item": "https://www.sumasoft.com/case-studies/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 3,
+                  "name": "Suma Soft Open Network Portfolio"
+                }
+              ]
+            },
+            {
+              "@type": "WebSite",
+              "@id": "https://www.sumasoft.com/#website",
+              "url": "https://www.sumasoft.com/",
+              "name": "Suma Soft",
+              "description": "Reimagining Digital Prosperity",
+              "publisher": {
+                "@id": "https://www.sumasoft.com/#organization"
+              },
+              "potentialAction": [
+                {
+                  "@type": "SearchAction",
+                  "target": {
+                    "@type": "EntryPoint",
+                    "urlTemplate": "https://www.sumasoft.com/?s={search_term_string}"
+                  },
+                  "query-input": {
+                    "@type": "PropertyValueSpecification",
+                    "valueRequired": true,
+                    "valueName": "search_term_string"
+                  }
+                }
+              ],
+              "inLanguage": "en-US"
+            },
+            {
+              "@type": "Organization",
+              "@id": "https://www.sumasoft.com/#organization",
+              "name": "Suma Soft",
+              "url": "https://www.sumasoft.com/",
+              "logo": {
+                "@type": "ImageObject",
+                "inLanguage": "en-US",
+                "@id": "https://www.sumasoft.com/#/schema/logo/image/",
+                "url": "https://www.sumasoft.com/wp-content/uploads/2021/02/suma-soft-logo-1.png",
+                "contentUrl": "https://www.sumasoft.com/wp-content/uploads/2021/02/suma-soft-logo-1.png",
+                "width": 842,
+                "height": 446,
+                "caption": "Suma Soft"
+              },
+              "image": {
+                "@id": "https://www.sumasoft.com/#/schema/logo/image/"
+              },
+              "sameAs": [
+                "https://www.facebook.com/SumaSoftPvtLtd/",
+                "https://x.com/SumaSoftPvtLtd",
+                "https://www.instagram.com/sumasoftpvtlimited/",
+                "https://www.linkedin.com/company/suma-soft-pvt-ltd/",
+                "https://www.youtube.com/c/SumaSoft1"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "extraction_metadata": {
+      "fetch_method": "requests",
+      "http_status": 200,
+      "scraped_at": "2026-12-02T06:23:14.339699",
+      "fallback_reason": null,
+      "response_length": 416893,
+      "extracted_text_length": 2355,
+      "content_selection_strategy": "page_elementor"
+    }
+  },
+  "preferred_url": "https://www.sumasoft.com/case-studies/suma-soft-open-network-portfolio",
+  "schema_version": "2.0",
+  "page_id": "90e6bc5b3dc5b251",
+  "resolution_status": "unique",
+  "provenance": {
+    "source_files": [
+      "00839292c9b8e5fde421c555ddd51584.json"
+    ],
+    "record_count": 1,
+    "minimum_content_similarity": 1.0
+  }
+}

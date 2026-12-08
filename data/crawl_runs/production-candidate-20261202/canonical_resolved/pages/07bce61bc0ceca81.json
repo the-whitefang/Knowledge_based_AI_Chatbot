@@ -1,0 +1,373 @@
+{
+  "aliases": [],
+  "site": {
+    "name": "Suma Soft",
+    "homepage_url": "https://www.sumasoft.com/"
+  },
+  "navigation_path": [],
+  "navigation_paths": [],
+  "navigation_status": "not_derived",
+  "page": {
+    "url": "https://www.sumasoft.com/application-services/abdm-ecosystem-sandbox-exit-process",
+    "canonical_url": "https://www.sumasoft.com/application-services/abdm-ecosystem-sandbox-exit-process",
+    "canonical_url_source": "html",
+    "title": "ABDM Ecosystem Sandbox Exit Process & Certification | Suma Soft",
+    "description": "Suma Soft helps you streamline your ABDM Sandbox Exit. We offer end-to-end API testing, ABDM compliance certification, and implementation support.",
+    "category": "Application Services",
+    "subcategory": "Abdm Ecosystem Sandbox Exit Process",
+    "content": {
+      "sections": [
+        {
+          "heading": "ABDM Ecosystem Sandbox Exit Process",
+          "level": 1,
+          "content": "",
+          "subsections": [
+            {
+              "heading": "Overview",
+              "level": 2,
+              "content": "The Ayushman Bharat Digital Mission (ABDM) aims to develop the backbone necessary to support the integrated digital health infrastructure of the country. It will bridge the existing gap amongst different stakeholders of healthcare ecosystem through digital highways.\n\nThe Ayushman Bharat Digital Mission (ABDM) is working on bringing interoperability for digital health data in India. ABDM will manage the foundational digital building blocks that need to be adopted by all healthcare providers in the country.\n\nAny Healthcare provider who is creating health data (diagnostic reports, discharge summaries, prescriptions, etc.) digitally should participate in ABDM. They will be able to share these records with the patients and fetch records issued by other providers with user consent.\n\nABDM Ecosystem – The components of ABDM ecosystem are:\n\nThe following diagram describes the ABDM building blocks and entities involved in exchange of health information with user consent:",
+              "subsections": []
+            },
+            {
+              "heading": "Certification",
+              "level": 2,
+              "content": "Obtaining the beneﬁts from ABDM ecosystem requires the hospital / lab information management system or electronic medical record software that is being used by the healthcare provider to be upgraded to become ABDM compliant.\n\nThe software being used by the provider must integrate with the digital building blocks of ABDM and comply with the guidelines outlined by ABDM and NHA. The ABDM sandbox has been setup to enable any software to integrate with the digital building blocks and test their compliance to the guidelines and digital health standards. The sandbox offers all the Open APIs available under ABDM.\n\nNDHM requires the software be certified for compliance.\n\nSuma Soft Is An Empaneled Agency By The National Health Authority (NHA) To Certify That An Integrators Software Is Compliant With ABDM Requirements And Can Exit Sandbox To Go Into Production..\n\nMilestone 1 Milestone 2 Milestone 3 Milestone 1 ABHA Number creation and capture & verification for seamless patient registration. Milestone 2 Building Health Information Provider (HIP) services to share digital records via Personal Health Records (ABHA) app. Milestone 3 Developing Health Information User (HIU) services to provide view of patient’s medical history to authorized healthcare workers with complete consent.\n\nMilestone 1 Milestone 2 Milestone 3",
+              "subsections": [
+                {
+                  "heading": "Milestone 1",
+                  "level": 3,
+                  "content": "",
+                  "subsections": [
+                    {
+                      "heading": "Milestone 2",
+                      "level": 4,
+                      "content": "",
+                      "subsections": [
+                        {
+                          "heading": "Milestone 3",
+                          "level": 5,
+                          "content": "Milestone 1 ABHA Number creation and capture & verification for seamless patient registration. Milestone 2 Building Health Information Provider (HIP) services to share digital records via Personal Health Records (ABHA) app. Milestone 3 Developing Health Information User (HIU) services to provide view of patient’s medical history to authorized healthcare workers with complete consent.",
+                          "subsections": [
+                            {
+                              "heading": "Milestone 1",
+                              "level": 6,
+                              "content": "ABHA Number creation and capture & verification for seamless patient registration.",
+                              "subsections": []
+                            },
+                            {
+                              "heading": "Milestone 2",
+                              "level": 6,
+                              "content": "Building Health Information Provider (HIP) services to share digital records via Personal Health Records (ABHA) app.",
+                              "subsections": []
+                            },
+                            {
+                              "heading": "Milestone 3",
+                              "level": 6,
+                              "content": "Developing Health Information User (HIU) services to provide view of patient’s medical history to authorized healthcare workers with complete consent.",
+                              "subsections": []
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "Here to Help with Your Every Business Need",
+              "level": 2,
+              "content": "Let's Connect!",
+              "subsections": []
+            },
+            {
+              "heading": "Role Of Certifier",
+              "level": 2,
+              "content": "Validate technical controls as deﬁned by ABDM for the 3 milestones.\n\nAutomated Testing of ABDM ecosystem compliances using Self-Assessment kit.\n\nCollect evidence of policy controls while validating the software.\n\nDevelop a report with PASS/FAIL results.",
+              "subsections": []
+            },
+            {
+              "heading": "Certification Process",
+              "level": 2,
+              "content": "Details for test configuration will be provided.\n\nYou can run tests on your own once test configuration is complete.\n\nAccess to Self-assessment kit will be provided where you can login and see dashboard.\n\nSupport on using tool and analyzing report will be provided.\n\nFinal test report will be submitted to NHA for Certification.",
+              "subsections": []
+            },
+            {
+              "heading": "Why Us - Daksh DEPA Validator",
+              "level": 2,
+              "content": "Scalable – Multiple entities can use platform at a time.\n\n100% test coverage as per ABDM mandate.\n\nDaksh DEPA Validator is a completely automated platform to check ABDM compliances.\n\nFastest test execution.\n\nDetailed test reporting.",
+              "subsections": []
+            },
+            {
+              "heading": "Timelines",
+              "level": 2,
+              "content": "Suma Soft will provide subscription to tool for a duration of 1/2/3 years.\n\nRun tests as many times as you want till you get all PASS test result.\n\nSingle test run takes approximately 1 hour.",
+              "subsections": []
+            },
+            {
+              "heading": "Services Offered By Suma Soft",
+              "level": 2,
+              "content": "Certification Implementation Consultancy Certification Suma Soft is an empaneled agency by the National Health Authority (NHA) to certify that an integrators software is compliant with ABDM requirements and can exit sandbox to go into production. Implementation Suma Soft has expertise in dealing with API’s required for integration under ABDM. Being a Certifier, we have gained in and out knowledge of API specifications. We offer services as a technology provider to implement ABDM compliant applications for our clients. Consultancy We offer consultancy in the entire process from implementation to certification along with analysis of the business cases for the client.\n\nCertification Implementation Consultancy",
+              "subsections": [
+                {
+                  "heading": "Certification",
+                  "level": 3,
+                  "content": "",
+                  "subsections": [
+                    {
+                      "heading": "Implementation",
+                      "level": 4,
+                      "content": "",
+                      "subsections": [
+                        {
+                          "heading": "Consultancy",
+                          "level": 5,
+                          "content": "Certification Suma Soft is an empaneled agency by the National Health Authority (NHA) to certify that an integrators software is compliant with ABDM requirements and can exit sandbox to go into production. Implementation Suma Soft has expertise in dealing with API’s required for integration under ABDM. Being a Certifier, we have gained in and out knowledge of API specifications. We offer services as a technology provider to implement ABDM compliant applications for our clients. Consultancy We offer consultancy in the entire process from implementation to certification along with analysis of the business cases for the client.",
+                          "subsections": [
+                            {
+                              "heading": "Certification",
+                              "level": 6,
+                              "content": "Suma Soft is an empaneled agency by the National Health Authority (NHA) to certify that an integrators software is compliant with ABDM requirements and can exit sandbox to go into production.",
+                              "subsections": []
+                            },
+                            {
+                              "heading": "Implementation",
+                              "level": 6,
+                              "content": "Suma Soft has expertise in dealing with API’s required for integration under ABDM. Being a Certifier, we have gained in and out knowledge of API specifications. We offer services as a technology provider to implement ABDM compliant applications for our clients.",
+                              "subsections": []
+                            },
+                            {
+                              "heading": "Consultancy",
+                              "level": 6,
+                              "content": "We offer consultancy in the entire process from implementation to certification along with analysis of the business cases for the client.",
+                              "subsections": []
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "All Software Testing Services",
+              "level": 2,
+              "content": "AI-Based Testing Services\n\nAutomation Testing Services\n\nFunctional Testing Services\n\nDevops Testing Services\n\nSTQC Security Certification\n\nAA Certification\n\nPerformance Testing Services",
+              "subsections": []
+            },
+            {
+              "heading": "Here to Help with Your Every Business Need",
+              "level": 2,
+              "content": "Precision in every step. Secure ABDM Sandbox Exit with Suma Soft’s trusted solutions. Elevate your exit strategy. Act Now!",
+              "subsections": []
+            }
+          ]
+        }
+      ]
+    },
+    "links": [
+      {
+        "text": "Let's Connect!",
+        "url": "https://www.sumasoft.com/contact-us"
+      },
+      {
+        "text": "AI-Based Testing Services",
+        "url": "https://www.sumasoft.com/application-services/ai-based-testing-services"
+      },
+      {
+        "text": "Automation Testing Services",
+        "url": "https://www.sumasoft.com/application-services/automation-testing-services"
+      },
+      {
+        "text": "Functional Testing Services",
+        "url": "https://www.sumasoft.com/application-services/functional-testing-services"
+      },
+      {
+        "text": "Devops Testing Services",
+        "url": "https://www.sumasoft.com/application-services/devops-testing-services"
+      },
+      {
+        "text": "STQC Security Certification",
+        "url": "https://www.sumasoft.com/application-services/stqc-security-certification"
+      },
+      {
+        "text": "AA Certification",
+        "url": "https://www.sumasoft.com/application-services/aa-certification"
+      },
+      {
+        "text": "Performance Testing Services",
+        "url": "https://www.sumasoft.com/application-services/performance-testing-services"
+      }
+    ],
+    "images": [
+      {
+        "url": "https://www.sumasoft.com/wp-content/uploads/2023/11/ABDM-Ecosystem-768x205.webp",
+        "alt": "ABDM-Ecosystem",
+        "title": null
+      },
+      {
+        "url": "https://www.sumasoft.com/wp-content/uploads/2026/10/ABDM-building-blocks-4-e1792402477291.webp",
+        "alt": "ABDM-building-blocks",
+        "title": null
+      },
+      {
+        "url": "https://www.sumasoft.com/wp-content/uploads/2023/10/Seamlessly-Handling-A-Multitude-Of-Claims-With-Expertise-207x300.webp",
+        "alt": "Seamlessly Handling A Multitude Of Claims With Expertise",
+        "title": null
+      },
+      {
+        "url": "https://www.sumasoft.com/wp-content/uploads/2023/10/Legacy-Application-Maintenance-And-Support-Services-768x623.webp",
+        "alt": "Legacy Application Maintenance And Support Services",
+        "title": null
+      }
+    ],
+    "tables": [],
+    "relationships": {
+      "related_content": []
+    },
+    "structured_metadata": {
+      "json_ld": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "WebPage",
+              "@id": "https://www.sumasoft.com/application-services/abdm-ecosystem-sandbox-exit-process/",
+              "url": "https://www.sumasoft.com/application-services/abdm-ecosystem-sandbox-exit-process/",
+              "name": "ABDM Ecosystem Sandbox Exit Process & Certification | Suma Soft",
+              "isPartOf": {
+                "@id": "https://www.sumasoft.com/#website"
+              },
+              "primaryImageOfPage": {
+                "@id": "https://www.sumasoft.com/application-services/abdm-ecosystem-sandbox-exit-process/#primaryimage"
+              },
+              "image": {
+                "@id": "https://www.sumasoft.com/application-services/abdm-ecosystem-sandbox-exit-process/#primaryimage"
+              },
+              "thumbnailUrl": "https://www.sumasoft.com/wp-content/uploads/2024/05/Testing-1-2.webp",
+              "datePublished": "2022-06-28T06:38:01+00:00",
+              "dateModified": "2026-11-16T12:44:29+00:00",
+              "description": "Suma Soft helps you streamline your ABDM Sandbox Exit. We offer end-to-end API testing, ABDM compliance certification, and implementation support.",
+              "breadcrumb": {
+                "@id": "https://www.sumasoft.com/application-services/abdm-ecosystem-sandbox-exit-process/#breadcrumb"
+              },
+              "inLanguage": "en-US",
+              "potentialAction": [
+                {
+                  "@type": "ReadAction",
+                  "target": [
+                    "https://www.sumasoft.com/application-services/abdm-ecosystem-sandbox-exit-process/"
+                  ]
+                }
+              ]
+            },
+            {
+              "@type": "ImageObject",
+              "inLanguage": "en-US",
+              "@id": "https://www.sumasoft.com/application-services/abdm-ecosystem-sandbox-exit-process/#primaryimage",
+              "url": "https://www.sumasoft.com/wp-content/uploads/2024/05/Testing-1-2.webp",
+              "contentUrl": "https://www.sumasoft.com/wp-content/uploads/2024/05/Testing-1-2.webp",
+              "width": 1349,
+              "height": 314
+            },
+            {
+              "@type": "BreadcrumbList",
+              "@id": "https://www.sumasoft.com/application-services/abdm-ecosystem-sandbox-exit-process/#breadcrumb",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Application Services",
+                  "item": "https://www.sumasoft.com/application-services/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "Application Services",
+                  "item": "https://www.sumasoft.com/application-services/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 3,
+                  "name": "ABDM Ecosystem Sandbox Exit Process"
+                }
+              ]
+            },
+            {
+              "@type": "WebSite",
+              "@id": "https://www.sumasoft.com/#website",
+              "url": "https://www.sumasoft.com/",
+              "name": "Suma Soft",
+              "description": "Reimagining Digital Prosperity",
+              "publisher": {
+                "@id": "https://www.sumasoft.com/#organization"
+              },
+              "potentialAction": [
+                {
+                  "@type": "SearchAction",
+                  "target": {
+                    "@type": "EntryPoint",
+                    "urlTemplate": "https://www.sumasoft.com/?s={search_term_string}"
+                  },
+                  "query-input": {
+                    "@type": "PropertyValueSpecification",
+                    "valueRequired": true,
+                    "valueName": "search_term_string"
+                  }
+                }
+              ],
+              "inLanguage": "en-US"
+            },
+            {
+              "@type": "Organization",
+              "@id": "https://www.sumasoft.com/#organization",
+              "name": "Suma Soft",
+              "url": "https://www.sumasoft.com/",
+              "logo": {
+                "@type": "ImageObject",
+                "inLanguage": "en-US",
+                "@id": "https://www.sumasoft.com/#/schema/logo/image/",
+                "url": "https://www.sumasoft.com/wp-content/uploads/2021/02/suma-soft-logo-1.png",
+                "contentUrl": "https://www.sumasoft.com/wp-content/uploads/2021/02/suma-soft-logo-1.png",
+                "width": 842,
+                "height": 446,
+                "caption": "Suma Soft"
+              },
+              "image": {
+                "@id": "https://www.sumasoft.com/#/schema/logo/image/"
+              },
+              "sameAs": [
+                "https://www.facebook.com/SumaSoftPvtLtd/",
+                "https://x.com/SumaSoftPvtLtd",
+                "https://www.instagram.com/sumasoftpvtlimited/",
+                "https://www.linkedin.com/company/suma-soft-pvt-ltd/",
+                "https://www.youtube.com/c/SumaSoft1"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "extraction_metadata": {
+      "fetch_method": "requests",
+      "http_status": 200,
+      "scraped_at": "2026-12-02T06:25:30.677210",
+      "fallback_reason": null,
+      "response_length": 408046,
+      "extracted_text_length": 6294,
+      "content_selection_strategy": "page_elementor"
+    }
+  },
+  "preferred_url": "https://www.sumasoft.com/application-services/abdm-ecosystem-sandbox-exit-process",
+  "schema_version": "2.0",
+  "page_id": "07bce61bc0ceca81",
+  "resolution_status": "unique",
+  "provenance": {
+    "source_files": [
+      "d6bf05553bd01f211f3c16bbdce171c6.json"
+    ],
+    "record_count": 1,
+    "minimum_content_similarity": 1.0
+  }
+}

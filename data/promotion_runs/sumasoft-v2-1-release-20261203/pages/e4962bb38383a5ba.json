@@ -1,0 +1,547 @@
+{
+  "aliases": [],
+  "site": {
+    "name": "Suma Soft",
+    "homepage_url": "https://www.sumasoft.com/"
+  },
+  "navigation_path": [],
+  "navigation_paths": [],
+  "navigation_status": "not_derived",
+  "page": {
+    "url": "https://www.sumasoft.com/application-services/functional-testing-services",
+    "canonical_url": "https://www.sumasoft.com/application-services/functional-testing-services",
+    "canonical_url_source": "html",
+    "title": "Functional Testing Services for Improved User Experience",
+    "description": "Our Functional Testing Services experts have broad experience in testing multiple application lifecycle models.",
+    "category": "Application Services",
+    "subcategory": "Functional Testing Services",
+    "content": {
+      "sections": [
+        {
+          "heading": "Functional Testing Services",
+          "level": 1,
+          "content": "",
+          "subsections": [
+            {
+              "heading": "Automated Functional Testing For Improved Quality & Seamless User Experience",
+              "level": 2,
+              "content": "Suma Soft provides automated Functional testing Services that ensure the verification & validation of applications for global enterprises. Our software Functional testing Services center around testing applications against predefined specifications and meeting the end-user acceptance for seamless and vigorous functionality.\n\nWith deep experience in testing open source & commercial automation tools like Selenium, we have also adopted a functional testing approach that harnesses proven industry-standard testing tools, strategies, pre-built test accelerators, and methodologies.\n\nOur analytics-driven regression testing approach has been used by numerous clients across various industries and ensures that new features or enhancements don’t cause any unintended impact on the existing quality of the application. Our functional testing experts have broad experience in conducting testing in multiple application lifecycle models, including agile, DevOps, waterfall, iterative, etc.\n\nAll test services are customized to fit the client’s lifecycle model and environment to offer seamless integration with the teams for new and legacy applications. Furthermore, our testing experts are trained to utilize industry-standard functional testing methods to perform optimized testing while ensuring functional coverage.",
+              "subsections": []
+            },
+            {
+              "heading": "Suma Soft's Functional Testing Services",
+              "level": 2,
+              "content": "Module Testing Regression Testing System Testing Exploratory Testing Usability Testing Integration Testing Unit Testing Smoke Testing Module Testing We use this testing to test the elements of various modules of an application before releasing them to ensure proper functioning. This test procedure can help in determining the performance of the function as it is expected to do. Regression Testing Using regression testing, QA experts know if there are any variations in performance- whether it is about changes in code configuration or optimization. It ensures smooth operations of the application even after interfacing and modifying with other software. System Testing System testing empowers us to use the application as any user would. Using this service, our QA team verifies the functionality of the entire system and conducts a thorough evaluation to check the compliance with the predefined requirements. Exploratory Testing We perform exploratory testing services alongside predefined and script-based testing activities to get deep insights into the App’s functional behavior. Usability Testing We offer usability testing services to ensure the versatility of your application. We consider human factors to find whether the software is easy to use, smooth to operate, and simple to understand under any specific conditions. Integration Testing Our dedicated testers carry out this test to decide how each module can perform in an integrated environment. Moreover, the test reveals the flaws when the system is operating with different inputs and checks the behavior as a combined unit. Unit Testing Our QA experts perform unit testing on the individual modules, including unit, function, class, and object of your application to ensure its smooth functioning. This permits us to identify drawbacks in the project and find bugs in the early stages of development. Smoke Testing Our quality engineers test the preliminary functions of the software to check whether they can perform the functions as expected. This test helps in deciding if the minute-level tests are required for the application.\n\nModule Testing Regression Testing System Testing Exploratory Testing Usability Testing Integration Testing Unit Testing Smoke Testing",
+              "subsections": [
+                {
+                  "heading": "Module Testing",
+                  "level": 3,
+                  "content": "",
+                  "subsections": [
+                    {
+                      "heading": "Regression Testing",
+                      "level": 4,
+                      "content": "",
+                      "subsections": [
+                        {
+                          "heading": "System Testing",
+                          "level": 5,
+                          "content": "",
+                          "subsections": [
+                            {
+                              "heading": "Exploratory Testing",
+                              "level": 6,
+                              "content": "",
+                              "subsections": []
+                            },
+                            {
+                              "heading": "Usability Testing",
+                              "level": 6,
+                              "content": "",
+                              "subsections": []
+                            },
+                            {
+                              "heading": "Integration Testing",
+                              "level": 6,
+                              "content": "",
+                              "subsections": []
+                            },
+                            {
+                              "heading": "Unit Testing",
+                              "level": 6,
+                              "content": "",
+                              "subsections": []
+                            },
+                            {
+                              "heading": "Smoke Testing",
+                              "level": 6,
+                              "content": "Module Testing We use this testing to test the elements of various modules of an application before releasing them to ensure proper functioning. This test procedure can help in determining the performance of the function as it is expected to do. Regression Testing Using regression testing, QA experts know if there are any variations in performance- whether it is about changes in code configuration or optimization. It ensures smooth operations of the application even after interfacing and modifying with other software. System Testing System testing empowers us to use the application as any user would. Using this service, our QA team verifies the functionality of the entire system and conducts a thorough evaluation to check the compliance with the predefined requirements. Exploratory Testing We perform exploratory testing services alongside predefined and script-based testing activities to get deep insights into the App’s functional behavior. Usability Testing We offer usability testing services to ensure the versatility of your application. We consider human factors to find whether the software is easy to use, smooth to operate, and simple to understand under any specific conditions. Integration Testing Our dedicated testers carry out this test to decide how each module can perform in an integrated environment. Moreover, the test reveals the flaws when the system is operating with different inputs and checks the behavior as a combined unit. Unit Testing Our QA experts perform unit testing on the individual modules, including unit, function, class, and object of your application to ensure its smooth functioning. This permits us to identify drawbacks in the project and find bugs in the early stages of development. Smoke Testing Our quality engineers test the preliminary functions of the software to check whether they can perform the functions as expected. This test helps in deciding if the minute-level tests are required for the application.",
+                              "subsections": []
+                            },
+                            {
+                              "heading": "Module Testing",
+                              "level": 6,
+                              "content": "We use this testing to test the elements of various modules of an application before releasing them to ensure proper functioning. This test procedure can help in determining the performance of the function as it is expected to do.",
+                              "subsections": []
+                            },
+                            {
+                              "heading": "Regression Testing",
+                              "level": 6,
+                              "content": "Using regression testing, QA experts know if there are any variations in performance- whether it is about changes in code configuration or optimization. It ensures smooth operations of the application even after interfacing and modifying with other software.",
+                              "subsections": []
+                            },
+                            {
+                              "heading": "System Testing",
+                              "level": 6,
+                              "content": "System testing empowers us to use the application as any user would. Using this service, our QA team verifies the functionality of the entire system and conducts a thorough evaluation to check the compliance with the predefined requirements.",
+                              "subsections": []
+                            },
+                            {
+                              "heading": "Exploratory Testing",
+                              "level": 6,
+                              "content": "We perform exploratory testing services alongside predefined and script-based testing activities to get deep insights into the App’s functional behavior.",
+                              "subsections": []
+                            },
+                            {
+                              "heading": "Usability Testing",
+                              "level": 6,
+                              "content": "We offer usability testing services to ensure the versatility of your application. We consider human factors to find whether the software is easy to use, smooth to operate, and simple to understand under any specific conditions.",
+                              "subsections": []
+                            },
+                            {
+                              "heading": "Integration Testing",
+                              "level": 6,
+                              "content": "Our dedicated testers carry out this test to decide how each module can perform in an integrated environment. Moreover, the test reveals the flaws when the system is operating with different inputs and checks the behavior as a combined unit.",
+                              "subsections": []
+                            },
+                            {
+                              "heading": "Unit Testing",
+                              "level": 6,
+                              "content": "Our QA experts perform unit testing on the individual modules, including unit, function, class, and object of your application to ensure its smooth functioning. This permits us to identify drawbacks in the project and find bugs in the early stages of development.",
+                              "subsections": []
+                            },
+                            {
+                              "heading": "Smoke Testing",
+                              "level": 6,
+                              "content": "Our quality engineers test the preliminary functions of the software to check whether they can perform the functions as expected. This test helps in deciding if the minute-level tests are required for the application.",
+                              "subsections": []
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "Here to Help with Your Every Business Need",
+              "level": 2,
+              "content": "Let's Connect!",
+              "subsections": []
+            },
+            {
+              "heading": "Key To Our Functional Testing Services",
+              "level": 2,
+              "content": "Wide Experience Professional Testers Measured by Merit Extensive Testing Lab Close Control Wide Experience A team of test engineers with mature analytical knowledge, skills, and broad testing experience will be assigned to your project. Professional Testers Our testers are skilled in verifying the functionality of software products related to different fields, in particular, technology and communications. Measured by Merit Many clients who use our QA services and software testing services are reputable enterprises. Extensive Testing Lab We have an extensive software testing lab that includes different instruments and devices. Close Control Our experts verify each function of the application separately prior to performing functional testing of the whole system.\n\nWide Experience Professional Testers Measured by Merit Extensive Testing Lab Close Control",
+              "subsections": [
+                {
+                  "heading": "Wide Experience",
+                  "level": 3,
+                  "content": "",
+                  "subsections": [
+                    {
+                      "heading": "Professional Testers",
+                      "level": 4,
+                      "content": "",
+                      "subsections": [
+                        {
+                          "heading": "Measured by Merit",
+                          "level": 5,
+                          "content": "",
+                          "subsections": [
+                            {
+                              "heading": "Extensive Testing Lab",
+                              "level": 6,
+                              "content": "",
+                              "subsections": []
+                            },
+                            {
+                              "heading": "Close Control",
+                              "level": 6,
+                              "content": "Wide Experience A team of test engineers with mature analytical knowledge, skills, and broad testing experience will be assigned to your project. Professional Testers Our testers are skilled in verifying the functionality of software products related to different fields, in particular, technology and communications. Measured by Merit Many clients who use our QA services and software testing services are reputable enterprises. Extensive Testing Lab We have an extensive software testing lab that includes different instruments and devices. Close Control Our experts verify each function of the application separately prior to performing functional testing of the whole system.",
+                              "subsections": []
+                            },
+                            {
+                              "heading": "Wide Experience",
+                              "level": 6,
+                              "content": "A team of test engineers with mature analytical knowledge, skills, and broad testing experience will be assigned to your project.",
+                              "subsections": []
+                            },
+                            {
+                              "heading": "Professional Testers",
+                              "level": 6,
+                              "content": "Our testers are skilled in verifying the functionality of software products related to different fields, in particular, technology and communications.",
+                              "subsections": []
+                            },
+                            {
+                              "heading": "Measured by Merit",
+                              "level": 6,
+                              "content": "Many clients who use our QA services and software testing services are reputable enterprises.",
+                              "subsections": []
+                            },
+                            {
+                              "heading": "Extensive Testing Lab",
+                              "level": 6,
+                              "content": "We have an extensive software testing lab that includes different instruments and devices.",
+                              "subsections": []
+                            },
+                            {
+                              "heading": "Close Control",
+                              "level": 6,
+                              "content": "Our experts verify each function of the application separately prior to performing functional testing of the whole system.",
+                              "subsections": []
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "How Do We Approach The Project?",
+              "level": 2,
+              "content": "Discovery Analysis and Planning Test Case Design Test Data Selection Test Execution Test Closure Discovery Our QA engineers and analysts understand your requirements and associated challenges. Analysis and Planning We pick up the most appropriate tools, ideate, and prototype your App’s features and functionalities. Test Case Design Our team makes sure that your application gets the best-in-the-industry UI/UX look. Test Data Selection We not only maintain data from existing sources but also generate a massive amount of test data to ensure quality adds to product delivery. Test Execution Our QA specialists execute more high-level, exploratory tests in less time utilizing various automated tools such as Selenium, Appium, and many more to keep the app bug-free. Test Closure After the application goes live, the QA team gives a detailed analysis of the bugs removed, along with the errors-found report.\n\nDiscovery Analysis and Planning Test Case Design Test Data Selection Test Execution Test Closure",
+              "subsections": [
+                {
+                  "heading": "Discovery",
+                  "level": 3,
+                  "content": "",
+                  "subsections": [
+                    {
+                      "heading": "Analysis and Planning",
+                      "level": 4,
+                      "content": "",
+                      "subsections": [
+                        {
+                          "heading": "Test Case Design",
+                          "level": 5,
+                          "content": "",
+                          "subsections": [
+                            {
+                              "heading": "Test Data Selection",
+                              "level": 6,
+                              "content": "",
+                              "subsections": []
+                            },
+                            {
+                              "heading": "Test Execution",
+                              "level": 6,
+                              "content": "",
+                              "subsections": []
+                            },
+                            {
+                              "heading": "Test Closure",
+                              "level": 6,
+                              "content": "Discovery Our QA engineers and analysts understand your requirements and associated challenges. Analysis and Planning We pick up the most appropriate tools, ideate, and prototype your App’s features and functionalities. Test Case Design Our team makes sure that your application gets the best-in-the-industry UI/UX look. Test Data Selection We not only maintain data from existing sources but also generate a massive amount of test data to ensure quality adds to product delivery. Test Execution Our QA specialists execute more high-level, exploratory tests in less time utilizing various automated tools such as Selenium, Appium, and many more to keep the app bug-free. Test Closure After the application goes live, the QA team gives a detailed analysis of the bugs removed, along with the errors-found report.",
+                              "subsections": []
+                            },
+                            {
+                              "heading": "Discovery",
+                              "level": 6,
+                              "content": "Our QA engineers and analysts understand your requirements and associated challenges.",
+                              "subsections": []
+                            },
+                            {
+                              "heading": "Analysis and Planning",
+                              "level": 6,
+                              "content": "We pick up the most appropriate tools, ideate, and prototype your App’s features and functionalities.",
+                              "subsections": []
+                            },
+                            {
+                              "heading": "Test Case Design",
+                              "level": 6,
+                              "content": "Our team makes sure that your application gets the best-in-the-industry UI/UX look.",
+                              "subsections": []
+                            },
+                            {
+                              "heading": "Test Data Selection",
+                              "level": 6,
+                              "content": "We not only maintain data from existing sources but also generate a massive amount of test data to ensure quality adds to product delivery.",
+                              "subsections": []
+                            },
+                            {
+                              "heading": "Test Execution",
+                              "level": 6,
+                              "content": "Our QA specialists execute more high-level, exploratory tests in less time utilizing various automated tools such as Selenium, Appium, and many more to keep the app bug-free.",
+                              "subsections": []
+                            },
+                            {
+                              "heading": "Test Closure",
+                              "level": 6,
+                              "content": "After the application goes live, the QA team gives a detailed analysis of the bugs removed, along with the errors-found report.",
+                              "subsections": []
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "All Software Testing Services",
+              "level": 2,
+              "content": "AI-Based Testing Services\n\nAutomation Testing Services\n\nDevops Testing Services\n\nSTQC Security Certification\n\nAA Certification\n\nPerformance Testing Services\n\nABDM Ecosystem Sandbox Exit Process",
+              "subsections": []
+            },
+            {
+              "heading": "Here to Help with Your Every Business Need",
+              "level": 2,
+              "content": "Maximize Software Reliability. Partner with Suma Soft for Unmatched Functional Testing Expertise.",
+              "subsections": []
+            }
+          ]
+        }
+      ]
+    },
+    "links": [
+      {
+        "text": "Let's Connect!",
+        "url": "https://www.sumasoft.com/contact-us"
+      },
+      {
+        "text": "AI-Based Testing Services",
+        "url": "https://www.sumasoft.com/application-services/ai-based-testing-services"
+      },
+      {
+        "text": "Automation Testing Services",
+        "url": "https://www.sumasoft.com/application-services/automation-testing-services"
+      },
+      {
+        "text": "Devops Testing Services",
+        "url": "https://www.sumasoft.com/application-services/devops-testing-services"
+      },
+      {
+        "text": "STQC Security Certification",
+        "url": "https://www.sumasoft.com/application-services/stqc-security-certification"
+      },
+      {
+        "text": "AA Certification",
+        "url": "https://www.sumasoft.com/application-services/aa-certification"
+      },
+      {
+        "text": "Performance Testing Services",
+        "url": "https://www.sumasoft.com/application-services/performance-testing-services"
+      },
+      {
+        "text": "ABDM Ecosystem Sandbox Exit Process",
+        "url": "https://www.sumasoft.com/application-services/abdm-ecosystem-sandbox-exit-process"
+      }
+    ],
+    "images": [
+      {
+        "url": "https://www.sumasoft.com/wp-content/uploads/2023/10/Suma-Softs-Functional-Testing-Services-768x880.webp",
+        "alt": "Suma Soft's Functional Testing Services",
+        "title": null
+      },
+      {
+        "url": "https://www.sumasoft.com/wp-content/uploads/2023/10/Key-To-Our-Functional-Testing-Services-768x550.webp",
+        "alt": "Key To Our Functional Testing Services",
+        "title": null
+      },
+      {
+        "url": "https://www.sumasoft.com/wp-content/uploads/2023/10/How-Do-We-Approach-The-Project_.webp",
+        "alt": "How Do We Approach The Project",
+        "title": null
+      }
+    ],
+    "tables": [],
+    "relationships": {
+      "related_content": [
+        {
+          "type": "case_study",
+          "title": "Suma Soft Conducted QA Testing of An E-commerce Platform and Helped Gain Confidence in The Application By Minimizing The Defects",
+          "url": "https://www.sumasoft.com/case-studies/suma-soft-conducted-qa-testing-of-an-e-commerce-platform-and-helped-gain-confidence-in-the-application-by-minimizing-the-defects",
+          "summary": null,
+          "resolution_status": "resolved"
+        },
+        {
+          "type": "case_study",
+          "title": "Suma Soft’s Functional Testing Team Assisted a Prominent Automobile Manufacturing Firm to Establish and Enhance the Product Life-cycle Management (PLM) System",
+          "url": "https://www.sumasoft.com/case-studies/suma-softs-functional-testing-team-assisted-a-prominent-automobile-manufacturing-firm-to-establish-and-enhance-the-product-life-cycle-management-plm-system",
+          "summary": null,
+          "resolution_status": "resolved"
+        },
+        {
+          "type": "blog",
+          "title": "5 Things Which Make Outsourcing Software Testing A Must",
+          "url": "https://www.sumasoft.com/blogs/software-testing/outsourcing-software-testing-must-things",
+          "summary": null,
+          "resolution_status": "resolved"
+        },
+        {
+          "type": "blog",
+          "title": "Challenges & Metric for testing Video Conference application",
+          "url": "https://www.sumasoft.com/blogs/software-testing/video-conference-application-testing-challenges-metrics",
+          "summary": null,
+          "resolution_status": "resolved"
+        }
+      ]
+    },
+    "structured_metadata": {
+      "json_ld": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "WebPage",
+              "@id": "https://www.sumasoft.com/application-services/functional-testing-services/",
+              "url": "https://www.sumasoft.com/application-services/functional-testing-services/",
+              "name": "Functional Testing Services for Improved User Experience",
+              "isPartOf": {
+                "@id": "https://www.sumasoft.com/#website"
+              },
+              "primaryImageOfPage": {
+                "@id": "https://www.sumasoft.com/application-services/functional-testing-services/#primaryimage"
+              },
+              "image": {
+                "@id": "https://www.sumasoft.com/application-services/functional-testing-services/#primaryimage"
+              },
+              "thumbnailUrl": "https://www.sumasoft.com/wp-content/uploads/2023/10/Suma-Softs-Functional-Testing-Services-768x880.webp",
+              "datePublished": "2020-12-18T10:45:40+00:00",
+              "dateModified": "2024-05-29T12:35:51+00:00",
+              "description": "Our Functional Testing Services experts have broad experience in testing multiple application lifecycle models.",
+              "breadcrumb": {
+                "@id": "https://www.sumasoft.com/application-services/functional-testing-services/#breadcrumb"
+              },
+              "inLanguage": "en-US",
+              "potentialAction": [
+                {
+                  "@type": "ReadAction",
+                  "target": [
+                    "https://www.sumasoft.com/application-services/functional-testing-services/"
+                  ]
+                }
+              ]
+            },
+            {
+              "@type": "ImageObject",
+              "inLanguage": "en-US",
+              "@id": "https://www.sumasoft.com/application-services/functional-testing-services/#primaryimage",
+              "url": "https://www.sumasoft.com/wp-content/uploads/2023/10/Suma-Softs-Functional-Testing-Services.webp",
+              "contentUrl": "https://www.sumasoft.com/wp-content/uploads/2023/10/Suma-Softs-Functional-Testing-Services.webp",
+              "width": 825,
+              "height": 945,
+              "caption": "Suma Soft's Functional Testing Services"
+            },
+            {
+              "@type": "BreadcrumbList",
+              "@id": "https://www.sumasoft.com/application-services/functional-testing-services/#breadcrumb",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Application Services",
+                  "item": "https://www.sumasoft.com/application-services/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "Application Services",
+                  "item": "https://www.sumasoft.com/application-services/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 3,
+                  "name": "Functional Testing Services"
+                }
+              ]
+            },
+            {
+              "@type": "WebSite",
+              "@id": "https://www.sumasoft.com/#website",
+              "url": "https://www.sumasoft.com/",
+              "name": "Suma Soft",
+              "description": "Reimagining Digital Prosperity",
+              "publisher": {
+                "@id": "https://www.sumasoft.com/#organization"
+              },
+              "potentialAction": [
+                {
+                  "@type": "SearchAction",
+                  "target": {
+                    "@type": "EntryPoint",
+                    "urlTemplate": "https://www.sumasoft.com/?s={search_term_string}"
+                  },
+                  "query-input": {
+                    "@type": "PropertyValueSpecification",
+                    "valueRequired": true,
+                    "valueName": "search_term_string"
+                  }
+                }
+              ],
+              "inLanguage": "en-US"
+            },
+            {
+              "@type": "Organization",
+              "@id": "https://www.sumasoft.com/#organization",
+              "name": "Suma Soft",
+              "url": "https://www.sumasoft.com/",
+              "logo": {
+                "@type": "ImageObject",
+                "inLanguage": "en-US",
+                "@id": "https://www.sumasoft.com/#/schema/logo/image/",
+                "url": "https://www.sumasoft.com/wp-content/uploads/2021/02/suma-soft-logo-1.png",
+                "contentUrl": "https://www.sumasoft.com/wp-content/uploads/2021/02/suma-soft-logo-1.png",
+                "width": 842,
+                "height": 446,
+                "caption": "Suma Soft"
+              },
+              "image": {
+                "@id": "https://www.sumasoft.com/#/schema/logo/image/"
+              },
+              "sameAs": [
+                "https://www.facebook.com/SumaSoftPvtLtd/",
+                "https://x.com/SumaSoftPvtLtd",
+                "https://www.instagram.com/sumasoftpvtlimited/",
+                "https://www.linkedin.com/company/suma-soft-pvt-ltd/",
+                "https://www.youtube.com/c/SumaSoft1"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "extraction_metadata": {
+      "fetch_method": "requests",
+      "http_status": 200,
+      "scraped_at": "2026-12-02T07:13:06.096165",
+      "fallback_reason": null,
+      "response_length": 421831,
+      "extracted_text_length": 12313,
+      "content_selection_strategy": "page_elementor",
+      "heading_source": "dom",
+      "description_source": "meta_description"
+    }
+  },
+  "preferred_url": "https://www.sumasoft.com/application-services/functional-testing-services",
+  "schema_version": "2.0",
+  "page_id": "e4962bb38383a5ba",
+  "resolution_status": "unique",
+  "provenance": {
+    "source_files": [
+      "41cfc210d18759b3b75021bff954034c.json"
+    ],
+    "record_count": 1,
+    "minimum_content_similarity": 1.0,
+    "promotion": {
+      "source_pages_directory": "/home/abhilash.venugopal/Desktop/GENERIC_CHAT-BOT_1/data/crawl_runs/production-candidate-v2-20261202/canonical_resolved/pages",
+      "source_file": "e4962bb38383a5ba.json",
+      "legacy_aliases_added": []
+    }
+  }
+}

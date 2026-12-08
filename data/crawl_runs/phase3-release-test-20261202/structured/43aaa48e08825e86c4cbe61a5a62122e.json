@@ -1,0 +1,221 @@
+{
+  "url": "https://www.sumasoft.com/our-partners",
+  "title": "World’s Leading Innovators",
+  "canonical_url": "https://www.sumasoft.com/our-partners",
+  "canonical_url_source": "html",
+  "meta_description": "We partner with the world’s leading innovators to create solutions that address the transformational needs of today’s businesses.",
+  "category": "Our Partners",
+  "subcategory": null,
+  "sections": [
+    {
+      "heading": "Our Partners",
+      "level": 1,
+      "content": "We partner with the world’s leading innovators to create solutions that address the transformational needs of today’s businesses.",
+      "subsections": []
+    }
+  ],
+  "links": [],
+  "images": [
+    {
+      "url": "https://www.sumasoft.com/wp-content/uploads/2021/02/2021-02-17-1.jpg",
+      "alt": "automation edge",
+      "title": null
+    },
+    {
+      "url": "https://www.sumasoft.com/wp-content/uploads/2021/02/2021-02-17.jpg",
+      "alt": "contaque",
+      "title": null
+    },
+    {
+      "url": "https://www.sumasoft.com/wp-content/uploads/2021/02/2021-02-17-2.jpg",
+      "alt": "Alien vault",
+      "title": null
+    },
+    {
+      "url": "https://www.sumasoft.com/wp-content/uploads/2021/02/2021-02-17-3.jpg",
+      "alt": "Checkmarx",
+      "title": null
+    },
+    {
+      "url": "https://www.sumasoft.com/wp-content/uploads/2023/08/microsoft-e1792068519325.webp",
+      "alt": "microsoft partner",
+      "title": null
+    },
+    {
+      "url": "https://www.sumasoft.com/wp-content/uploads/2023/08/servicenow-e1792068499220.webp",
+      "alt": "servicenow",
+      "title": null
+    },
+    {
+      "url": "https://www.sumasoft.com/wp-content/uploads/2021/02/2021-02-17-4.jpg",
+      "alt": "Keito",
+      "title": null
+    },
+    {
+      "url": "https://www.sumasoft.com/wp-content/uploads/2026/02/UiPath_Logo_full.png.webp",
+      "alt": "UiPath_Logo_full",
+      "title": null
+    },
+    {
+      "url": "https://www.sumasoft.com/wp-content/uploads/2026/03/automation-anywhere-vector-logo-2022-1.webp",
+      "alt": "automation-anywhere-vector-logo-2022 1",
+      "title": null
+    },
+    {
+      "url": "https://www.sumasoft.com/wp-content/uploads/2025/07/new-suma-center-footer-scaled-e1792061650802.webp",
+      "alt": "new suma-center-footer",
+      "title": null
+    },
+    {
+      "url": "https://www.sumasoft.com/wp-content/uploads/2021/12/IMG-20211217-WA0027.png.webp",
+      "alt": "India HQ, Pune",
+      "title": null
+    },
+    {
+      "url": "https://www.sumasoft.com/wp-content/uploads/2021/09/VN-GS.jpg.webp",
+      "alt": "Suma Soft, Pune",
+      "title": null
+    },
+    {
+      "url": "https://www.sumasoft.com/wp-content/uploads/2021/12/1-e1792061691584.jpg",
+      "alt": "suma soft",
+      "title": null
+    },
+    {
+      "url": "https://www.sumasoft.com/wp-content/uploads/2021/12/IMG-20211217-WA0027-1-e1792061704414.png",
+      "alt": "Suma Soft, Mumbai",
+      "title": null
+    }
+  ],
+  "tables": [],
+  "relationships": {
+    "related_content": []
+  },
+  "structured_metadata": {
+    "json_ld": [
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebPage",
+            "@id": "https://www.sumasoft.com/our-partners/",
+            "url": "https://www.sumasoft.com/our-partners/",
+            "name": "World’s Leading Innovators",
+            "isPartOf": {
+              "@id": "https://www.sumasoft.com/#website"
+            },
+            "primaryImageOfPage": {
+              "@id": "https://www.sumasoft.com/our-partners/#primaryimage"
+            },
+            "image": {
+              "@id": "https://www.sumasoft.com/our-partners/#primaryimage"
+            },
+            "thumbnailUrl": "https://www.sumasoft.com/wp-content/uploads/2021/02/suma-soft-logo-1.png",
+            "datePublished": "2020-12-18T12:29:09+00:00",
+            "dateModified": "2026-03-04T12:04:52+00:00",
+            "description": "We partner with the world’s leading innovators to create solutions that address the transformational needs of today’s businesses.",
+            "breadcrumb": {
+              "@id": "https://www.sumasoft.com/our-partners/#breadcrumb"
+            },
+            "inLanguage": "en-US",
+            "potentialAction": [
+              {
+                "@type": "ReadAction",
+                "target": [
+                  "https://www.sumasoft.com/our-partners/"
+                ]
+              }
+            ]
+          },
+          {
+            "@type": "ImageObject",
+            "inLanguage": "en-US",
+            "@id": "https://www.sumasoft.com/our-partners/#primaryimage",
+            "url": "https://www.sumasoft.com/wp-content/uploads/2021/02/suma-soft-logo-1.png",
+            "contentUrl": "https://www.sumasoft.com/wp-content/uploads/2021/02/suma-soft-logo-1.png",
+            "width": 842,
+            "height": 446,
+            "caption": "suma"
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://www.sumasoft.com/our-partners/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Our Partners",
+                "item": "https://www.sumasoft.com/our-partners/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Our Partners"
+              }
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://www.sumasoft.com/#website",
+            "url": "https://www.sumasoft.com/",
+            "name": "Suma Soft",
+            "description": "Reimagining Digital Prosperity",
+            "publisher": {
+              "@id": "https://www.sumasoft.com/#organization"
+            },
+            "potentialAction": [
+              {
+                "@type": "SearchAction",
+                "target": {
+                  "@type": "EntryPoint",
+                  "urlTemplate": "https://www.sumasoft.com/?s={search_term_string}"
+                },
+                "query-input": {
+                  "@type": "PropertyValueSpecification",
+                  "valueRequired": true,
+                  "valueName": "search_term_string"
+                }
+              }
+            ],
+            "inLanguage": "en-US"
+          },
+          {
+            "@type": "Organization",
+            "@id": "https://www.sumasoft.com/#organization",
+            "name": "Suma Soft",
+            "url": "https://www.sumasoft.com/",
+            "logo": {
+              "@type": "ImageObject",
+              "inLanguage": "en-US",
+              "@id": "https://www.sumasoft.com/#/schema/logo/image/",
+              "url": "https://www.sumasoft.com/wp-content/uploads/2021/02/suma-soft-logo-1.png",
+              "contentUrl": "https://www.sumasoft.com/wp-content/uploads/2021/02/suma-soft-logo-1.png",
+              "width": 842,
+              "height": 446,
+              "caption": "Suma Soft"
+            },
+            "image": {
+              "@id": "https://www.sumasoft.com/#/schema/logo/image/"
+            },
+            "sameAs": [
+              "https://www.facebook.com/SumaSoftPvtLtd/",
+              "https://x.com/SumaSoftPvtLtd",
+              "https://www.instagram.com/sumasoftpvtlimited/",
+              "https://www.linkedin.com/company/suma-soft-pvt-ltd/",
+              "https://www.youtube.com/c/SumaSoft1"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "metadata": {
+    "fetch_method": "requests",
+    "http_status": 200,
+    "scraped_at": "2026-12-02T06:11:28.664624",
+    "fallback_reason": null,
+    "response_length": 391583,
+    "extracted_text_length": 129,
+    "content_selection_strategy": "page_elementor"
+  }
+}

@@ -1,0 +1,185 @@
+{
+  "aliases": [],
+  "site": {
+    "name": "Suma Soft",
+    "homepage_url": "https://www.sumasoft.com/"
+  },
+  "navigation_path": [],
+  "navigation_paths": [],
+  "navigation_status": "not_derived",
+  "page": {
+    "url": "https://www.sumasoft.com/sr-team-lead-team-lead-sme-team-coach-clinical-trials-calendar-building",
+    "canonical_url": "https://www.sumasoft.com/sr-team-lead-team-lead-sme-team-coach-clinical-trials-calendar-building",
+    "canonical_url_source": "html",
+    "title": "Sr. Team Lead / Team Lead / SME (Team Coach) – Clinical Trials (Calendar Building) - Suma Soft",
+    "description": "Sr. Team Lead / Team Lead / SME (Team Coach) – Clinical Trials (Calendar Building) Full Time Company Overview Suma Soft Inc, a US subsidiary of Suma Soft Private Limited, is a leading provider of IT services & consulting company delivering deep domain expertise, digital expertise, and innovation to help enterprises leverage digital processes and ...",
+    "category": "Sr Team Lead Team Lead Sme Team Coach Clinical Trials Calendar Building",
+    "subcategory": null,
+    "content": {
+      "sections": [
+        {
+          "heading": "Sr. Team Lead / Team Lead / SME (Team Coach) – Clinical Trials (Calendar Building)",
+          "level": 1,
+          "content": "Full Time",
+          "subsections": [
+            {
+              "heading": "Company Overview",
+              "level": 4,
+              "content": "Suma Soft Inc, a US subsidiary of Suma Soft Private Limited, is a leading provider of IT services & consulting company delivering deep domain expertise, digital expertise, and innovation to help enterprises leverage digital processes and excel in their business. For more information please visit www.sumasoft.com\n\nFor over 20 years, we have built lasting relationships that have kept us on the cutting edge of innovation. We will endeavour to continue to inspire, transform, and create synergies that shape the digital world and ensure shared prosperity for all.",
+              "subsections": []
+            },
+            {
+              "heading": "Job Description",
+              "level": 4,
+              "content": "We’re hiring a Team Lead/SME to focus on building the Clinical Trials Calendar. We’re looking for a candidate who possesses 5+ years of domain experience, including Protocol Reading and CTMS (OnCore). A graduation in Life Science/Pharmacy is preferred, but other graduates will be considered as well. The role demands 2+ years of leadership and financial reconciliation knowledge.",
+              "subsections": []
+            },
+            {
+              "heading": "Education, Experience and Skillset",
+              "level": 4,
+              "content": "Graduation in Life Science/Pharmacy preferred; candidates from other streams may also apply\n\nMust have worked on Protocol Reading / Budgeting / CTMS (OnCore) / Invoicing / Financial Reconciliation for Trials\n\nDomain Experience – 5+ Years\n\nLeadership Experience – 2+ Years\n\nExcellent communication and interpersonal skills",
+              "subsections": []
+            },
+            {
+              "heading": "Want to Join Our Successful Team ?",
+              "level": 2,
+              "content": "We are always interested to meet potential team members to join our fast-growing, dynamic team of professionals.\n\nGet in Touch Now!",
+              "subsections": []
+            }
+          ]
+        }
+      ]
+    },
+    "links": [
+      {
+        "text": "Get in Touch Now!",
+        "url": "https://www.sumasoft.com"
+      }
+    ],
+    "images": [],
+    "tables": [],
+    "relationships": {
+      "related_content": []
+    },
+    "structured_metadata": {
+      "json_ld": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "WebPage",
+              "@id": "https://www.sumasoft.com/sr-team-lead-team-lead-sme-team-coach-clinical-trials-calendar-building/",
+              "url": "https://www.sumasoft.com/sr-team-lead-team-lead-sme-team-coach-clinical-trials-calendar-building/",
+              "name": "Sr. Team Lead / Team Lead / SME (Team Coach) – Clinical Trials (Calendar Building) - Suma Soft %",
+              "isPartOf": {
+                "@id": "https://www.sumasoft.com/#website"
+              },
+              "datePublished": "2025-11-27T06:14:13+00:00",
+              "dateModified": "2025-11-28T10:32:24+00:00",
+              "breadcrumb": {
+                "@id": "https://www.sumasoft.com/sr-team-lead-team-lead-sme-team-coach-clinical-trials-calendar-building/#breadcrumb"
+              },
+              "inLanguage": "en-US",
+              "potentialAction": [
+                {
+                  "@type": "ReadAction",
+                  "target": [
+                    "https://www.sumasoft.com/sr-team-lead-team-lead-sme-team-coach-clinical-trials-calendar-building/"
+                  ]
+                }
+              ]
+            },
+            {
+              "@type": "BreadcrumbList",
+              "@id": "https://www.sumasoft.com/sr-team-lead-team-lead-sme-team-coach-clinical-trials-calendar-building/#breadcrumb",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Sr. Team Lead / Team Lead / SME (Team Coach) – Clinical Trials (Calendar Building)",
+                  "item": "https://www.sumasoft.com/sr-team-lead-team-lead-sme-team-coach-clinical-trials-calendar-building/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "Sr. Team Lead / Team Lead / SME (Team Coach) – Clinical Trials (Calendar Building)"
+                }
+              ]
+            },
+            {
+              "@type": "WebSite",
+              "@id": "https://www.sumasoft.com/#website",
+              "url": "https://www.sumasoft.com/",
+              "name": "Suma Soft",
+              "description": "Reimagining Digital Prosperity",
+              "publisher": {
+                "@id": "https://www.sumasoft.com/#organization"
+              },
+              "potentialAction": [
+                {
+                  "@type": "SearchAction",
+                  "target": {
+                    "@type": "EntryPoint",
+                    "urlTemplate": "https://www.sumasoft.com/?s={search_term_string}"
+                  },
+                  "query-input": {
+                    "@type": "PropertyValueSpecification",
+                    "valueRequired": true,
+                    "valueName": "search_term_string"
+                  }
+                }
+              ],
+              "inLanguage": "en-US"
+            },
+            {
+              "@type": "Organization",
+              "@id": "https://www.sumasoft.com/#organization",
+              "name": "Suma Soft",
+              "url": "https://www.sumasoft.com/",
+              "logo": {
+                "@type": "ImageObject",
+                "inLanguage": "en-US",
+                "@id": "https://www.sumasoft.com/#/schema/logo/image/",
+                "url": "https://www.sumasoft.com/wp-content/uploads/2021/02/suma-soft-logo-1.png",
+                "contentUrl": "https://www.sumasoft.com/wp-content/uploads/2021/02/suma-soft-logo-1.png",
+                "width": 842,
+                "height": 446,
+                "caption": "Suma Soft"
+              },
+              "image": {
+                "@id": "https://www.sumasoft.com/#/schema/logo/image/"
+              },
+              "sameAs": [
+                "https://www.facebook.com/SumaSoftPvtLtd/",
+                "https://x.com/SumaSoftPvtLtd",
+                "https://www.instagram.com/sumasoftpvtlimited/",
+                "https://www.linkedin.com/company/suma-soft-pvt-ltd/",
+                "https://www.youtube.com/c/SumaSoft1"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "extraction_metadata": {
+      "fetch_method": "requests",
+      "http_status": 200,
+      "scraped_at": "2026-12-02T06:41:12.510683",
+      "fallback_reason": null,
+      "response_length": 386606,
+      "extracted_text_length": 1404,
+      "content_selection_strategy": "page_elementor"
+    }
+  },
+  "preferred_url": "https://www.sumasoft.com/sr-team-lead-team-lead-sme-team-coach-clinical-trials-calendar-building",
+  "schema_version": "2.0",
+  "page_id": "916b3897894aacf5",
+  "resolution_status": "unique",
+  "provenance": {
+    "source_files": [
+      "850a51926a253b1595f77d0eefcf1abc.json"
+    ],
+    "record_count": 1,
+    "minimum_content_similarity": 1.0
+  }
+}

@@ -1,0 +1,270 @@
+{
+  "aliases": [],
+  "site": {
+    "name": "Suma Soft",
+    "homepage_url": "https://www.sumasoft.com/"
+  },
+  "navigation_path": [],
+  "navigation_paths": [],
+  "navigation_status": "not_derived",
+  "page": {
+    "url": "https://www.sumasoft.com/case-studies/suma-soft-conducted-qa-testing-of-an-e-commerce-platform-and-helped-gain-confidence-in-the-application-by-minimizing-the-defects",
+    "canonical_url": "https://www.sumasoft.com/case-studies/suma-soft-conducted-qa-testing-of-an-e-commerce-platform-and-helped-gain-confidence-in-the-application-by-minimizing-the-defects",
+    "canonical_url_source": "html",
+    "title": "Case Study by Suma Soft on Functional Testing Services",
+    "description": "Know how an E-commerce platform minimized its defects with Suma Soft Functional Testing Services & QA testing. Click on the link to know more about this.",
+    "category": "Case Studies",
+    "subcategory": "Suma Soft Conducted Qa Testing Of An E Commerce Platform And Helped Gain Confidence In The Application By Minimizing The Defects",
+    "content": {
+      "sections": [
+        {
+          "heading": "QA Testing",
+          "level": 1,
+          "content": "Suma Soft Conducted QA Testing of An E-commerce Platform and Helped Gain Confidence in The Application By Minimizing The Defects",
+          "subsections": [
+            {
+              "heading": "Client’s Background",
+              "level": 4,
+              "content": "The client is the largest US-based everyday workplace food program provider. They partner with companies and office buildings to provide unique restaurant-based meal services, onsite popup restaurants, employer-paid lunch programs, catered meetings, and events, cafeteria replacement for employees and buildings.",
+              "subsections": []
+            },
+            {
+              "heading": "Project Requirements",
+              "level": 4,
+              "content": "The client was looking for a well-experienced testing partner that could help them find major functional bugs as the application involved complex functionalities. Additionally, they needed complete cross-device and cross-platform testing executed within aggressive timelines. The major challenge was to set-up a test lab for various environments such as iOS and Android devices.",
+              "subsections": []
+            },
+            {
+              "heading": "Solution",
+              "level": 4,
+              "content": "The Suma Soft QA team started with an application exploration approach. Initially, the application was explored by an offshore QA team and later demos and sessions were scheduled for knowledge transfer. An offshore test lab was set up with various versions of the hardware (Mobile Devices), software, and integration points with various tools. For every task, test scenarios were chalked out to test the flow and complex functionality of the platform. We successfully executed functional testing and regression testing of newsprints for POS, Mobile applications, and Web Applications.\n\nWe performed Smoke Testing, Sanity Testing, Regression Testing, Integration Testing, Mobile Testing (iOS and Android), Defect retesting, API Testing (As on required on mobile), Cross Browsers Testing, Compatibility Testing on an ongoing basis. Using slack communication and video sharing services, we resolved the client’s day-to-day challenges.",
+              "subsections": []
+            },
+            {
+              "heading": "Business Outcome",
+              "level": 4,
+              "content": "The client was satisfied and pleased as we completely understood the complex functionality of the application quickly and executed testing with aggressive deadlines. We significantly reduced cost by identifying holistic test scenarios and improving test coverage. Our team helped improve the application reliability as our exceptional software testing services ensured minimal defects.",
+              "subsections": []
+            },
+            {
+              "heading": "Let's Create Prosperity For Us And Brighter Future Together",
+              "level": 2,
+              "content": "We focus on the IT solutions, so you can focus on your business. See what we can do for you today!\n\nLet's Connect!",
+              "subsections": []
+            }
+          ]
+        }
+      ]
+    },
+    "links": [
+      {
+        "text": "Let's Connect!",
+        "url": "https://www.sumasoft.com/contact-us"
+      }
+    ],
+    "images": [
+      {
+        "url": "https://www.sumasoft.com/wp-content/uploads/2021/04/How-Test-Automation-Plays-Important-Role-in-Functional-Testing.webp",
+        "alt": "How-Test-Automation-Plays-Important-Role-in-Functional-Testing",
+        "title": null
+      },
+      {
+        "url": "https://www.sumasoft.com/wp-content/uploads/2021/04/Suma-Soft_s-API-and-Functional-Testing-Services-Enhanced-SLAs-Turnaround-Time-and-Quality-of-A-Prominent-IT-Company-Based-In-Germany-min.webp",
+        "alt": "Suma-Soft_s-API-and-Functional-Testing-Services-Enhanced-SLAs-Turnaround-Time-and-Quality-of-A-Prominent-IT-Company-Based-In-Germany-min",
+        "title": null
+      },
+      {
+        "url": "https://www.sumasoft.com/wp-content/uploads/2021/04/Suma-Soft-Helped-the-Top-IT-Consulting-Firm-in-Germany-With-Functional-_-API-Testing-of-Business-Intelligence-Application-min-1.webp",
+        "alt": "Suma-Soft-Helped-the-Top-IT-Consulting-Firm-in-Germany-With-Functional-_-API-Testing-of-Business-Intelligence-Application-min",
+        "title": null
+      },
+      {
+        "url": "https://www.sumasoft.com/wp-content/uploads/2021/04/Solution-1-18.webp",
+        "alt": "Solution-1-18",
+        "title": null
+      },
+      {
+        "url": "https://www.sumasoft.com/wp-content/uploads/2021/04/Suma-Soft-helps-singapore-based-software-product-company-with-software-testing-of-their-video-conferencing-application-min.webp",
+        "alt": "Suma-Soft-helps-singapore-based-software-product-company-with-software-testing-of-their-video-conferencing-application-min",
+        "title": null
+      },
+      {
+        "url": "https://www.sumasoft.com/wp-content/uploads/2021/04/Testing-Performance-of-App-with-min.webp",
+        "alt": "Testing-Performance-of-App-with-min",
+        "title": null
+      }
+    ],
+    "tables": [],
+    "relationships": {
+      "related_content": [
+        {
+          "type": "case_study",
+          "title": "Salesforce Customization for Complex Insurance Workflows",
+          "url": "https://www.sumasoft.com/case-studies/salesforce-customization-for-complex-insurance-workflows",
+          "summary": null,
+          "resolution_status": "resolved"
+        },
+        {
+          "type": "case_study",
+          "title": "Multi System Integration & AI-Driven Insights for Customer Experience Optimization",
+          "url": "https://www.sumasoft.com/case-studies/multi-system-integration-ai-driven-insights-for-customer-experience-optimization",
+          "summary": null,
+          "resolution_status": "resolved"
+        },
+        {
+          "type": "case_study",
+          "title": "End-to-End Salesforce Managed Services for a Global Enterprise",
+          "url": "https://www.sumasoft.com/case-studies/end-to-end-salesforce-managed-services-for-a-global-enterprise",
+          "summary": null,
+          "resolution_status": "resolved"
+        }
+      ]
+    },
+    "structured_metadata": {
+      "json_ld": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "WebPage",
+              "@id": "https://www.sumasoft.com/case-studies/suma-soft-conducted-qa-testing-of-an-e-commerce-platform-and-helped-gain-confidence-in-the-application-by-minimizing-the-defects/",
+              "url": "https://www.sumasoft.com/case-studies/suma-soft-conducted-qa-testing-of-an-e-commerce-platform-and-helped-gain-confidence-in-the-application-by-minimizing-the-defects/",
+              "name": "Case Study by Suma Soft on Functional Testing Services",
+              "isPartOf": {
+                "@id": "https://www.sumasoft.com/#website"
+              },
+              "primaryImageOfPage": {
+                "@id": "https://www.sumasoft.com/case-studies/suma-soft-conducted-qa-testing-of-an-e-commerce-platform-and-helped-gain-confidence-in-the-application-by-minimizing-the-defects/#primaryimage"
+              },
+              "image": {
+                "@id": "https://www.sumasoft.com/case-studies/suma-soft-conducted-qa-testing-of-an-e-commerce-platform-and-helped-gain-confidence-in-the-application-by-minimizing-the-defects/#primaryimage"
+              },
+              "thumbnailUrl": "https://www.sumasoft.com/wp-content/uploads/2021/04/developing-programmer-development-website-design-coding-technologies-working-software-company-office_adobe_express.jpeg",
+              "datePublished": "2021-04-05T07:20:12+00:00",
+              "dateModified": "2024-05-16T16:56:38+00:00",
+              "description": "Know how an E-commerce platform minimized its defects with Suma Soft Functional Testing Services & QA testing. Click on the link to know more about this.",
+              "breadcrumb": {
+                "@id": "https://www.sumasoft.com/case-studies/suma-soft-conducted-qa-testing-of-an-e-commerce-platform-and-helped-gain-confidence-in-the-application-by-minimizing-the-defects/#breadcrumb"
+              },
+              "inLanguage": "en-US",
+              "potentialAction": [
+                {
+                  "@type": "ReadAction",
+                  "target": [
+                    "https://www.sumasoft.com/case-studies/suma-soft-conducted-qa-testing-of-an-e-commerce-platform-and-helped-gain-confidence-in-the-application-by-minimizing-the-defects/"
+                  ]
+                }
+              ]
+            },
+            {
+              "@type": "ImageObject",
+              "inLanguage": "en-US",
+              "@id": "https://www.sumasoft.com/case-studies/suma-soft-conducted-qa-testing-of-an-e-commerce-platform-and-helped-gain-confidence-in-the-application-by-minimizing-the-defects/#primaryimage",
+              "url": "https://www.sumasoft.com/wp-content/uploads/2021/04/developing-programmer-development-website-design-coding-technologies-working-software-company-office_adobe_express.jpeg",
+              "contentUrl": "https://www.sumasoft.com/wp-content/uploads/2021/04/developing-programmer-development-website-design-coding-technologies-working-software-company-office_adobe_express.jpeg",
+              "width": 1200,
+              "height": 628,
+              "caption": "Functional Testing Services"
+            },
+            {
+              "@type": "BreadcrumbList",
+              "@id": "https://www.sumasoft.com/case-studies/suma-soft-conducted-qa-testing-of-an-e-commerce-platform-and-helped-gain-confidence-in-the-application-by-minimizing-the-defects/#breadcrumb",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Portfolios",
+                  "item": "https://www.sumasoft.com/portfolios/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "Case Studies",
+                  "item": "https://www.sumasoft.com/case-studies/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 3,
+                  "name": "Suma Soft Conducted QA Testing of An E-commerce Platform and Helped Gain Confidence in The Application By Minimizing The Defects"
+                }
+              ]
+            },
+            {
+              "@type": "WebSite",
+              "@id": "https://www.sumasoft.com/#website",
+              "url": "https://www.sumasoft.com/",
+              "name": "Suma Soft",
+              "description": "Reimagining Digital Prosperity",
+              "publisher": {
+                "@id": "https://www.sumasoft.com/#organization"
+              },
+              "potentialAction": [
+                {
+                  "@type": "SearchAction",
+                  "target": {
+                    "@type": "EntryPoint",
+                    "urlTemplate": "https://www.sumasoft.com/?s={search_term_string}"
+                  },
+                  "query-input": {
+                    "@type": "PropertyValueSpecification",
+                    "valueRequired": true,
+                    "valueName": "search_term_string"
+                  }
+                }
+              ],
+              "inLanguage": "en-US"
+            },
+            {
+              "@type": "Organization",
+              "@id": "https://www.sumasoft.com/#organization",
+              "name": "Suma Soft",
+              "url": "https://www.sumasoft.com/",
+              "logo": {
+                "@type": "ImageObject",
+                "inLanguage": "en-US",
+                "@id": "https://www.sumasoft.com/#/schema/logo/image/",
+                "url": "https://www.sumasoft.com/wp-content/uploads/2021/02/suma-soft-logo-1.png",
+                "contentUrl": "https://www.sumasoft.com/wp-content/uploads/2021/02/suma-soft-logo-1.png",
+                "width": 842,
+                "height": 446,
+                "caption": "Suma Soft"
+              },
+              "image": {
+                "@id": "https://www.sumasoft.com/#/schema/logo/image/"
+              },
+              "sameAs": [
+                "https://www.facebook.com/SumaSoftPvtLtd/",
+                "https://x.com/SumaSoftPvtLtd",
+                "https://www.instagram.com/sumasoftpvtlimited/",
+                "https://www.linkedin.com/company/suma-soft-pvt-ltd/",
+                "https://www.youtube.com/c/SumaSoft1"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "extraction_metadata": {
+      "fetch_method": "requests",
+      "http_status": 200,
+      "scraped_at": "2026-12-02T07:17:15.050651",
+      "fallback_reason": null,
+      "response_length": 409352,
+      "extracted_text_length": 2248,
+      "content_selection_strategy": "page_elementor",
+      "heading_source": "dom",
+      "description_source": "meta_description"
+    }
+  },
+  "preferred_url": "https://www.sumasoft.com/case-studies/suma-soft-conducted-qa-testing-of-an-e-commerce-platform-and-helped-gain-confidence-in-the-application-by-minimizing-the-defects",
+  "schema_version": "2.0",
+  "page_id": "08ef95be8c2e0465",
+  "resolution_status": "unique",
+  "provenance": {
+    "source_files": [
+      "0e82b119e07e6945e04f2a43f6367365.json"
+    ],
+    "record_count": 1,
+    "minimum_content_similarity": 1.0
+  }
+}

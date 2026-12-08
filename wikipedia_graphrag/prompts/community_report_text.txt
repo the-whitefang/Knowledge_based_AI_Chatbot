@@ -1,0 +1,13 @@
+Create one concise community report using only the supplied source context.
+
+The response is constrained by a JSON schema supplied separately. Populate every required field:
+- title: a short descriptive title
+- summary: a factual overview of the community
+- findings: a non-empty list of objects, each with a short summary and factual explanation
+- rating: a numeric importance rating from 0 to 10
+- rating_explanation: a brief reason for the rating
+
+Keep the complete report under {max_report_length} words. Do not add claims unsupported by the source context. Do not include Markdown, code fences, commentary, or text outside the structured response.
+
+Source context:
+{input_text}

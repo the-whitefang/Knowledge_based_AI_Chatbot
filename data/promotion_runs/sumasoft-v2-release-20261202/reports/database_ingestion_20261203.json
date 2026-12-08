@@ -1,0 +1,79 @@
+{
+  "run_date": "2026-12-03",
+  "status": "passed",
+  "target_collection": {
+    "id": "3093305d-126b-479e-854c-9c8c334b01f6",
+    "name": "Suma Soft v2 2026-12-02",
+    "source_pages": 464,
+    "text_chunks": 7241,
+    "non_null_embeddings": 7241,
+    "null_embeddings": 0,
+    "embedding_model": "BAAI/bge-small-en-v1.5",
+    "embedding_model_revision": "5c38ec7c405ec4b44b94cc5a9bb96e735b38267a",
+    "embedding_dimension": 384,
+    "embedding_device": "cpu",
+    "chunking_version": "hierarchical_sections_v1",
+    "max_body_tokens": 400,
+    "max_contextualized_tokens": 479
+  },
+  "original_collection": {
+    "id": "088ebe73-ad78-4961-a859-38682a55cab6",
+    "name": "Suma Soft",
+    "source_pages_before": 500,
+    "source_pages_after": 500,
+    "text_chunks_before": 1741,
+    "text_chunks_after": 1741,
+    "embeddings_before": 1741,
+    "embeddings_after": 1741,
+    "unchanged": true
+  },
+  "integrity_checks": {
+    "blank_preferred_urls": 0,
+    "duplicate_stable_page_ids": 0,
+    "orphan_chunks": 0,
+    "null_embeddings": 0,
+    "wrong_vector_dimensions": 0,
+    "duplicate_chunk_hashes_within_page": 0,
+    "chunk_order_gaps": 0,
+    "empty_chunk_content": 0
+  },
+  "retrieval_smoke_tests": [
+    {
+      "query": "What finance and accounting BPO services does Suma Soft offer?",
+      "expected_service_page_rank": 1,
+      "top_url": "https://www.sumasoft.com/business-services/finance-and-accounting-management-services"
+    },
+    {
+      "query": "What application services does Suma Soft provide?",
+      "expected_service_page_rank": 3,
+      "observation": "Relevant application content was retrieved, but case studies occupied ranks 1 and 2. Hybrid retrieval and reranking should be evaluated before promotion."
+    },
+    {
+      "query": "How does Suma Soft help with cybersecurity?",
+      "expected_service_page_rank": 1,
+      "top_url": "https://www.sumasoft.com/business-services/managed-security-services"
+    },
+    {
+      "query": "What Salesforce testing services are available?",
+      "expected_service_page_rank": 1,
+      "top_url": "https://www.sumasoft.com/digital/salesforce-testing-services"
+    }
+  ],
+  "citation_smoke_test": {
+    "answer_generated_with": "phi3:latest",
+    "citation_chunk_resolved": true,
+    "canonical_url_resolved": true,
+    "title_snapshot_resolved": true,
+    "heading_path_snapshot_resolved": true,
+    "persistence_test_rolled_back": true,
+    "global_conversation_counts_unchanged": true,
+    "duplicate_adjacent_citation_artifact_found_and_fixed": true
+  },
+  "test_suite": {
+    "tests_run": 32,
+    "failures": 0,
+    "errors": 0
+  },
+  "promotion_state": "not_promoted",
+  "default_collection_unchanged": true
+}

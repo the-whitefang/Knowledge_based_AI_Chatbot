@@ -1,0 +1,137 @@
+{
+  "url": "https://www.sumasoft.com/social",
+  "title": "Social - Suma Soft",
+  "canonical_url": "https://www.sumasoft.com/social",
+  "canonical_url_source": "html",
+  "meta_description": "Download Digital Brochure and Socialize with us Download Brochure Linkedin Facebook Twitter Youtube Instagram Here to Help Your Every Business NeedWe redefine digital prosperity, so your business can thrive. Here is what we can do for you! Let's Connect !",
+  "category": "Social",
+  "subcategory": null,
+  "sections": [
+    {
+      "heading": "Download Digital Brochure and Socialize with us",
+      "level": 1,
+      "content": "Download Brochure",
+      "subsections": []
+    }
+  ],
+  "links": [
+    {
+      "text": "Download Brochure",
+      "url": "https://www.sumasoft.com/wp-content/uploads/2022/09/Investor-Onboarding-Services.pdf"
+    }
+  ],
+  "images": [],
+  "tables": [],
+  "relationships": {
+    "related_content": []
+  },
+  "structured_metadata": {
+    "json_ld": [
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebPage",
+            "@id": "https://www.sumasoft.com/social/",
+            "url": "https://www.sumasoft.com/social/",
+            "name": "Social - Suma Soft %",
+            "isPartOf": {
+              "@id": "https://www.sumasoft.com/#website"
+            },
+            "datePublished": "2022-09-21T09:05:51+00:00",
+            "dateModified": "2022-09-30T06:18:16+00:00",
+            "breadcrumb": {
+              "@id": "https://www.sumasoft.com/social/#breadcrumb"
+            },
+            "inLanguage": "en-US",
+            "potentialAction": [
+              {
+                "@type": "ReadAction",
+                "target": [
+                  "https://www.sumasoft.com/social/"
+                ]
+              }
+            ]
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://www.sumasoft.com/social/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Social",
+                "item": "https://www.sumasoft.com/social/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Social"
+              }
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://www.sumasoft.com/#website",
+            "url": "https://www.sumasoft.com/",
+            "name": "Suma Soft",
+            "description": "Reimagining Digital Prosperity",
+            "publisher": {
+              "@id": "https://www.sumasoft.com/#organization"
+            },
+            "potentialAction": [
+              {
+                "@type": "SearchAction",
+                "target": {
+                  "@type": "EntryPoint",
+                  "urlTemplate": "https://www.sumasoft.com/?s={search_term_string}"
+                },
+                "query-input": {
+                  "@type": "PropertyValueSpecification",
+                  "valueRequired": true,
+                  "valueName": "search_term_string"
+                }
+              }
+            ],
+            "inLanguage": "en-US"
+          },
+          {
+            "@type": "Organization",
+            "@id": "https://www.sumasoft.com/#organization",
+            "name": "Suma Soft",
+            "url": "https://www.sumasoft.com/",
+            "logo": {
+              "@type": "ImageObject",
+              "inLanguage": "en-US",
+              "@id": "https://www.sumasoft.com/#/schema/logo/image/",
+              "url": "https://www.sumasoft.com/wp-content/uploads/2021/02/suma-soft-logo-1.png",
+              "contentUrl": "https://www.sumasoft.com/wp-content/uploads/2021/02/suma-soft-logo-1.png",
+              "width": 842,
+              "height": 446,
+              "caption": "Suma Soft"
+            },
+            "image": {
+              "@id": "https://www.sumasoft.com/#/schema/logo/image/"
+            },
+            "sameAs": [
+              "https://www.facebook.com/SumaSoftPvtLtd/",
+              "https://x.com/SumaSoftPvtLtd",
+              "https://www.instagram.com/sumasoftpvtlimited/",
+              "https://www.linkedin.com/company/suma-soft-pvt-ltd/",
+              "https://www.youtube.com/c/SumaSoft1"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "metadata": {
+    "fetch_method": "selenium",
+    "http_status": 200,
+    "scraped_at": "2026-12-02T06:39:35.062307",
+    "fallback_reason": "Content appears to be an unrendered client-side shell",
+    "response_length": 388966,
+    "extracted_text_length": 17,
+    "content_selection_strategy": "page_elementor"
+  }
+}

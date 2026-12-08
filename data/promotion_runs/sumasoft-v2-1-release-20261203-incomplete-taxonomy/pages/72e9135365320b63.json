@@ -1,0 +1,373 @@
+{
+  "aliases": [],
+  "site": {
+    "name": "Suma Soft",
+    "homepage_url": "https://www.sumasoft.com/"
+  },
+  "navigation_path": [],
+  "navigation_paths": [],
+  "navigation_status": "not_derived",
+  "page": {
+    "url": "https://www.sumasoft.com/case-studies/customer-support-transformation-for-a-bpo-using-salesforce-service-cloud",
+    "canonical_url": "https://www.sumasoft.com/case-studies/customer-support-transformation-for-a-bpo-using-salesforce-service-cloud",
+    "canonical_url_source": "html",
+    "title": "Salesforce Service Cloud For BPO | Suma Soft",
+    "description": "Suma Soft enables customer service transformation with Salesforce Service Cloud by centralizing, automating, and optimizing support operations.",
+    "category": "Case Studies",
+    "subcategory": "Customer Support Transformation For A Bpo Using Salesforce Service Cloud",
+    "content": {
+      "sections": [
+        {
+          "heading": "Customer Support Transformation for a BPO Using Salesforce Service Cloud",
+          "level": 1,
+          "content": "",
+          "subsections": [
+            {
+              "heading": "Client's Background",
+              "level": 2,
+              "content": "The Client is a mid-to-large BPO service provider managing customer support operations for multiple global clients across industries such as e-commerce, banking, and telecom. To modernize its customer support operations and deliver a consistent omnichannel experience, the Client partnered with Suma Soft to implement Salesforce Service Cloud as its centralized customer service platform.",
+              "subsections": []
+            },
+            {
+              "heading": "Challenges",
+              "level": 2,
+              "content": "The Client was handling high volumes of customer interactions across multiple channels but lacked a centralized system to manage and optimize support operations.\n\nDisconnected communication channels (calls, emails, chat)\n\nNo unified view of customer interactions across touchpoints\n\nManual case assignment leading to delays and inefficiencies\n\nInconsistent service quality across agents and processes\n\nLimited visibility into agent performance and SLA compliance\n\nHigh average resolution time impacting customer satisfaction\n\nAs a result, the Client faced low operational efficiency, inconsistent customer experience, and difficulty in meeting SLA commitments .",
+              "subsections": []
+            },
+            {
+              "heading": "Solution",
+              "level": 2,
+              "content": "A comprehensive customer service transformation was implemented using Salesforce Service Cloud to centralize, automate, and optimize support operations.",
+              "subsections": [
+                {
+                  "heading": "1. Omni-Channel Support Enablement",
+                  "level": 3,
+                  "content": "Unified all customer interaction channels (voice, email, chat) into a single platform\n\nEnabled seamless agent experience with complete interaction history\n\nEnsured consistent communication across all touchpoints",
+                  "subsections": []
+                },
+                {
+                  "heading": "2. Intelligent Case Management",
+                  "level": 3,
+                  "content": "Implemented customized and configured automated case creation and categorization\n\nConfigured rule-based case assignment based on priority, skill, and availability\n\nEnabled SLA-based workflows for timely resolution",
+                  "subsections": []
+                },
+                {
+                  "heading": "3. CTI Integration for Call Center Optimization",
+                  "level": 3,
+                  "content": "Integrated telephony systems with Salesforce\n\nEnabled screen pop-ups with customer details during calls\n\nReduced call handling time and improved agent efficiency",
+                  "subsections": []
+                },
+                {
+                  "heading": "4. Knowledge Base Implementation",
+                  "level": 3,
+                  "content": "Built a centralized knowledge repository for agents\n\nProvided quick access to standardized solutions\n\nEnsured consistency in issue resolution",
+                  "subsections": []
+                },
+                {
+                  "heading": "5. Workflow Automation & SLA Tracking",
+                  "level": 3,
+                  "content": "Automated repetitive support tasks\n\nImplemented escalation rules for critical cases\n\nMonitored SLA adherence in real time",
+                  "subsections": []
+                },
+                {
+                  "heading": "6. Real-Time Dashboards & Performance Tracking",
+                  "level": 3,
+                  "content": "Developed dashboards for supervisors and management\n\nTracked KPIs such as resolution time, agent productivity, and customer satisfaction\n\nEnabled data-driven decision-making",
+                  "subsections": []
+                }
+              ]
+            },
+            {
+              "heading": "Result",
+              "level": 2,
+              "content": "The transformation enabled the Client to deliver a faster, more consistent, and scalable customer support experience.\n\n45% reduction in average case resolution time\n\n30% improvement in customer satisfaction (CSAT)\n\nSignificant increase in agent productivity\n\nImproved SLA compliance across all support operations\n\nUnified view of customer interactions across channels\n\nEnhanced operational efficiency and scalability\n\nThe Client successfully transformed its support operations into a high-performance, customer-centric service model , strengthening its position as a reliable BPO partner.\n\nBy combining Salesforce Service Cloud with expert Salesforce Implementation Services , tailored Salesforce Customization & Configuration Services , and proactive Salesforce Managed Services , Suma Soft helped improve operational efficiency, accelerate issue resolution, and adapt to evolving business and customer service requirements.",
+              "subsections": []
+            },
+            {
+              "heading": "Technology",
+              "level": 2,
+              "content": "",
+              "subsections": [
+                {
+                  "heading": "Salesforce Service Cloud",
+                  "level": 3,
+                  "content": "",
+                  "subsections": []
+                },
+                {
+                  "heading": "Salesforce Omni-Channel Routing",
+                  "level": 3,
+                  "content": "",
+                  "subsections": []
+                },
+                {
+                  "heading": "Salesforce Lightning Experience",
+                  "level": 3,
+                  "content": "",
+                  "subsections": []
+                },
+                {
+                  "heading": "CTI Integration (Computer Telephony Integration)",
+                  "level": 3,
+                  "content": "",
+                  "subsections": []
+                },
+                {
+                  "heading": "Workflow Rules & Flow Automation",
+                  "level": 3,
+                  "content": "",
+                  "subsections": []
+                },
+                {
+                  "heading": "Knowledge Base",
+                  "level": 3,
+                  "content": "",
+                  "subsections": []
+                },
+                {
+                  "heading": "REST APIs",
+                  "level": 3,
+                  "content": "",
+                  "subsections": []
+                },
+                {
+                  "heading": "Our Other Case Studies",
+                  "level": 3,
+                  "content": "",
+                  "subsections": [
+                    {
+                      "heading": "Let's Create Prosperity For Us And Brighter Future Together",
+                      "level": 5,
+                      "content": "",
+                      "subsections": [
+                        {
+                          "heading": "We focus on the IT solutions, so you can focus on your business. See what we can do for you today!",
+                          "level": 6,
+                          "content": "Let's Connect !",
+                          "subsections": []
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "links": [
+      {
+        "text": "Salesforce Service Cloud",
+        "url": "https://www.sumasoft.com/digital/salesforce-service-cloud"
+      },
+      {
+        "text": "customized and configured",
+        "url": "https://www.sumasoft.com/digital/salesforce-customization-and-configuration-services"
+      },
+      {
+        "text": "Salesforce Implementation Services",
+        "url": "https://www.sumasoft.com/digital/salesforce-implementation-services"
+      },
+      {
+        "text": "Salesforce Customization & Configuration Services",
+        "url": "https://www.sumasoft.com/digital/salesforce-customization-and-configuration-services"
+      },
+      {
+        "text": "Salesforce Managed Services",
+        "url": "https://www.sumasoft.com/digital/salesforce-managed-support"
+      },
+      {
+        "text": "Let's Connect !",
+        "url": "https://www.sumasoft.com/contact-us"
+      }
+    ],
+    "images": [
+      {
+        "url": "https://www.sumasoft.com/wp-content/uploads/2026/06/Customer-Support-Client-Section.webp",
+        "alt": "Customer Support Client Section",
+        "title": null
+      },
+      {
+        "url": "https://www.sumasoft.com/wp-content/uploads/2026/06/Customer-Support-Challenges-1.webp",
+        "alt": "Customer Support Challenges 1",
+        "title": null
+      },
+      {
+        "url": "https://www.sumasoft.com/wp-content/uploads/2026/06/Customer-Support-Challenges-2.webp",
+        "alt": "Customer Support Challenges 2",
+        "title": null
+      },
+      {
+        "url": "https://www.sumasoft.com/wp-content/uploads/2026/06/Customer-Support-Solution-Section_1.webp",
+        "alt": "Customer Support Solution Section_1",
+        "title": null
+      },
+      {
+        "url": "https://www.sumasoft.com/wp-content/uploads/2026/06/Customer-Support-Solution-Section_2.webp",
+        "alt": "Customer Support Solution Section_2",
+        "title": null
+      },
+      {
+        "url": "https://www.sumasoft.com/wp-content/uploads/2026/06/Customer-Support-Solution-Section_3.webp",
+        "alt": "Customer Support Solution Section_3",
+        "title": null
+      }
+    ],
+    "tables": [],
+    "relationships": {
+      "related_content": []
+    },
+    "structured_metadata": {
+      "json_ld": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "WebPage",
+              "@id": "https://www.sumasoft.com/case-studies/customer-support-transformation-for-a-bpo-using-salesforce-service-cloud/",
+              "url": "https://www.sumasoft.com/case-studies/customer-support-transformation-for-a-bpo-using-salesforce-service-cloud/",
+              "name": "Salesforce Service Cloud For BPO | Suma Soft",
+              "isPartOf": {
+                "@id": "https://www.sumasoft.com/#website"
+              },
+              "primaryImageOfPage": {
+                "@id": "https://www.sumasoft.com/case-studies/customer-support-transformation-for-a-bpo-using-salesforce-service-cloud/#primaryimage"
+              },
+              "image": {
+                "@id": "https://www.sumasoft.com/case-studies/customer-support-transformation-for-a-bpo-using-salesforce-service-cloud/#primaryimage"
+              },
+              "thumbnailUrl": "https://www.sumasoft.com/wp-content/uploads/2026/06/Customer-Support-Transformation-for-a-BPO-Using-Salesforce-Service-Cloud.webp",
+              "datePublished": "2026-06-08T11:32:41+00:00",
+              "dateModified": "2026-08-25T09:50:00+00:00",
+              "description": "Suma Soft enables customer service transformation with Salesforce Service Cloud by centralizing, automating, and optimizing support operations.",
+              "breadcrumb": {
+                "@id": "https://www.sumasoft.com/case-studies/customer-support-transformation-for-a-bpo-using-salesforce-service-cloud/#breadcrumb"
+              },
+              "inLanguage": "en-US",
+              "potentialAction": [
+                {
+                  "@type": "ReadAction",
+                  "target": [
+                    "https://www.sumasoft.com/case-studies/customer-support-transformation-for-a-bpo-using-salesforce-service-cloud/"
+                  ]
+                }
+              ]
+            },
+            {
+              "@type": "ImageObject",
+              "inLanguage": "en-US",
+              "@id": "https://www.sumasoft.com/case-studies/customer-support-transformation-for-a-bpo-using-salesforce-service-cloud/#primaryimage",
+              "url": "https://www.sumasoft.com/wp-content/uploads/2026/06/Customer-Support-Transformation-for-a-BPO-Using-Salesforce-Service-Cloud.webp",
+              "contentUrl": "https://www.sumasoft.com/wp-content/uploads/2026/06/Customer-Support-Transformation-for-a-BPO-Using-Salesforce-Service-Cloud.webp",
+              "width": 1440,
+              "height": 321,
+              "caption": "Customer Support Transformation for a BPO Using Salesforce Service Cloud"
+            },
+            {
+              "@type": "BreadcrumbList",
+              "@id": "https://www.sumasoft.com/case-studies/customer-support-transformation-for-a-bpo-using-salesforce-service-cloud/#breadcrumb",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Portfolios",
+                  "item": "https://www.sumasoft.com/portfolios/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "Case Studies",
+                  "item": "https://www.sumasoft.com/case-studies/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 3,
+                  "name": "Customer Support Transformation for a BPO Using Salesforce Service Cloud"
+                }
+              ]
+            },
+            {
+              "@type": "WebSite",
+              "@id": "https://www.sumasoft.com/#website",
+              "url": "https://www.sumasoft.com/",
+              "name": "Suma Soft",
+              "description": "Reimagining Digital Prosperity",
+              "publisher": {
+                "@id": "https://www.sumasoft.com/#organization"
+              },
+              "potentialAction": [
+                {
+                  "@type": "SearchAction",
+                  "target": {
+                    "@type": "EntryPoint",
+                    "urlTemplate": "https://www.sumasoft.com/?s={search_term_string}"
+                  },
+                  "query-input": {
+                    "@type": "PropertyValueSpecification",
+                    "valueRequired": true,
+                    "valueName": "search_term_string"
+                  }
+                }
+              ],
+              "inLanguage": "en-US"
+            },
+            {
+              "@type": "Organization",
+              "@id": "https://www.sumasoft.com/#organization",
+              "name": "Suma Soft",
+              "url": "https://www.sumasoft.com/",
+              "logo": {
+                "@type": "ImageObject",
+                "inLanguage": "en-US",
+                "@id": "https://www.sumasoft.com/#/schema/logo/image/",
+                "url": "https://www.sumasoft.com/wp-content/uploads/2021/02/suma-soft-logo-1.png",
+                "contentUrl": "https://www.sumasoft.com/wp-content/uploads/2021/02/suma-soft-logo-1.png",
+                "width": 842,
+                "height": 446,
+                "caption": "Suma Soft"
+              },
+              "image": {
+                "@id": "https://www.sumasoft.com/#/schema/logo/image/"
+              },
+              "sameAs": [
+                "https://www.facebook.com/SumaSoftPvtLtd/",
+                "https://x.com/SumaSoftPvtLtd",
+                "https://www.instagram.com/sumasoftpvtlimited/",
+                "https://www.linkedin.com/company/suma-soft-pvt-ltd/",
+                "https://www.youtube.com/c/SumaSoft1"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "extraction_metadata": {
+      "fetch_method": "requests",
+      "http_status": 200,
+      "scraped_at": "2026-12-02T07:22:11.754246",
+      "fallback_reason": null,
+      "response_length": 412154,
+      "extracted_text_length": 3161,
+      "content_selection_strategy": "page_elementor",
+      "heading_source": "dom",
+      "description_source": "meta_description"
+    }
+  },
+  "preferred_url": "https://www.sumasoft.com/case-studies/customer-support-transformation-for-a-bpo-using-salesforce-service-cloud",
+  "schema_version": "2.0",
+  "page_id": "72e9135365320b63",
+  "resolution_status": "unique",
+  "provenance": {
+    "source_files": [
+      "e174e42cd40f88eaa821719d42c79463.json"
+    ],
+    "record_count": 1,
+    "minimum_content_similarity": 1.0,
+    "promotion": {
+      "source_pages_directory": "/home/abhilash.venugopal/Desktop/GENERIC_CHAT-BOT_1/data/crawl_runs/production-candidate-v2-20261202/canonical_resolved/pages",
+      "source_file": "72e9135365320b63.json",
+      "legacy_aliases_added": []
+    }
+  }
+}

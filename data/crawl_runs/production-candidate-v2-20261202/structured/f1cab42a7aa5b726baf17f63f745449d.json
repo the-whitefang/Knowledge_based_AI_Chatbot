@@ -1,0 +1,237 @@
+{
+  "url": "https://www.sumasoft.com/case-studies/suma-soft-provides-advanced-security-risk-management-solutions-for-cloud-based-platform-made-by-indias-leading-hr-consulting-firm",
+  "title": "Suma Soft Cloud Security Services| Case Study",
+  "canonical_url": "https://www.sumasoft.com/case-studies/suma-soft-provides-advanced-security-risk-management-solutions-for-cloud-based-platform-made-by-indias-leading-hr-consulting-firm",
+  "canonical_url_source": "html",
+  "meta_description": "Case Study on when Suma Soft provided advanced Cloud Security Services for cloud-based platforms made by India's leading HR consulting firm.",
+  "category": "Case Studies",
+  "subcategory": "Suma Soft Provides Advanced Security Risk Management Solutions For Cloud Based Platform Made By Indias Leading Hr Consulting Firm",
+  "sections": [
+    {
+      "heading": "Security Risk & Management Solutions",
+      "level": 1,
+      "content": "Suma Soft Provides Advanced Security Risk & Management Solutions for Cloud-based Platform made by India’s Leading HR Consulting Firm.",
+      "subsections": [
+        {
+          "heading": "Client’s Background",
+          "level": 4,
+          "content": "The client is India’s top HR consulting firms providing payroll outsourcing services and end-to-end employee life cycle management solutions to organizations through a Software-As-A-Service (SAAS-based platform). The client has pioneered e-filing of IT returns in the year 2002 for the Department of Income Tax in India and the usage of the SAAS + Service platforms for HR purpose. It became the first and only service provider in the country to oer online, semi-online & oine services to the corporates and corporate-salaried individuals for their personal Income Tax & Finance related issues.",
+          "subsections": []
+        },
+        {
+          "heading": "Project Requirements",
+          "level": 4,
+          "content": "With a rapidly-growing customer base, the client was concerned about the associated security threats to their cloud-based platform. The main concern was about the highly-vulnerable medium of web applications that might be subjected to high-profile web-based attacks like Injection, Buer Overflow, Session Hijacking, Denial of Service and Data Loss through malware. The threat of security attacks to the client’s cloud-based platform was growing rapidly and this led to diculties in figuring out the combating strategies.",
+          "subsections": [
+            {
+              "heading": "Primary Security Needs",
+              "level": 5,
+              "content": "Alignment of current IT practices with global best practices.\n\nEarly detection of problems before users identify them.\n\nEstablishment of information security measures.",
+              "subsections": []
+            }
+          ]
+        },
+        {
+          "heading": "Solution",
+          "level": 4,
+          "content": "Suma Soft designed and developed an Information Security Program for securing the cloud-based platform as well as implementing best practices for information security.\n\nSuma Soft initiated with penetration testing of the cloud-based platform and identified key vulnerabilities in the online platform, based on OWASP Top 10 criteria. Recommendations were provided on the identified vulnerabilities that the software development team resolved and the platform was retested to ensure closure of all identified issues.",
+          "subsections": []
+        },
+        {
+          "heading": "Business Outcome",
+          "level": 4,
+          "content": "Protected critical and confidential information assets.\n\nReduction in the efforts towards information security by way of a structured approach\n\nImproved security posture.\n\nPreparedness towards audits carried out by the internal or external parties.\n\nCompliance with legal, statutory, regulatory & contractual requirements.",
+          "subsections": []
+        },
+        {
+          "heading": "Our Other Case Studies",
+          "level": 3,
+          "content": "",
+          "subsections": []
+        },
+        {
+          "heading": "Let's Create Prosperity For Us And Brighter Future Together",
+          "level": 2,
+          "content": "We focus on the IT solutions, so you can focus on your business. See what we can do for you today!\n\nLet's Connect !",
+          "subsections": []
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "text": "Let's Connect !",
+      "url": "https://www.sumasoft.com/contact-us"
+    }
+  ],
+  "images": [
+    {
+      "url": "https://www.sumasoft.com/wp-content/uploads/2020/12/trans-person-working-office-with-colleagues.webp",
+      "alt": "Clients-Background",
+      "title": null
+    },
+    {
+      "url": "https://www.sumasoft.com/wp-content/uploads/2020/12/html-css-collage-concept-with-person.webp",
+      "alt": "Project Requirements",
+      "title": null
+    },
+    {
+      "url": "https://www.sumasoft.com/wp-content/uploads/2020/12/coding-programming-creating-website-dashboards-assistance-with-technology-website-upkeep-1.webp",
+      "alt": "Project-Requirement",
+      "title": null
+    },
+    {
+      "url": "https://www.sumasoft.com/wp-content/uploads/2020/12/programmer-working-computer-dark-room-programmer-coding-code-desktop-computer.webp",
+      "alt": "Solution",
+      "title": null
+    },
+    {
+      "url": "https://www.sumasoft.com/wp-content/uploads/2020/12/cyber-intelligence-team-using-advanced-technology-secure-computer-networks-1.webp",
+      "alt": "Solution",
+      "title": null
+    },
+    {
+      "url": "https://www.sumasoft.com/wp-content/uploads/2020/12/luxurious-business-environment-used-corporate-culture-industry.webp",
+      "alt": "Solution",
+      "title": null
+    }
+  ],
+  "tables": [],
+  "relationships": {
+    "related_content": []
+  },
+  "structured_metadata": {
+    "json_ld": [
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebPage",
+            "@id": "https://www.sumasoft.com/case-studies/suma-soft-provides-advanced-security-risk-management-solutions-for-cloud-based-platform-made-by-indias-leading-hr-consulting-firm/",
+            "url": "https://www.sumasoft.com/case-studies/suma-soft-provides-advanced-security-risk-management-solutions-for-cloud-based-platform-made-by-indias-leading-hr-consulting-firm/",
+            "name": "Suma Soft Cloud Security Services| Case Study",
+            "isPartOf": {
+              "@id": "https://www.sumasoft.com/#website"
+            },
+            "primaryImageOfPage": {
+              "@id": "https://www.sumasoft.com/case-studies/suma-soft-provides-advanced-security-risk-management-solutions-for-cloud-based-platform-made-by-indias-leading-hr-consulting-firm/#primaryimage"
+            },
+            "image": {
+              "@id": "https://www.sumasoft.com/case-studies/suma-soft-provides-advanced-security-risk-management-solutions-for-cloud-based-platform-made-by-indias-leading-hr-consulting-firm/#primaryimage"
+            },
+            "thumbnailUrl": "https://www.sumasoft.com/wp-content/uploads/2020/12/Suma-Softs-Ruby-on-Rails-Development-Services-helped-improve-customer-engagement-of-a-well-established-company-in-USA-min-300x217-1.webp",
+            "datePublished": "2020-12-16T12:04:26+00:00",
+            "dateModified": "2025-04-04T10:01:56+00:00",
+            "description": "Case Study on when Suma Soft provided advanced Cloud Security Services for cloud-based platforms made by India's leading HR consulting firm.",
+            "breadcrumb": {
+              "@id": "https://www.sumasoft.com/case-studies/suma-soft-provides-advanced-security-risk-management-solutions-for-cloud-based-platform-made-by-indias-leading-hr-consulting-firm/#breadcrumb"
+            },
+            "inLanguage": "en-US",
+            "potentialAction": [
+              {
+                "@type": "ReadAction",
+                "target": [
+                  "https://www.sumasoft.com/case-studies/suma-soft-provides-advanced-security-risk-management-solutions-for-cloud-based-platform-made-by-indias-leading-hr-consulting-firm/"
+                ]
+              }
+            ]
+          },
+          {
+            "@type": "ImageObject",
+            "inLanguage": "en-US",
+            "@id": "https://www.sumasoft.com/case-studies/suma-soft-provides-advanced-security-risk-management-solutions-for-cloud-based-platform-made-by-indias-leading-hr-consulting-firm/#primaryimage",
+            "url": "https://www.sumasoft.com/wp-content/uploads/2020/12/Suma-Softs-Ruby-on-Rails-Development-Services-helped-improve-customer-engagement-of-a-well-established-company-in-USA-min-300x217-1.webp",
+            "contentUrl": "https://www.sumasoft.com/wp-content/uploads/2020/12/Suma-Softs-Ruby-on-Rails-Development-Services-helped-improve-customer-engagement-of-a-well-established-company-in-USA-min-300x217-1.webp",
+            "width": 300,
+            "height": 217
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://www.sumasoft.com/case-studies/suma-soft-provides-advanced-security-risk-management-solutions-for-cloud-based-platform-made-by-indias-leading-hr-consulting-firm/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Portfolios",
+                "item": "https://www.sumasoft.com/portfolios/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Case Studies",
+                "item": "https://www.sumasoft.com/case-studies/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "Suma Soft Provides Advanced Security Risk &#038; Management Solutions for Cloud-based Platform Made by India’s Leading HR Consulting Firm"
+              }
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://www.sumasoft.com/#website",
+            "url": "https://www.sumasoft.com/",
+            "name": "Suma Soft",
+            "description": "Reimagining Digital Prosperity",
+            "publisher": {
+              "@id": "https://www.sumasoft.com/#organization"
+            },
+            "potentialAction": [
+              {
+                "@type": "SearchAction",
+                "target": {
+                  "@type": "EntryPoint",
+                  "urlTemplate": "https://www.sumasoft.com/?s={search_term_string}"
+                },
+                "query-input": {
+                  "@type": "PropertyValueSpecification",
+                  "valueRequired": true,
+                  "valueName": "search_term_string"
+                }
+              }
+            ],
+            "inLanguage": "en-US"
+          },
+          {
+            "@type": "Organization",
+            "@id": "https://www.sumasoft.com/#organization",
+            "name": "Suma Soft",
+            "url": "https://www.sumasoft.com/",
+            "logo": {
+              "@type": "ImageObject",
+              "inLanguage": "en-US",
+              "@id": "https://www.sumasoft.com/#/schema/logo/image/",
+              "url": "https://www.sumasoft.com/wp-content/uploads/2021/02/suma-soft-logo-1.png",
+              "contentUrl": "https://www.sumasoft.com/wp-content/uploads/2021/02/suma-soft-logo-1.png",
+              "width": 842,
+              "height": 446,
+              "caption": "Suma Soft"
+            },
+            "image": {
+              "@id": "https://www.sumasoft.com/#/schema/logo/image/"
+            },
+            "sameAs": [
+              "https://www.facebook.com/SumaSoftPvtLtd/",
+              "https://x.com/SumaSoftPvtLtd",
+              "https://www.instagram.com/sumasoftpvtlimited/",
+              "https://www.linkedin.com/company/suma-soft-pvt-ltd/",
+              "https://www.youtube.com/c/SumaSoft1"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "metadata": {
+    "fetch_method": "requests",
+    "http_status": 200,
+    "scraped_at": "2026-12-02T07:18:13.707360",
+    "fallback_reason": null,
+    "response_length": 411669,
+    "extracted_text_length": 2365,
+    "content_selection_strategy": "page_elementor",
+    "heading_source": "dom",
+    "description_source": "meta_description"
+  }
+}

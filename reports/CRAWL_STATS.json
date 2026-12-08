@@ -1,0 +1,9 @@
+{
+  "total_urls_discovered": 562,
+  "total_urls_attempted": 562,
+  "total_urls_success": 562,
+  "total_urls_failed": 0,
+  "total_selenium_required": 7,
+  "total_selenium_success": 7,
+  "total_duplicates_skipped": 0
+}

@@ -1,0 +1,240 @@
+{
+  "url": "https://www.sumasoft.com/case-studies/performance-testing-for-vehicle-valuation-web-portal",
+  "title": "Enhancing Web Portal Performance through Comprehensive Testing",
+  "canonical_url": "https://www.sumasoft.com/case-studies/performance-testing-for-vehicle-valuation-web-portal",
+  "canonical_url_source": "html",
+  "meta_description": "This case study is about how a vehicle valuation web portal availed Suma Soft Performance Testing Services to improve the tracking of schedules & functionality​.",
+  "category": "Case Studies",
+  "subcategory": "Performance Testing For Vehicle Valuation Web Portal",
+  "sections": [
+    {
+      "heading": "Performance Testing",
+      "level": 1,
+      "content": "Performance Testing for Vehicle Valuation Web Portal",
+      "subsections": [
+        {
+          "heading": "Client’s Background",
+          "level": 4,
+          "content": "The client offers well-researched, scientific & insightful inferences that lead to vehicle price discovery. Their web portal helps customers in buying or selling a vehicle after determining its real worth. Through various transactions on the different customer-facing and B2B channels, the software’s analytical engine logically reduces a pricing index that is used to derive the benchmark market price of any vehicle.",
+          "subsections": []
+        },
+        {
+          "heading": "The web portal had the following primary modules",
+          "level": 4,
+          "content": "Check car price​\n\nCars for sale​\n\nProducts​",
+          "subsections": []
+        },
+        {
+          "heading": "Project Requirements",
+          "level": 4,
+          "content": "In the highly competitive e-commerce industry, website portals and their efficient functionality affect business growth. Our client’s portal was unable to handle a high number of concurrent users, needed to test execution in a particular time frame of the day, lack in analyzing server and database side monitoring, and require distributed mechanism on AWS server. The Issues came while scripting because of the technology used for developing sites like Ajax controls, JSON, etc.",
+          "subsections": []
+        },
+        {
+          "heading": "The Portal Needs To Be Tested For",
+          "level": 4,
+          "content": "A comparison of Performance parameters between the AWS server and the dedicated physical server.​\n\nPerformance of site with and without Third-party APIs.​\n\nStress testing to find out the maximum capacity of AWS.​",
+          "subsections": []
+        },
+        {
+          "heading": "Solution",
+          "level": 4,
+          "content": "Our testing experts finalized scenarios and distributed no. of concurrent users as per users’ visit to the site. To use the distributed mechanism on the AWS server, we created a master-slave combination of different IPs. We took Access and Error logs, CPU utilization of server /database, and checked DB connections count for monitoring. The data-driven framework, regular expressions, and timers were used while scripting so that the exact scenario was achieved. At the same time, monitoring of Jmeter results, server and database parameters was done. We successfully identified scenarios that responded slowly because of code complexity.",
+          "subsections": []
+        },
+        {
+          "heading": "Solutions Delivered",
+          "level": 4,
+          "content": "QUALITY product delivered​\n\nUnbiased Testing done​​\n\nImproved Processes​\n\nImproved tracking of Quality, Schedules, and Functionality​\n\nLower Defect/Bug Density​\n\nBoost repetitive business​",
+          "subsections": []
+        },
+        {
+          "heading": "Our Other Case Studies",
+          "level": 3,
+          "content": "",
+          "subsections": []
+        },
+        {
+          "heading": "Let's Create Prosperity For Us And Brighter Future Together",
+          "level": 2,
+          "content": "We focus on the IT solutions, so you can focus on your business. See what we can do for you today!\n\nLet's Connect !",
+          "subsections": []
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "text": "Let's Connect !",
+      "url": "https://www.sumasoft.com/contact-us"
+    }
+  ],
+  "images": [
+    {
+      "url": "https://www.sumasoft.com/wp-content/uploads/2021/04/2021-02-25-2.webp",
+      "alt": "2021-02-25-2",
+      "title": null
+    },
+    {
+      "url": "https://www.sumasoft.com/wp-content/uploads/2021/04/2021-02-25-3.webp",
+      "alt": "2021-02-25-3",
+      "title": null
+    },
+    {
+      "url": "https://www.sumasoft.com/wp-content/uploads/2021/04/2021-02-25-4.webp",
+      "alt": "2021-02-25-4",
+      "title": null
+    },
+    {
+      "url": "https://www.sumasoft.com/wp-content/uploads/2021/04/2021-02-25-5.webp",
+      "alt": "2021-02-25-5",
+      "title": null
+    },
+    {
+      "url": "https://www.sumasoft.com/wp-content/uploads/2021/04/2021-02-25-6.webp",
+      "alt": "2021-02-25-6",
+      "title": null
+    },
+    {
+      "url": "https://www.sumasoft.com/wp-content/uploads/2021/04/2021-02-25-7.webp",
+      "alt": "2021-02-25-7",
+      "title": null
+    }
+  ],
+  "tables": [],
+  "relationships": {
+    "related_content": []
+  },
+  "structured_metadata": {
+    "json_ld": [
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebPage",
+            "@id": "https://www.sumasoft.com/case-studies/performance-testing-for-vehicle-valuation-web-portal/",
+            "url": "https://www.sumasoft.com/case-studies/performance-testing-for-vehicle-valuation-web-portal/",
+            "name": "Enhancing Web Portal Performance through Comprehensive Testing",
+            "isPartOf": {
+              "@id": "https://www.sumasoft.com/#website"
+            },
+            "primaryImageOfPage": {
+              "@id": "https://www.sumasoft.com/case-studies/performance-testing-for-vehicle-valuation-web-portal/#primaryimage"
+            },
+            "image": {
+              "@id": "https://www.sumasoft.com/case-studies/performance-testing-for-vehicle-valuation-web-portal/#primaryimage"
+            },
+            "thumbnailUrl": "https://www.sumasoft.com/wp-content/uploads/2021/04/businesspeople-working-finance-accounting-analyze-financi_adobe_express-300x157-1.webp",
+            "datePublished": "2021-04-07T07:46:59+00:00",
+            "dateModified": "2026-11-19T13:09:29+00:00",
+            "description": "This case study is about how a vehicle valuation web portal availed Suma Soft Performance Testing Services to improve the tracking of schedules & functionality​.",
+            "breadcrumb": {
+              "@id": "https://www.sumasoft.com/case-studies/performance-testing-for-vehicle-valuation-web-portal/#breadcrumb"
+            },
+            "inLanguage": "en-US",
+            "potentialAction": [
+              {
+                "@type": "ReadAction",
+                "target": [
+                  "https://www.sumasoft.com/case-studies/performance-testing-for-vehicle-valuation-web-portal/"
+                ]
+              }
+            ]
+          },
+          {
+            "@type": "ImageObject",
+            "inLanguage": "en-US",
+            "@id": "https://www.sumasoft.com/case-studies/performance-testing-for-vehicle-valuation-web-portal/#primaryimage",
+            "url": "https://www.sumasoft.com/wp-content/uploads/2021/04/businesspeople-working-finance-accounting-analyze-financi_adobe_express-300x157-1.webp",
+            "contentUrl": "https://www.sumasoft.com/wp-content/uploads/2021/04/businesspeople-working-finance-accounting-analyze-financi_adobe_express-300x157-1.webp",
+            "width": 300,
+            "height": 157
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://www.sumasoft.com/case-studies/performance-testing-for-vehicle-valuation-web-portal/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Portfolios",
+                "item": "https://www.sumasoft.com/portfolios/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Case Studies",
+                "item": "https://www.sumasoft.com/case-studies/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "Performance Testing for Vehicle Valuation Web Portal"
+              }
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://www.sumasoft.com/#website",
+            "url": "https://www.sumasoft.com/",
+            "name": "Suma Soft",
+            "description": "Reimagining Digital Prosperity",
+            "publisher": {
+              "@id": "https://www.sumasoft.com/#organization"
+            },
+            "potentialAction": [
+              {
+                "@type": "SearchAction",
+                "target": {
+                  "@type": "EntryPoint",
+                  "urlTemplate": "https://www.sumasoft.com/?s={search_term_string}"
+                },
+                "query-input": {
+                  "@type": "PropertyValueSpecification",
+                  "valueRequired": true,
+                  "valueName": "search_term_string"
+                }
+              }
+            ],
+            "inLanguage": "en-US"
+          },
+          {
+            "@type": "Organization",
+            "@id": "https://www.sumasoft.com/#organization",
+            "name": "Suma Soft",
+            "url": "https://www.sumasoft.com/",
+            "logo": {
+              "@type": "ImageObject",
+              "inLanguage": "en-US",
+              "@id": "https://www.sumasoft.com/#/schema/logo/image/",
+              "url": "https://www.sumasoft.com/wp-content/uploads/2021/02/suma-soft-logo-1.png",
+              "contentUrl": "https://www.sumasoft.com/wp-content/uploads/2021/02/suma-soft-logo-1.png",
+              "width": 842,
+              "height": 446,
+              "caption": "Suma Soft"
+            },
+            "image": {
+              "@id": "https://www.sumasoft.com/#/schema/logo/image/"
+            },
+            "sameAs": [
+              "https://www.facebook.com/SumaSoftPvtLtd/",
+              "https://x.com/SumaSoftPvtLtd",
+              "https://www.instagram.com/sumasoftpvtlimited/",
+              "https://www.linkedin.com/company/suma-soft-pvt-ltd/",
+              "https://www.youtube.com/c/SumaSoft1"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "metadata": {
+    "fetch_method": "requests",
+    "http_status": 200,
+    "scraped_at": "2026-12-02T06:29:50.351456",
+    "fallback_reason": null,
+    "response_length": 409161,
+    "extracted_text_length": 2146,
+    "content_selection_strategy": "page_elementor"
+  }
+}

@@ -1,0 +1,274 @@
+{
+  "aliases": [],
+  "site": {
+    "name": "Suma Soft",
+    "homepage_url": "https://www.sumasoft.com/"
+  },
+  "navigation_path": [],
+  "navigation_paths": [],
+  "navigation_status": "not_derived",
+  "page": {
+    "url": "https://www.sumasoft.com/leadership",
+    "canonical_url": "https://www.sumasoft.com/leadership",
+    "canonical_url_source": "html",
+    "title": "Suma Soft Leadership",
+    "description": "A leadership that strives for excellence and digital prosperity. The substantial experience of Suma Soft leaders builds a foundation for the solutions we offer.",
+    "category": "Leadership",
+    "subcategory": null,
+    "content": {
+      "sections": [
+        {
+          "heading": "Leadership",
+          "level": 1,
+          "content": "We Are Not Just a Team, We Are a Family",
+          "subsections": [
+            {
+              "heading": "The substantial experience of Suma Soft leaders builds a foundation for the solutions we offer. Their vision helps businesses transform entrepreneurial dreams into absolute reality. Suma Soft is getting ready for a brighter future under the valued guidance of these mentors",
+              "level": 6,
+              "content": "",
+              "subsections": []
+            },
+            {
+              "heading": "Pramod Naralkar",
+              "level": 5,
+              "content": "Chairman",
+              "subsections": []
+            },
+            {
+              "heading": "Surendra Brahme",
+              "level": 5,
+              "content": "Director",
+              "subsections": []
+            },
+            {
+              "heading": "C Manivannan",
+              "level": 5,
+              "content": "President, Suma Soft Inc.",
+              "subsections": []
+            },
+            {
+              "heading": "Rakesh Raskar",
+              "level": 5,
+              "content": "Senior Vice President BPO Services",
+              "subsections": []
+            },
+            {
+              "heading": "Anil Waychal",
+              "level": 5,
+              "content": "VP Technology Services",
+              "subsections": []
+            },
+            {
+              "heading": "Milind Dharmadhikari",
+              "level": 5,
+              "content": "Head IT-Risk & Security Management Services",
+              "subsections": []
+            }
+          ]
+        }
+      ]
+    },
+    "links": [],
+    "images": [
+      {
+        "url": "https://www.sumasoft.com/wp-content/uploads/2021/09/Naralkar.png.webp",
+        "alt": "Naralkar",
+        "title": null
+      },
+      {
+        "url": "https://www.sumasoft.com/wp-content/uploads/2026/06/Surendra-Brahme-1.png.webp",
+        "alt": "Surendra Brahme",
+        "title": null
+      },
+      {
+        "url": "https://www.sumasoft.com/wp-content/uploads/2026/06/C-Manivannan-1.png.webp",
+        "alt": "C Manivannan",
+        "title": null
+      },
+      {
+        "url": "https://www.sumasoft.com/wp-content/uploads/2022/07/Rakesh-1-1.png.webp",
+        "alt": "Rakesh Raskar",
+        "title": null
+      },
+      {
+        "url": "https://www.sumasoft.com/wp-content/uploads/2026/06/Anil-Waychal-2.png.webp",
+        "alt": "Anil Waychal",
+        "title": null
+      },
+      {
+        "url": "https://www.sumasoft.com/wp-content/uploads/2026/06/Anil-Waychal-1.png.webp",
+        "alt": "Anil Waychal",
+        "title": null
+      },
+      {
+        "url": "https://www.sumasoft.com/wp-content/uploads/2025/07/new-suma-center-footer-scaled-e1792061650802.webp",
+        "alt": "new suma-center-footer",
+        "title": null
+      },
+      {
+        "url": "https://www.sumasoft.com/wp-content/uploads/2021/12/IMG-20211217-WA0027.png.webp",
+        "alt": "India HQ, Pune",
+        "title": null
+      },
+      {
+        "url": "https://www.sumasoft.com/wp-content/uploads/2021/09/VN-GS.jpg.webp",
+        "alt": "Suma Soft, Pune",
+        "title": null
+      },
+      {
+        "url": "https://www.sumasoft.com/wp-content/uploads/2021/12/1-e1792061691584.jpg",
+        "alt": "suma soft",
+        "title": null
+      },
+      {
+        "url": "https://www.sumasoft.com/wp-content/uploads/2021/12/IMG-20211217-WA0027-1-e1792061704414.png",
+        "alt": "Suma Soft, Mumbai",
+        "title": null
+      }
+    ],
+    "tables": [],
+    "relationships": {
+      "related_content": []
+    },
+    "structured_metadata": {
+      "json_ld": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "WebPage",
+              "@id": "https://www.sumasoft.com/leadership/",
+              "url": "https://www.sumasoft.com/leadership/",
+              "name": "Suma Soft Leadership",
+              "isPartOf": {
+                "@id": "https://www.sumasoft.com/#website"
+              },
+              "primaryImageOfPage": {
+                "@id": "https://www.sumasoft.com/leadership/#primaryimage"
+              },
+              "image": {
+                "@id": "https://www.sumasoft.com/leadership/#primaryimage"
+              },
+              "thumbnailUrl": "https://www.sumasoft.com/wp-content/uploads/2021/02/suma-soft-logo-1.png",
+              "datePublished": "2020-12-18T12:01:24+00:00",
+              "dateModified": "2026-10-15T10:55:13+00:00",
+              "description": "A leadership that strives for excellence and digital prosperity. The substantial experience of Suma Soft leaders builds a foundation for the solutions we offer.",
+              "breadcrumb": {
+                "@id": "https://www.sumasoft.com/leadership/#breadcrumb"
+              },
+              "inLanguage": "en-US",
+              "potentialAction": [
+                {
+                  "@type": "ReadAction",
+                  "target": [
+                    "https://www.sumasoft.com/leadership/"
+                  ]
+                }
+              ]
+            },
+            {
+              "@type": "ImageObject",
+              "inLanguage": "en-US",
+              "@id": "https://www.sumasoft.com/leadership/#primaryimage",
+              "url": "https://www.sumasoft.com/wp-content/uploads/2021/02/suma-soft-logo-1.png",
+              "contentUrl": "https://www.sumasoft.com/wp-content/uploads/2021/02/suma-soft-logo-1.png",
+              "width": 842,
+              "height": 446,
+              "caption": "suma"
+            },
+            {
+              "@type": "BreadcrumbList",
+              "@id": "https://www.sumasoft.com/leadership/#breadcrumb",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Leadership",
+                  "item": "https://www.sumasoft.com/leadership/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "Leadership"
+                }
+              ]
+            },
+            {
+              "@type": "WebSite",
+              "@id": "https://www.sumasoft.com/#website",
+              "url": "https://www.sumasoft.com/",
+              "name": "Suma Soft",
+              "description": "Reimagining Digital Prosperity",
+              "publisher": {
+                "@id": "https://www.sumasoft.com/#organization"
+              },
+              "potentialAction": [
+                {
+                  "@type": "SearchAction",
+                  "target": {
+                    "@type": "EntryPoint",
+                    "urlTemplate": "https://www.sumasoft.com/?s={search_term_string}"
+                  },
+                  "query-input": {
+                    "@type": "PropertyValueSpecification",
+                    "valueRequired": true,
+                    "valueName": "search_term_string"
+                  }
+                }
+              ],
+              "inLanguage": "en-US"
+            },
+            {
+              "@type": "Organization",
+              "@id": "https://www.sumasoft.com/#organization",
+              "name": "Suma Soft",
+              "url": "https://www.sumasoft.com/",
+              "logo": {
+                "@type": "ImageObject",
+                "inLanguage": "en-US",
+                "@id": "https://www.sumasoft.com/#/schema/logo/image/",
+                "url": "https://www.sumasoft.com/wp-content/uploads/2021/02/suma-soft-logo-1.png",
+                "contentUrl": "https://www.sumasoft.com/wp-content/uploads/2021/02/suma-soft-logo-1.png",
+                "width": 842,
+                "height": 446,
+                "caption": "Suma Soft"
+              },
+              "image": {
+                "@id": "https://www.sumasoft.com/#/schema/logo/image/"
+              },
+              "sameAs": [
+                "https://www.facebook.com/SumaSoftPvtLtd/",
+                "https://x.com/SumaSoftPvtLtd",
+                "https://www.instagram.com/sumasoftpvtlimited/",
+                "https://www.linkedin.com/company/suma-soft-pvt-ltd/",
+                "https://www.youtube.com/c/SumaSoft1"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "extraction_metadata": {
+      "fetch_method": "requests",
+      "http_status": 200,
+      "scraped_at": "2026-12-02T07:15:42.244995",
+      "fallback_reason": null,
+      "response_length": 398246,
+      "extracted_text_length": 179,
+      "content_selection_strategy": "page_elementor",
+      "heading_source": "dom",
+      "description_source": "meta_description"
+    }
+  },
+  "preferred_url": "https://www.sumasoft.com/leadership",
+  "schema_version": "2.0",
+  "page_id": "c916eca7d88114e9",
+  "resolution_status": "unique",
+  "provenance": {
+    "source_files": [
+      "54c163e08f303e7c8d5d705b06b90b64.json"
+    ],
+    "record_count": 1,
+    "minimum_content_similarity": 1.0
+  }
+}

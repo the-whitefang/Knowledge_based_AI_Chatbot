@@ -1,0 +1,196 @@
+{
+  "assessment_date": "2026-12-03",
+  "status": "completed",
+  "scope": "Classify the 16 workbook retrieval cases whose expected URL is absent from the v2 collection.",
+  "inputs": {
+    "workbook": "Sumasoft_Knowledge_based_AI_Chatbot_Testing_Results.xlsx",
+    "sheets_reviewed": [
+      "QA Result",
+      "Retesting QA Result "
+    ],
+    "retrieval_report": "workbook_retrieval_v2_evaluation.json",
+    "promotion_corpus": "data/promotion_runs/sumasoft-v2-release-20261202/pages"
+  },
+  "safety": {
+    "workbook_modified": false,
+    "promotion_corpus_modified": false,
+    "database_modified": false,
+    "active_collection_changed": false
+  },
+  "distinct_workbook_urls": [
+    {
+      "url": "https://www.sumasoft.com/case-studies/",
+      "live_http_status": 200,
+      "redirects": 0,
+      "present_in_v2": false,
+      "reason_absent": "The live archive/index page is not part of the sitemap-derived page corpus, while its individual case-study pages are present."
+    },
+    {
+      "url": "https://www.sumasoft.com/portfolio-category/business-services/page/5",
+      "live_http_status": 200,
+      "redirects": 1,
+      "final_url": "https://www.sumasoft.com/portfolio-category/business-services/page/5/",
+      "present_in_v2": false,
+      "reason_absent": "This is a paginated WordPress archive route and is not a stable sitemap page."
+    },
+    {
+      "url": "https://www.sumasoft.com/portfolio-category/application-services/",
+      "live_http_status": 200,
+      "redirects": 0,
+      "present_in_v2": false,
+      "reason_absent": "This is a WordPress taxonomy archive and is not a sitemap page."
+    }
+  ],
+  "summary": {
+    "cases": 16,
+    "dead_or_broken_expected_urls": 0,
+    "valid_alias_or_content_redirect_cases": 0,
+    "qa_reference_should_be_replaced": 10,
+    "structured_taxonomy_representation_gap": 5,
+    "supplemental_archive_index_gap": 1,
+    "confirmed_missing_underlying_factual_content": 0
+  },
+  "classifications": [
+    {
+      "test_id": "COM-002",
+      "question": "What does Suma Soft do?",
+      "classification": "qa_reference_should_be_replaced",
+      "finding": "The case-studies archive is too broad and is not the authoritative company-description source.",
+      "recommended_source": "https://www.sumasoft.com/about-us",
+      "recommended_source_present_in_v2": true,
+      "current_v2_rank": 4
+    },
+    {
+      "test_id": "COM-006",
+      "question": "How does Suma Soft describe its business?",
+      "classification": "qa_reference_should_be_replaced",
+      "finding": "The About Us page directly describes Suma Soft as an IT solution provider and consulting company.",
+      "recommended_source": "https://www.sumasoft.com/about-us",
+      "recommended_source_present_in_v2": true,
+      "current_v2_rank": 5
+    },
+    {
+      "test_id": "IND-004",
+      "question": "Does Suma Soft serve Logistics and Distribution?",
+      "classification": "qa_reference_should_be_replaced",
+      "finding": "The Industries page directly lists Logistics & Distribution; the archive is unnecessary.",
+      "recommended_source": "https://www.sumasoft.com/industries",
+      "recommended_source_present_in_v2": true,
+      "current_v2_rank": 1
+    },
+    {
+      "test_id": "IND-007",
+      "question": "Does Suma Soft serve E-Commerce?",
+      "classification": "qa_reference_should_be_replaced",
+      "finding": "A page-5 archive URL is a fragile expected source. The Industries page directly lists E-Commerce.",
+      "recommended_source": "https://www.sumasoft.com/industries",
+      "alternate_source": "https://www.sumasoft.com/business-services/e-commerce",
+      "recommended_sources_present_in_v2": true
+    },
+    {
+      "test_id": "IND-014",
+      "question": "Does Suma Soft work in transportation?",
+      "classification": "qa_reference_should_be_replaced",
+      "finding": "The broad Application Services archive should be replaced with a direct transportation case study.",
+      "recommended_source": "https://www.sumasoft.com/case-studies/suma-soft-developed-a-backend-system-for-real-time-transportation-schedule-and-live-traffic-maps-for-a-well-known-usa-based-software-solution-provider",
+      "alternate_source": "https://www.sumasoft.com/case-studies/mobility-app",
+      "recommended_source_present_in_v2": true,
+      "current_v2_rank": 1
+    },
+    {
+      "test_id": "SERV-001",
+      "question": "What are Suma Soft's main service categories?",
+      "classification": "structured_taxonomy_representation_gap",
+      "finding": "Application Services, Business Services, and Digital are visible in the live site taxonomy, but that global navigation taxonomy is intentionally removed from page body chunks and is not stored as a separate structured hierarchy.",
+      "recommended_action": "Extract the service taxonomy into separate structured relationships and make it retrievable without adding mega-menu text back into every page body."
+    },
+    {
+      "test_id": "SERV-002",
+      "question": "What service groups are listed under Business Services?",
+      "classification": "qa_reference_should_be_replaced",
+      "finding": "The v2 Business Services landing page already contains the group headings Business Process Management, Tech Support, Hyperautomation, and Cyber Security.",
+      "recommended_source": "https://www.sumasoft.com/business-services",
+      "recommended_source_present_in_v2": true,
+      "current_v2_rank": 1
+    },
+    {
+      "test_id": "SERV-003",
+      "question": "What service groups are listed under Digital?",
+      "classification": "structured_taxonomy_representation_gap",
+      "finding": "The live taxonomy lists Cloud, Enterprise Mobility, CRM, E-Learning, Collaboration, and Dusmile Platform, but no equivalent structured Digital landing hierarchy is available to retrieval.",
+      "recommended_action": "Store Digital taxonomy groups and their child service-page relationships separately from page body content."
+    },
+    {
+      "test_id": "SERV-023",
+      "question": "What are Suma Soft's Business Process Management service areas?",
+      "classification": "structured_taxonomy_representation_gap",
+      "finding": "The Business Services page identifies Business Process Management, but its current child service areas are represented primarily in global navigation rather than the extracted page body.",
+      "recommended_action": "Persist Business Process Management child relationships as structured taxonomy data."
+    },
+    {
+      "test_id": "SERV-036",
+      "question": "What does Suma Soft's Digital service category include?",
+      "classification": "structured_taxonomy_representation_gap",
+      "finding": "The individual Digital service pages exist, but their parent-child category structure is not represented as retrievable structured data.",
+      "recommended_action": "Persist the Digital category hierarchy separately and use it as governed retrieval evidence."
+    },
+    {
+      "test_id": "PROOF-001",
+      "question": "Does Suma Soft publish case studies?",
+      "classification": "supplemental_archive_index_gap",
+      "finding": "The live case-studies index is the clearest citation for this question and returns HTTP 200, but it is absent from the sitemap-derived v2 corpus. Numerous individual case studies are present, so this is an index coverage gap rather than a factual-content gap.",
+      "recommended_action": "Add the case-studies index as an explicit supplemental seed and store its case-study links as relationships, not duplicated body text."
+    },
+    {
+      "test_id": "PROOF-002",
+      "question": "Give an example of a retail-related case study.",
+      "classification": "qa_reference_should_be_replaced",
+      "finding": "A direct retail case study is stronger evidence than the archive index.",
+      "recommended_source": "https://www.sumasoft.com/case-studies/suma-soft-enhances-customer-experience-for-a-leading-retail-brand",
+      "recommended_source_present_in_v2": true
+    },
+    {
+      "test_id": "PROOF-004",
+      "question": "Does Suma Soft publish an automotive finance mobile-app case study?",
+      "classification": "qa_reference_should_be_replaced",
+      "finding": "The exact automotive-finance mobile-app case study is already in v2 and ranks first.",
+      "recommended_source": "https://www.sumasoft.com/case-studies/suma-soft-offered-mobile-application-development-services-to-auto-finance-division-of-indias-leading-business-conglomerate",
+      "recommended_source_present_in_v2": true,
+      "current_v2_rank": 1
+    },
+    {
+      "test_id": "PROOF-005",
+      "question": "Does Suma Soft publish telecom-related case studies?",
+      "classification": "qa_reference_should_be_replaced",
+      "finding": "A direct telecom case study exists in v2; retrieval currently fails to rank it in the top five, which should be tracked separately as a ranking issue.",
+      "recommended_source": "https://www.sumasoft.com/case-studies/suma-soft-optimizes-customer-support-for-a-global-telecom-provider",
+      "recommended_source_present_in_v2": true
+    },
+    {
+      "test_id": "PROOF-006",
+      "question": "Does Suma Soft publish manufacturing-related case studies?",
+      "classification": "qa_reference_should_be_replaced",
+      "finding": "Direct manufacturing case studies are already in v2 and one ranks first.",
+      "recommended_source": "https://www.sumasoft.com/case-studies/suma-soft-designed-and-developed-e-commerce-portals-for-a-leading-manufacturing-industry-client",
+      "alternate_source": "https://www.sumasoft.com/case-studies/suma-soft-optimizes-it-asset-management-for-a-global-manufacturing-leader",
+      "recommended_source_present_in_v2": true,
+      "current_v2_rank": 1
+    },
+    {
+      "test_id": "CIT-003",
+      "question": "Ask: What are Suma Soft's main service categories?",
+      "classification": "structured_taxonomy_representation_gap",
+      "finding": "This duplicates the SERV-001 taxonomy problem and should use the same structured service hierarchy.",
+      "recommended_action": "Evaluate this citation case against the structured service-taxonomy source after that source is implemented."
+    }
+  ],
+  "verdict": {
+    "original_absent_source_count": 16,
+    "true_dead_link_count": 0,
+    "true_missing_factual_content_count": 0,
+    "required_corpus_change": "Add one supplemental case-studies index source with relationship-only child links.",
+    "required_structural_change": "Persist global service taxonomy as separate structured relationships, without contaminating page body chunks.",
+    "required_qa_change": "Replace ten broad or fragile expected URLs with authoritative current pages before recalculating exact-source metrics."
+  },
+  "next_gate": "After the taxonomy/index work and QA-reference review, rerun the fixed retrieval cohort and then triage the 20 present-source top-20 misses."
+}

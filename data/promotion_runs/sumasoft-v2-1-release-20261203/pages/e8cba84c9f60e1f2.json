@@ -1,0 +1,260 @@
+{
+  "aliases": [
+    "https://www.sumasoft.com/blogs/it-risk-security/security-testing-services-3-types-of-attack-you-need-to-be-aware-of"
+  ],
+  "site": {
+    "name": "Suma Soft",
+    "homepage_url": "https://www.sumasoft.com/"
+  },
+  "navigation_path": [],
+  "navigation_paths": [],
+  "navigation_status": "not_derived",
+  "page": {
+    "url": "https://www.sumasoft.com/blogs/it-risk-security/security-testing-services-3-types-of-attack-you-need-to-be-aware-of",
+    "canonical_url": "https://www.sumasoft.com/blogs/it-risk-security/security-testing-services-3-types-of-attacks-aware-of",
+    "canonical_url_source": "html",
+    "title": "Security testing services – 3 types of attack you need to be aware of - Suma Soft",
+    "description": "Security testing services offer a comprehensive array of security testing solutions to detect and positively confirm vulnerabilities so that you can spend your time effectively eliminating threats and not them.Security testing services include 7 main types: vulnerability scanning, security scanning, penetration testing, security auditing, risk assessments, posture assessment and ethical hacking. It ensures companies with ...",
+    "category": "Blogs",
+    "subcategory": "It Risk Security",
+    "content": {
+      "sections": [
+        {
+          "heading": "Security testing services – 3 types of attack you need to be aware of",
+          "level": 1,
+          "content": "Security testing services offer a comprehensive array of security testing solutions to detect and positively confirm vulnerabilities so that you can spend your time effectively eliminating threats and not them.\n\nSecurity testing services include 7 main types: vulnerability scanning, security scanning, penetration testing, security auditing, risk assessments, posture assessment and ethical hacking. It ensures companies with threat free systems.\n\nAccording to HPE Cyber Risk Report 2016 , 72% of web apps have at least one encapsulation flaw.\n\nAccording to HT-Bridge, 95% of vulnerabilities residing in mobile application code are not easily exploitable and do not pose a major risk.\n\n98% of web interfaces and administrative panels of IoT devices have fundamental security problems.\n\nCyber security community says Cyber attack costs to hit 6 trillion by 2021.",
+          "subsections": [
+            {
+              "heading": "Following are the most common forms of security attacks which are resolved by Security Testing Services",
+              "level": 4,
+              "content": "",
+              "subsections": [
+                {
+                  "heading": "Malware",
+                  "level": 5,
+                  "content": "",
+                  "subsections": []
+                },
+                {
+                  "heading": "Denial of Service (DoS)",
+                  "level": 5,
+                  "content": "It is an event that occurs when a hacker takes action that prevents authorized users from accessing targeted computer systems, devices or other network resources. According to DDoS attacks, DDoS attack volumes have increased by 380% since last year, according to Nexusguard statistics, based on 16,600 attacks. 51% of attacks lasted less than 90 minutes, 4% exceeded 1440 minutes.\n\nSuma Soft provides expert security testing services for global enterprises. Our security testing services put high effort to improve productivity of your business and increase ROI by 50%. We also offer less turn around time (TAT) by 40%.",
+                  "subsections": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "links": [],
+    "images": [],
+    "tables": [],
+    "relationships": {
+      "related_content": []
+    },
+    "structured_metadata": {
+      "json_ld": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "Article",
+              "@id": "https://www.sumasoft.com/blogs/it-risk-security/security-testing-services-3-types-of-attacks-aware-of/#article",
+              "isPartOf": {
+                "@id": "https://www.sumasoft.com/blogs/it-risk-security/security-testing-services-3-types-of-attacks-aware-of/"
+              },
+              "author": {
+                "name": "Abhishek Shinde",
+                "@id": "https://www.sumasoft.com/#/schema/person/11f4aeb8944c0bb779862a0d71996cb7"
+              },
+              "headline": "Security testing services – 3 types of attack you need to be aware of",
+              "datePublished": "2020-12-16T07:01:16+00:00",
+              "dateModified": "2025-09-02T09:23:03+00:00",
+              "mainEntityOfPage": {
+                "@id": "https://www.sumasoft.com/blogs/it-risk-security/security-testing-services-3-types-of-attacks-aware-of/"
+              },
+              "wordCount": 304,
+              "publisher": {
+                "@id": "https://www.sumasoft.com/#organization"
+              },
+              "image": {
+                "@id": "https://www.sumasoft.com/blogs/it-risk-security/security-testing-services-3-types-of-attacks-aware-of/#primaryimage"
+              },
+              "thumbnailUrl": "https://www.sumasoft.com/wp-content/uploads/2020/12/Security-Testing-Services.webp",
+              "articleSection": [
+                "IT Risk &amp; Security"
+              ],
+              "inLanguage": "en-US"
+            },
+            {
+              "@type": "WebPage",
+              "@id": "https://www.sumasoft.com/blogs/it-risk-security/security-testing-services-3-types-of-attacks-aware-of/",
+              "url": "https://www.sumasoft.com/blogs/it-risk-security/security-testing-services-3-types-of-attacks-aware-of/",
+              "name": "Security testing services – 3 types of attack you need to be aware of - Suma Soft",
+              "isPartOf": {
+                "@id": "https://www.sumasoft.com/#website"
+              },
+              "primaryImageOfPage": {
+                "@id": "https://www.sumasoft.com/blogs/it-risk-security/security-testing-services-3-types-of-attacks-aware-of/#primaryimage"
+              },
+              "image": {
+                "@id": "https://www.sumasoft.com/blogs/it-risk-security/security-testing-services-3-types-of-attacks-aware-of/#primaryimage"
+              },
+              "thumbnailUrl": "https://www.sumasoft.com/wp-content/uploads/2020/12/Security-Testing-Services.webp",
+              "datePublished": "2020-12-16T07:01:16+00:00",
+              "dateModified": "2025-09-02T09:23:03+00:00",
+              "breadcrumb": {
+                "@id": "https://www.sumasoft.com/blogs/it-risk-security/security-testing-services-3-types-of-attacks-aware-of/#breadcrumb"
+              },
+              "inLanguage": "en-US",
+              "potentialAction": [
+                {
+                  "@type": "ReadAction",
+                  "target": [
+                    "https://www.sumasoft.com/blogs/it-risk-security/security-testing-services-3-types-of-attacks-aware-of/"
+                  ]
+                }
+              ]
+            },
+            {
+              "@type": "ImageObject",
+              "inLanguage": "en-US",
+              "@id": "https://www.sumasoft.com/blogs/it-risk-security/security-testing-services-3-types-of-attacks-aware-of/#primaryimage",
+              "url": "https://www.sumasoft.com/wp-content/uploads/2020/12/Security-Testing-Services.webp",
+              "contentUrl": "https://www.sumasoft.com/wp-content/uploads/2020/12/Security-Testing-Services.webp",
+              "width": 1140,
+              "height": 456,
+              "caption": "Security-Testing-Services"
+            },
+            {
+              "@type": "BreadcrumbList",
+              "@id": "https://www.sumasoft.com/blogs/it-risk-security/security-testing-services-3-types-of-attacks-aware-of/#breadcrumb",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Security testing services – 3 types of attack you need to be aware of",
+                  "item": "https://www.sumasoft.com/blogs/it-risk-security/security-testing-services-3-types-of-attacks-aware-of/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "Blogs",
+                  "item": "https://www.sumasoft.com/blogs/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 3,
+                  "name": "IT Risk &amp; Security",
+                  "item": "https://www.sumasoft.com/category/blogs/it-risk-security/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 4,
+                  "name": "Security testing services – 3 types of attack you need to be aware of"
+                }
+              ]
+            },
+            {
+              "@type": "WebSite",
+              "@id": "https://www.sumasoft.com/#website",
+              "url": "https://www.sumasoft.com/",
+              "name": "Suma Soft",
+              "description": "Reimagining Digital Prosperity",
+              "publisher": {
+                "@id": "https://www.sumasoft.com/#organization"
+              },
+              "potentialAction": [
+                {
+                  "@type": "SearchAction",
+                  "target": {
+                    "@type": "EntryPoint",
+                    "urlTemplate": "https://www.sumasoft.com/?s={search_term_string}"
+                  },
+                  "query-input": {
+                    "@type": "PropertyValueSpecification",
+                    "valueRequired": true,
+                    "valueName": "search_term_string"
+                  }
+                }
+              ],
+              "inLanguage": "en-US"
+            },
+            {
+              "@type": "Organization",
+              "@id": "https://www.sumasoft.com/#organization",
+              "name": "Suma Soft",
+              "url": "https://www.sumasoft.com/",
+              "logo": {
+                "@type": "ImageObject",
+                "inLanguage": "en-US",
+                "@id": "https://www.sumasoft.com/#/schema/logo/image/",
+                "url": "https://www.sumasoft.com/wp-content/uploads/2021/02/suma-soft-logo-1.png",
+                "contentUrl": "https://www.sumasoft.com/wp-content/uploads/2021/02/suma-soft-logo-1.png",
+                "width": 842,
+                "height": 446,
+                "caption": "Suma Soft"
+              },
+              "image": {
+                "@id": "https://www.sumasoft.com/#/schema/logo/image/"
+              },
+              "sameAs": [
+                "https://www.facebook.com/SumaSoftPvtLtd/",
+                "https://x.com/SumaSoftPvtLtd",
+                "https://www.instagram.com/sumasoftpvtlimited/",
+                "https://www.linkedin.com/company/suma-soft-pvt-ltd/",
+                "https://www.youtube.com/c/SumaSoft1"
+              ]
+            },
+            {
+              "@type": "Person",
+              "@id": "https://www.sumasoft.com/#/schema/person/11f4aeb8944c0bb779862a0d71996cb7",
+              "name": "Abhishek Shinde",
+              "image": {
+                "@type": "ImageObject",
+                "inLanguage": "en-US",
+                "@id": "https://secure.gravatar.com/avatar/e519cf01d090e96bb1c98f0a5de912f2545391c110e9aeecfa00ce1f3feed355?s=96&d=mm&r=g",
+                "url": "https://secure.gravatar.com/avatar/e519cf01d090e96bb1c98f0a5de912f2545391c110e9aeecfa00ce1f3feed355?s=96&d=mm&r=g",
+                "contentUrl": "https://secure.gravatar.com/avatar/e519cf01d090e96bb1c98f0a5de912f2545391c110e9aeecfa00ce1f3feed355?s=96&d=mm&r=g",
+                "caption": "Abhishek Shinde"
+              },
+              "sameAs": [
+                "https://staging.sumasoft.com"
+              ],
+              "url": "https://www.sumasoft.com/author/controller/"
+            }
+          ]
+        }
+      ]
+    },
+    "extraction_metadata": {
+      "fetch_method": "requests",
+      "http_status": 200,
+      "scraped_at": "2026-12-02T07:20:13.811720",
+      "fallback_reason": null,
+      "response_length": 387296,
+      "extracted_text_length": 1481,
+      "content_selection_strategy": "page_elementor",
+      "heading_source": "dom",
+      "description_source": "open_graph"
+    }
+  },
+  "preferred_url": "https://www.sumasoft.com/blogs/it-risk-security/security-testing-services-3-types-of-attacks-aware-of",
+  "schema_version": "2.0",
+  "page_id": "e8cba84c9f60e1f2",
+  "resolution_status": "merged_equivalent",
+  "provenance": {
+    "source_files": [
+      "4c71441e9d1e43f8bac2c7889a29af6a.json",
+      "7e28318184ab080cb7be8b7262859b47.json"
+    ],
+    "record_count": 2,
+    "minimum_content_similarity": 1.0,
+    "promotion": {
+      "source_pages_directory": "/home/abhilash.venugopal/Desktop/GENERIC_CHAT-BOT_1/data/crawl_runs/production-candidate-v2-20261202/canonical_resolved/pages",
+      "source_file": "e8cba84c9f60e1f2.json",
+      "legacy_aliases_added": []
+    }
+  }
+}

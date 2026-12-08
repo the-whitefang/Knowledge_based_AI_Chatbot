@@ -1,0 +1,2 @@
+# Workbook-driven chatbot QA tooling. Install after the runtime requirements.
+openpyxl==3.1.5

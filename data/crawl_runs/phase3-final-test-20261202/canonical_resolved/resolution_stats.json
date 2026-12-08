@@ -1,0 +1,12 @@
+{
+  "schema_version": "2.0",
+  "input_directory": "/home/abhilash.venugopal/Desktop/GENERIC_CHAT-BOT_1/data/crawl_runs/phase3-final-test-20261202/structured",
+  "output_directory": "/home/abhilash.venugopal/Desktop/GENERIC_CHAT-BOT_1/data/crawl_runs/phase3-final-test-20261202/canonical_resolved",
+  "total_input_records": 6,
+  "canonical_groups": 6,
+  "unique_records": 6,
+  "duplicate_groups": 0,
+  "merged_equivalent_groups": 0,
+  "manual_review_groups": 0,
+  "output_pages": 6
+}
