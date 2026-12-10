@@ -255,13 +255,30 @@ class AnswerGenerator:
             "role", "inc", "citations", "citation", "retrieved", "stated", "website", "answer",
             "does", "only", "into", "than", "also", "they", "them", "various", "including",
         }
-        words = [w for w in re.findall(r"\b[a-zA-Z]{4,}\b", sent_lower) if w not in stopwords]
-        if not words:
-            return False
         headings = " ".join(evidence.heading_path or [])
         content = f"{evidence.page_title or ''} {headings} {evidence.content}".lower()
+        phone_values = re.findall(r"(?<!\w)\+?\d[\d\s().-]{5,}\d(?!\w)", sent_lower)
+        content_digits = re.sub(r"\D", "", content)
+        has_supported_phone = any(
+            len(digits := re.sub(r"\D", "", value)) >= 7 and digits in content_digits
+            for value in phone_values
+        )
+
+        words = [w for w in re.findall(r"\b[a-zA-Z]{4,}\b", sent_lower) if w not in stopwords]
+        if not words and not has_supported_phone:
+            return False
         matched = {word for word in words if word in content}
-        if words and (len(matched) < 1 or len(matched) / len(set(words)) < 0.25):
+        phone_scaffolding = {"call", "contact", "listed", "number", "phone", "telephone"}
+        phone_claim_is_supported = (
+            has_supported_phone and set(words).difference(matched) <= phone_scaffolding
+        )
+        if has_supported_phone and not phone_claim_is_supported:
+            return False
+        if (
+            words
+            and not phone_claim_is_supported
+            and (len(matched) < 1 or len(matched) / len(set(words)) < 0.25)
+        ):
             return False
 
         question_numbers = set(re.findall(r"\b\d[\d,.-]*\b", question.casefold()))
@@ -390,6 +407,13 @@ class AnswerGenerator:
 
         def clean_text_field(value: str) -> str:
             value = re.sub(
+                rf"\b(?:this|it)\s+is\s+supported\s+by\s+"
+                rf"{marker_pattern}(?:\s*(?:,|and)\s*{marker_pattern})*\s*\.?",
+                "",
+                value,
+                flags=re.I,
+            )
+            value = re.sub(
                 rf"\baccording to\s+(?:the\s+)?(?:evidence|source|citation)\s*{marker_pattern}\s*,?\s*",
                 "",
                 value,
@@ -410,8 +434,24 @@ class AnswerGenerator:
                 return SAFE_ABSTENTION
             normalized_answer = answer.rstrip(". ").casefold()
             normalized_fact = supporting_fact.rstrip(". ").casefold()
+            answer_terms = set(re.findall(r"[a-z0-9]+", normalized_answer))
+            fact_terms = set(re.findall(r"[a-z0-9]+", normalized_fact))
+            shared_term_ratio = (
+                len(answer_terms & fact_terms) / min(len(answer_terms), len(fact_terms))
+                if answer_terms and fact_terms
+                else 0.0
+            )
+            list_answer_repeats_fact = (
+                answer.count(",") >= 3 and len(answer_terms & fact_terms) >= 3
+            )
             if normalized_answer in {"yes", "no"}:
                 answer = f"{answer.rstrip('. ')}. {supporting_fact}"
+            elif list_answer_repeats_fact or (
+                len(answer_terms) >= 6 and shared_term_ratio >= 0.7
+            ):
+                # The direct answer already carries the same fact. Repeating the
+                # model's explanatory field makes list answers verbose and awkward.
+                pass
             elif normalized_fact not in normalized_answer and normalized_answer not in normalized_fact:
                 answer = f"{answer} {supporting_fact}"
             elif normalized_answer in normalized_fact:

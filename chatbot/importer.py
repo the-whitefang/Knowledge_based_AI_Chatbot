@@ -506,7 +506,7 @@ def main() -> int:
     parser.add_argument(
         "--data-dir",
         type=Path,
-        default=Path("/home/abhilash.venugopal/Desktop/Generic_Bot/data/canonical_resolved/pages"),
+        default=config.DEFAULT_CANONICAL_PAGES_DIR,
         help="Path to directory containing canonical page JSON files",
     )
     parser.add_argument(

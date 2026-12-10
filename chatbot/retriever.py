@@ -75,22 +75,127 @@ def is_claim_verification_query(query: str) -> bool:
     )
 
 
+def is_explicit_enumeration_query(query: str) -> bool:
+    """Return whether the user explicitly requests types, kinds, or a list."""
+    return bool(
+        re.search(r"\b(?:types?|kinds?)\s+of\b|\blist\b|\bwhich\b.+\bdisplayed\b", query, re.I)
+    )
+
+
+def promote_heading_match(
+    query: str,
+    candidates: List["SemanticCandidate"],
+) -> List["SemanticCandidate"]:
+    """Promote a precise section heading from the existing semantic pool."""
+    if len(candidates) < 2:
+        return candidates
+    stopwords = {"does", "entry", "page", "scope", "soft", "suma", "what", "which", "with"}
+    query_terms = {
+        term for term in re.findall(r"[a-z0-9]+", query.casefold())
+        if len(term) >= 3 and term not in stopwords
+    }
+
+    def score(candidate: "SemanticCandidate") -> int:
+        heading_terms = set(re.findall(r"[a-z0-9]+", " ".join(candidate.heading_path).casefold()))
+        return len(query_terms & heading_terms)
+
+    promoted = max(candidates, key=lambda item: (score(item), -len(item.heading_path)))
+    primary = candidates[0]
+    if score(promoted) < 2 or (
+        score(promoted) == score(primary)
+        and len(promoted.heading_path) >= len(primary.heading_path)
+    ):
+        return candidates
+    return [promoted, *(candidate for candidate in candidates if candidate is not promoted)]
+
+
+def promote_enumeration_sibling(
+    query: str,
+    candidates: List["SemanticCandidate"],
+) -> List["SemanticCandidate"]:
+    """Promote a compact list-bearing sibling from the best semantic page.
+
+    Dense search often ranks a broad introductory chunk first for list questions.
+    Keep that primary evidence, then prefer a sibling that repeats the question's
+    subject terms densely enough to represent an enumeration. No keyword channel
+    or database search is added; selection stays within the semantic candidate pool.
+    """
+    if len(candidates) < 3 or not is_explicit_enumeration_query(query):
+        return candidates
+    stopwords = {
+        "does", "kinds", "list", "offer", "offers", "provide", "provides",
+        "soft", "suma", "that", "the", "these", "those", "types", "what",
+        "which", "with",
+    }
+    subject_terms = {
+        term
+        for term in re.findall(r"\b[a-zA-Z]{4,}\b", query.casefold())
+        if term not in stopwords
+    }
+    if not subject_terms:
+        return candidates
+
+    primary = candidates[0]
+
+    def density(candidate: "SemanticCandidate") -> Tuple[float, int]:
+        # Generation presents the beginning of each bounded evidence block, so
+        # score the same region instead of rewarding terms buried later in prose.
+        text_value = candidate.content[:600].casefold()
+        occurrences = sum(len(re.findall(rf"\b{re.escape(term)}\b", text_value)) for term in subject_terms)
+        structural_terms = set(re.findall(r"\b[A-Z][A-Z0-9-]+\b", candidate.content))
+        if occurrences < 4:
+            if len(candidate.heading_path) == 1 and len(structural_terms) >= 5:
+                generated_summary = bool(re.search(r"\bincludes\s+\d+\s+items\b", candidate.content, re.I))
+                return (0.5 if generated_summary else 1.0, len(structural_terms))
+            return (0.0, 0)
+        return (occurrences / max(len(text_value), 1), occurrences)
+
+    siblings = [candidate for candidate in candidates[1:] if candidate.page_id == primary.page_id]
+    if not siblings:
+        return candidates
+    promoted = max(siblings, key=density)
+    if density(promoted)[0] <= 0:
+        return candidates
+    return [primary, promoted, *(candidate for candidate in candidates[1:] if candidate is not promoted)]
+
+
 def focus_semantic_query(query: str) -> str:
-    """Remove generic case-study request scaffolding while preserving its subject.
+    """Remove generic request scaffolding while preserving the search subject.
 
     Dense retrieval benefits from the distinguishing topic (for example,
-    ``telecom case studies``) more than repeated conversational wording such as
-    ``Does Suma Soft publish``. Unqualified archive-existence questions are left
-    unchanged so they still resolve to the archive source.
+    ``RPA services`` or ``telecom case studies``) more than repeated company and
+    question wording. Unqualified archive-existence questions are left unchanged
+    so they still resolve to the archive source.
     """
     clean = query.strip()
     without_punctuation = clean.rstrip("?.! ")
+
+    service_subject = re.fullmatch(
+        r"(?:what|which)(?:\s+(?:types?|kinds?))?(?:\s+of)?\s+"
+        r"(.+?\s+(?:services?|solutions?))\s+"
+        r"(?:does|can)\s+suma\s+soft\s+(?:provide|offer)",
+        without_punctuation,
+        re.I,
+    )
+    if service_subject:
+        return service_subject.group(1).strip()
 
     if re.search(r"\busa\s+hq\b", without_punctuation, re.I):
         return "Suma Soft contact USA HQ address"
 
     if re.search(r"\bheadquarter(?:ed|s)?\b|\bindia\s+hq\b", without_punctuation, re.I):
         return "Suma Soft contact India HQ headquarters address"
+
+    if re.search(r"\bsales\s+email\b", without_punctuation, re.I):
+        return "Suma Soft contact Software Sales Email"
+
+    listed_office = re.fullmatch(
+        r"does\s+suma\s+soft\s+list\s+(?:an?\s+)?(?:offices?\s+)?(?:in\s+)?(.+?)(?:\s+office)?",
+        without_punctuation,
+        re.I,
+    )
+    if listed_office:
+        return f"Suma Soft contact office {listed_office.group(1).strip()} address"
 
     if re.search(r"\b(?:founded|established|started|incorporated)\b", without_punctuation, re.I):
         return "Suma Soft history founded established year"
@@ -107,6 +212,16 @@ def focus_semantic_query(query: str) -> str:
             "Suma Soft leadership "
             f"{leadership_claim.group(1).strip()} {leadership_claim.group(2).strip()} role"
         )
+
+    if re.match(r"^who\b", without_punctuation, re.I) and re.search(
+        r"\b(?:chief\s+executive\s+officer|ceo|chairman|director|president|"
+        r"vice\s+president|vp|head(?:s)?|it[- ]risk)\b",
+        without_punctuation,
+        re.I,
+    ):
+        role_subject = re.sub(r"^who\s+(?:is|heads?)\s+(?:the\s+)?", "", without_punctuation, flags=re.I)
+        role_subject = re.sub(r"\s+of\s+suma\s+soft$", "", role_subject, flags=re.I)
+        return f"Suma Soft leadership {role_subject.strip()} role"
 
     if re.search(r"\bonly\s+manual\s+testing\b", without_punctuation, re.I):
         return "Suma Soft functional testing automation testing Selenium services"
@@ -146,6 +261,25 @@ def focus_semantic_query(query: str) -> str:
         re.I,
     ):
         return "Suma Soft company introduction overview"
+
+    if re.search(r"\bhow\s+many\s+years?\s+of\s+experience\b", without_punctuation, re.I):
+        return "Suma Soft About Us Who We Are years experience"
+
+    if re.fullmatch(r"what\s+kind\s+of\s+customers?\s+does\s+suma\s+soft\s+help", without_punctuation, re.I):
+        return "Suma Soft About Us Who We Help"
+
+    if re.fullmatch(r"why\s+does\s+suma\s+soft\s+say\s+customers?\s+should\s+choose\s+it", without_punctuation, re.I):
+        return "Suma Soft About Us Why Choose Us"
+
+    if re.fullmatch(
+        r"(?:what\s+is\s+suma\s+soft|how\s+does\s+suma\s+soft\s+describe\s+its\s+business)",
+        without_punctuation,
+        re.I,
+    ):
+        return "Suma Soft About Us Who We Are"
+
+    if re.fullmatch(r"what\s+does\s+suma\s+soft\s+(?:do|build)", without_punctuation, re.I):
+        return "Suma Soft About Us What do We Do"
 
     if not re.search(r"\bcase\s+stud(?:y|ies)\b", clean, re.I):
         return clean
@@ -961,6 +1095,8 @@ class LocalRetriever:
             else semantic_candidates
         )
         ranked_candidates = self.rerank_semantic_candidates(clean_query, semantic_pool)
+        ranked_candidates = promote_heading_match(clean_query, ranked_candidates)
+        ranked_candidates = promote_enumeration_sibling(clean_query, ranked_candidates)
         diversified_candidates = diversify_semantic_candidates(
             ranked_candidates,
             top_k=top_k,

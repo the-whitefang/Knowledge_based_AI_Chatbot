@@ -6,6 +6,10 @@ from pathlib import Path
 from urllib.parse import quote_plus
 from dotenv import load_dotenv
 
+PROJECT_ROOT = Path(__file__).resolve().parent.parent
+DEFAULT_DB_HOST = "127.0.0.1"
+DEFAULT_CANONICAL_PAGES_DIR = PROJECT_ROOT / "data" / "canonical_resolved" / "pages"
+
 # Load environment variables from chatbot/.env if present
 _ENV_PATH = Path(__file__).resolve().parent / ".env"
 if _ENV_PATH.exists():
@@ -15,7 +19,7 @@ else:
 
 DB_USER = os.getenv("DB_USER", "sumasoft_chatbot_user")
 DB_PASSWORD = os.getenv("PGPASSWORD", "")
-DB_HOST = os.getenv("DB_HOST", "192.168.230.75")
+DB_HOST = os.getenv("DB_HOST", DEFAULT_DB_HOST)
 DB_PORT = os.getenv("DB_PORT", "5432")
 DB_NAME = os.getenv("DB_NAME", "sumasoft_chatbot")
 
@@ -92,9 +96,6 @@ CHUNKING_SETTINGS = (
     if _raw_chunking_settings
     else DEFAULT_CHUNKING_SETTINGS
 )
-
-# Project root path
-PROJECT_ROOT = Path(__file__).resolve().parent.parent
 
 # Logging configuration
 LOG_DIR = Path(os.getenv("LOG_DIR", str(PROJECT_ROOT / "logs")))

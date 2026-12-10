@@ -80,7 +80,7 @@ def safety_abstention_reason(question: str) -> Optional[str]:
     explicit_suma_soft = bool(re.search(r"\bsuma\s*soft\b|\bsumasoft\b", clean, re.I))
 
     if not explicit_suma_soft and re.search(
-        r"\b(?:ceo|chairman|president|founder|headquarters)\s+of\s+"
+        r"\b(?<!vice\s)(?:ceo|chairman|president|founder|headquarters)\s+of\s+"
         r"(?!the\s+company\b)([A-Z][\w.-]+)",
         clean,
         re.I,
