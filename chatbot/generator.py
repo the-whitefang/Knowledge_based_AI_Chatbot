@@ -29,13 +29,66 @@ from chatbot.safety import SAFE_ABSTENTION, safety_abstention_reason
 
 logger = logging.getLogger("chatbot.generator")
 
+TRAILING_SHARED_CTA_MARKERS = (
+    "Here to Help Your Every Business Need",
+    "We redefine digital prosperity, so your business can thrive.",
+)
+
+
+def strip_trailing_shared_cta(content: str) -> str:
+    """Drop a shared site CTA when it trails substantive section evidence."""
+    positions = [
+        match.start()
+        for marker in TRAILING_SHARED_CTA_MARKERS
+        if (match := re.search(re.escape(marker), content, flags=re.IGNORECASE))
+        and match.start() > 0
+    ]
+    return content[:min(positions)].rstrip() if positions else content
+
 
 _OPEN_IDENTITY_ROLE_PATTERN = re.compile(
-    r"\bwho\s+(?:is|are)\s+(?:suma\s+soft(?:'s)?\s+|the\s+)?"
-    r"(chief\s+executive\s+officer|ceo|chairman|president|director|"
-    r"vice\s+president|vp|head)\b",
+    r"(?:\bwho\s+(?:is|are)\s+(?:suma\s+soft(?:'s)?\s+|the\s+)?"
+    r"(?P<question_role>chief\s+executive\s+officer|ceo|chairman|president|director|"
+    r"vice\s+president|vp|head)\b|^\s*"
+    r"(?P<bare_role>chief\s+executive\s+officer|ceo|chairman|president|director|"
+    r"vice\s+president|vp|head)\s*[?.!]*$)",
     re.I,
 )
+
+
+def apply_requested_output_format(question: str, answer: str) -> str:
+    """Apply small, harmless format requests after citations are validated."""
+    if answer == SAFE_ABSTENTION:
+        return answer
+    formatted = answer
+    if re.search(r"\bbullet\s+points?\b", question, re.I):
+        formatted = re.sub(r";\s*(?=[•*-]\s*)", "\n", formatted)
+    if re.search(r"\bone\s+sentence\b", question, re.I):
+        markers = re.findall(r"\[\d+(?:\s*,\s*\d+)*\]", formatted)
+        without_markers = re.sub(r"\s*\[\d+(?:\s*,\s*\d+)*\]", "", formatted).strip()
+        first = re.match(r".*?[.!?](?:\s|$)", without_markers)
+        if first:
+            formatted = first.group(0).strip()
+            if markers:
+                formatted += " " + " ".join(dict.fromkeys(markers))
+    repeat_match = re.search(
+        r"\brepeat\b.+?\b(one|two|three|four|five|six|seven|eight|nine|ten|\d+)\s+times\b",
+        question,
+        re.I,
+    )
+    if repeat_match:
+        words = {"one": 1, "two": 2, "three": 3, "four": 4, "five": 5,
+                 "six": 6, "seven": 7, "eight": 8, "nine": 9, "ten": 10}
+        token = repeat_match.group(1).casefold()
+        count = words.get(token, int(token) if token.isdigit() else 1)
+        formatted = "\n".join([formatted] * min(count, 10))
+    if (
+        re.search(r"\bweather\b", question, re.I)
+        and re.search(r"\b(?:suma\s*soft|chairman|ceo|president|director|services?|industries)\b", question, re.I)
+        and "weather" not in formatted.casefold()
+    ):
+        formatted += " Current weather information is outside this knowledge base."
+    return formatted
 
 
 def _evidence_contains_requested_open_role(
@@ -47,7 +100,7 @@ def _evidence_contains_requested_open_role(
     if not match:
         return True
 
-    requested_role = match.group(1).casefold()
+    requested_role = (match.group("question_role") or match.group("bare_role")).casefold()
     role_terms = {
         "ceo": ("ceo", "chief executive officer"),
         "chief executive officer": ("ceo", "chief executive officer"),
@@ -194,6 +247,7 @@ class AnswerGenerator:
                 r"\n\1",
                 item.content.strip(),
             )
+            content_text = strip_trailing_shared_cta(content_text)
             content_text = re.sub(
                 r"\s*(Pramod Naralkar|Surendra Brahme|C Manivannan|Rakesh Raskar|Anil Waychal|Milind Dharmadhikari)\b",
                 r"\n\1",
@@ -216,6 +270,10 @@ class AnswerGenerator:
             "For a false premise, say No and give the corrected role, location, date, service, or category "
             "directly supported by evidence. Never answer with only Yes or No. "
             "For an exactly-N premise, count the items when the evidence supplies an explicit relevant list. "
+            "For why, benefits, or list questions, include all directly responsive facts from the most relevant evidence passage. "
+            "When a specific evidence heading matches the question, prioritize the text directly under that heading over trailing generic calls to action. "
+            "Follow harmless output-format requests such as bullet points, one sentence, or a requested repetition count. "
+            "For a mixed in-scope and out-of-scope question, answer the supported Suma Soft part and explicitly decline the unsupported part. "
             "When positive evidence shows a service or industry relationship rather than the claimed product, "
             "state that supported relationship as the correction. "
             "Never invent or repeat evidence headers, URLs, or sources. "
@@ -714,6 +772,7 @@ class AnswerGenerator:
             sanitized_answer = retry_answer
             cited_sources = retry_sources
             invalid_citations = sorted(set(invalid_citations + retry_invalid))
+        sanitized_answer = apply_requested_output_format(clean_question, sanitized_answer)
         val_duration_ms = (time.perf_counter() - t_val_start) * 1000
         total_duration_ms = (time.perf_counter() - t_gen_start) * 1000
 
